@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KOnnotation Suite · Editor de presets</title>
+  <meta name="description" content="Crie e edite presets do KOnnotation Suite, um plugin para o KOReader.">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Tema antes de desenhar a página (sem piscar branco): o escolhido, ou o do aparelho.
+    (function () {
+      var pick = null;
+      try { pick = (JSON.parse(localStorage.getItem('konnotation.prefs.v1') || '{}')).theme || null; } catch (e) {}
+      var dark = pick ? pick === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <noscript>Esta página precisa de JavaScript. · This page needs JavaScript.</noscript>
+
+
+
+</body>
+</html>
