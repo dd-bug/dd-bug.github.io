@@ -15,8 +15,7 @@ assert.deepEqual(list.map((p) => `${p.id}.zip`).sort(), zips, `a lista não bate
 for (const p of list) {
   const bytes = readFileSync(new URL(`${p.id}.zip`, dir));
   assert.equal(createHash('sha256').update(bytes).digest('hex'), p.sha256, `${p.id}: o .zip mudou: ${again}`);
-  assert.equal(p.description?.pt || '', (site(p.id).description?.pt || '').trim(), `${p.id}: a descrição mudou: ${again}`);
-  assert.equal(p.description?.en || '', (site(p.id).description?.en || '').trim(), `${p.id}: a descrição mudou: ${again}`);
+  for (const l of ['pt', 'en', 'es', 'fr', 'it']) assert.equal(p.description?.[l] || '', (site(p.id).description?.[l] || '').trim(), `${p.id}: a descrição mudou: ${again}`);
   if (p.cover) assert.ok(existsSync(new URL(p.cover, dir)), `${p.id}: falta a capa`);
   const { packs, skipped } = packsInZip(await readZip(bytes), p.id);
   assert.equal(packs.length, 1, `${p.id}: precisa ter um pacote só`);

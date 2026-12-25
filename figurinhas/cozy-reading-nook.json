@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Chá quente, meias quentinhas, chuva na janela: tudo para uma tarde aconchegante com um livro.",
-  "en": "Hot tea, warm socks and rain outside: everything for a cozy afternoon with a book."
+  "en": "Hot tea, warm socks and rain outside: everything for a cozy afternoon with a book.",
+  "es": "Té caliente, calcetines calentitos y lluvia en la ventana: todo para una tarde acogedora con un libro.",
+  "fr": "Thé chaud, chaussettes douillettes et pluie à la fenêtre : tout pour un après-midi cocooning avec un livre.",
+  "it": "Tè caldo, calzini morbidi e pioggia alla finestra: tutto per un pomeriggio accogliente con un libro."
  },
  "tags": {
   "pt": [
@@ -13,6 +16,21 @@
    "cozy",
    "cute",
    "black and white"
+  ],
+  "es": [
+   "acogedor",
+   "mono",
+   "blanco y negro"
+  ],
+  "fr": [
+   "cocooning",
+   "mignon",
+   "noir et blanc"
+  ],
+  "it": [
+   "accogliente",
+   "carino",
+   "bianco e nero"
   ]
  }
 }

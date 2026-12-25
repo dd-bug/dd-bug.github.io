@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Setas, chaves e lembretes escritos à mão, em inglês, para estudar e analisar o livro.",
-  "en": "Arrows, brackets and handwritten reminders for studying and close reading."
+  "en": "Arrows, brackets and handwritten reminders for studying and close reading.",
+  "es": "Flechas, llaves y recordatorios escritos a mano, en inglés, para estudiar y analizar el libro.",
+  "fr": "Des flèches, des accolades et des rappels écrits à la main, en anglais, pour étudier et analyser le livre.",
+  "it": "Frecce, graffe e promemoria scritti a mano, in inglese, per studiare e analizzare il libro."
  },
  "tags": {
   "pt": [
@@ -11,6 +14,18 @@
   "en": [
    "study",
    "black and white"
+  ],
+  "es": [
+   "estudio",
+   "blanco y negro"
+  ],
+  "fr": [
+   "étude",
+   "noir et blanc"
+  ],
+  "it": [
+   "studio",
+   "bianco e nero"
   ]
  }
 }

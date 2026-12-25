@@ -101,10 +101,7 @@ code { background: var(--soft); border-radius: 6px; padding: 1px 6px; font-size:
 .modes a { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 99px; color: var(--ink); text-decoration: underline 3px var(--lugar); text-underline-offset: 6px; font-size: 15px; border: 1.5px solid transparent; }
 .modes a:hover { background: var(--soft); }
 .modes a.on { background: var(--lugar); color: var(--on-cor); border-color: var(--ink); font-weight: 700; text-decoration: none; }
-.langs { display: inline-flex; border: 1.5px solid var(--ink); border-radius: 99px; overflow: hidden; }
-.langs button { border: none; background: var(--surface); padding: 4px 12px; font-size: 14px; }
-.langs .short { display: none; }
-.langs button.on { background: var(--ink); color: var(--on-ink); }
+.lang { font: inherit; color: inherit; border: 1.5px solid var(--ink); border-radius: 99px; background: var(--surface); padding: 5px 12px; font-size: 15px; max-width: 9.5em; }
 
 /* ---------- início ---------- */
 .start { max-width: 1080px; margin: 0 auto; padding: 32px 24px 48px; }
@@ -331,9 +328,7 @@ body.wizard .wiznav .btn { padding: 12px; font-size: 17px; }
 @media (max-width: 420px) {
   .top { gap: 8px; padding: 8px 10px; }
   .brand { font-size: 16px; gap: 6px; }
-  .langs button { padding: 4px 10px; font-size: 13px; }
-  .langs .full { display: none; }
-  .langs .short { display: inline; }
+  .lang { padding: 5px 4px; font-size: 13px; min-width: 0; }
   .themebtn { width: 34px; height: 32px; }
   .edbar .btn.ghost { padding: 6px 9px; }
   .edbar .btn.dark { padding: 7px 10px; }
@@ -582,8 +577,8 @@ body[data-view="edit"] .assinatura { display: none; }
 @media (max-width: 899px) { .assinatura { padding: 0 14px 28px; } }
 /* dedo na tela: alvo de 44 px */
 @media (pointer: coarse) {
-  .btn, .btn.sm, .chip, .modes a, .iconbtn, .seg button, .etab, .ipick, .langs button, .themebtn { min-height: 44px; }
-  .iconbtn, .themebtn, .langs button { min-width: 44px; align-items: center; justify-content: center; }
+  .btn, .btn.sm, .chip, .modes a, .iconbtn, .seg button, .etab, .ipick, .lang, .themebtn { min-height: 44px; }
+  .iconbtn, .themebtn { min-width: 44px; align-items: center; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
-@media (max-width: 389px) { .brand { font-size: 14px; gap: 4px; } .top { gap: 6px; } .langs button { min-width: 38px; padding: 4px 6px; } }
+@media (max-width: 389px) { .brand { font-size: 14px; gap: 4px; } .top { gap: 6px; } .lang { width: 88px; } }

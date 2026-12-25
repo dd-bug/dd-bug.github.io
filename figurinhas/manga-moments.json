@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Efeitos de mangá em japonês, carinhas como ^_^ e um toque de Japão.",
-  "en": "Manga sound effects in Japanese, faces like ^_^ and a touch of Japan."
+  "en": "Manga sound effects in Japanese, faces like ^_^ and a touch of Japan.",
+  "es": "Efectos de manga en japonés, caritas como ^_^ y un toque de Japón.",
+  "fr": "Des onomatopées de manga en japonais, des visages comme ^_^ et une touche de Japon.",
+  "it": "Effetti sonori dei manga in giapponese, faccine come ^_^ e un tocco di Giappone."
  },
  "tags": {
   "pt": [
@@ -13,6 +16,21 @@
    "manga",
    "feelings",
    "black and white"
+  ],
+  "es": [
+   "manga",
+   "emociones",
+   "blanco y negro"
+  ],
+  "fr": [
+   "manga",
+   "émotions",
+   "noir et blanc"
+  ],
+  "it": [
+   "manga",
+   "emozioni",
+   "bianco e nero"
   ]
  }
 }

@@ -1,5 +1,8 @@
-// Textos do criador de figurinhas, em português e inglês.
+// Textos do criador de figurinhas. Português e inglês ficam aqui; os outros, em ../idiomas/.
 import { uiLang } from '../i18n.js';
+import { stickers as es } from '../idiomas/es.js';
+import { stickers as fr } from '../idiomas/fr.js';
+import { stickers as it } from '../idiomas/it.js';
 
 const STR = {
   pt: {
@@ -324,8 +327,10 @@ const STR = {
   },
 };
 
+Object.assign(STR, { es, fr, it });
+
 export function st(key, params = {}) {
-  const s = STR[uiLang()][key] ?? STR.pt[key] ?? key;
+  const s = STR[uiLang()][key] ?? STR.en[key] ?? key;
   if (typeof s === 'function') return s(params);
   return s.replace(/\{(\w+)\}/g, (_, k) => (params[k] ?? `{${k}}`));
 }

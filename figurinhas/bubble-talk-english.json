@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Balões de fala com reações curtas em inglês, como “OMG!” e “Plot twist!”.",
-  "en": "Speech balloons with quick reactions, like “OMG!” and “Plot twist!”."
+  "en": "Speech balloons with quick reactions, like “OMG!” and “Plot twist!”.",
+  "es": "Globos con reacciones cortas en inglés, como “OMG!” y “Plot twist!”.",
+  "fr": "Des bulles avec des réactions courtes en anglais, comme « OMG! » et « Plot twist! ».",
+  "it": "Fumetti con reazioni brevi in inglese, come “OMG!” e “Plot twist!”."
  },
  "tags": {
   "pt": [
@@ -13,6 +16,21 @@
    "balloons",
    "feelings",
    "black and white"
+  ],
+  "es": [
+   "globos",
+   "emociones",
+   "blanco y negro"
+  ],
+  "fr": [
+   "bulles",
+   "émotions",
+   "noir et blanc"
+  ],
+  "it": [
+   "fumetti",
+   "emozioni",
+   "bianco e nero"
   ]
  }
 }

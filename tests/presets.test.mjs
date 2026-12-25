@@ -104,7 +104,7 @@ test('o preset tem um nome só: o idioma sem nome recebe o mesmo', () => {
   assert.deepEqual(withDefaults(q, 'pt').name, { pt: 'Meu preset' }, 'em branco: o nome de exemplo');
 });
 test('nomes diferentes num preset antigo: aparece o do idioma, e só se igualam quando a pessoa muda', () => {
-  const p = clone(base); p.name = { en: 'Lorem', pt: 'Ipsum' };
+  const p = blankPreset('pt'); p.name = { en: 'Lorem', pt: 'Ipsum' };
   assert.equal(presetName(p, 'pt'), 'Ipsum'); assert.equal(presetName(p, 'en'), 'Lorem');
   assert.deepEqual(withDefaults(p, 'pt').name, { en: 'Lorem', pt: 'Ipsum' }, 'sem mudar, fica como veio');
   setPresetName(p, 'pt', 'Dolor');
@@ -121,12 +121,12 @@ test('presets prontos não mudam ao salvar (nenhum nome em branco)', () => {
 test('campos que o plugin não usa mais saem ao abrir; frase-guia vira "Sobre a categoria"', () => {
   const p = clone(base);
   p.intro = { pt: 'oi' }; p.hidden = true;
-  p.types[0].intention = { pt: 'lorem', en: 'ipsum', es: 'dolor' };
+  p.types[0].intention = { pt: 'lorem', en: 'ipsum', de: 'dolor' };
   p.types[0].labels[0].example = { pt: 'x' }; p.types[0].labels[0].source = 'y';
   const gone = cleanPreset(p);
   assert.deepEqual(gone.sort(), ['example', 'hidden', 'intention', 'intro', 'source']);
   assert.equal(p.types[0].explanation.pt, base.types[0].explanation.pt, 'não troca o texto que já existe');
-  assert.equal(p.types[0].explanation.es, 'dolor');
+  assert.equal(p.types[0].explanation.de, 'dolor');
   assert.deepEqual(toJSON({ ...p, types: p.types }).match(/"(intro|hidden|intention|example|source)"/g), null);
   const old = { types: [{ slot: 1, name: { en: 'a' }, intention: 'só a frase' }] };
   cleanPreset(old); assert.deepEqual(old.types[0].explanation, { en: 'só a frase' });
@@ -207,6 +207,7 @@ test('no máximo 4 categorias', () => {
 });
 test('apagar o texto de um idioma não mexe nos outros', () => {
   const p = clone(base);
+  p.types[0].explanation = { en: 'lorem', pt: 'ipsum' };
   setText(p.types[0], 'explanation', 'pt', '');
   assert.deepEqual(Object.keys(p.types[0].explanation), ['en']);
   setText(p.types[0], 'explanation', 'en', '');
@@ -293,7 +294,7 @@ test('par de fábrica só se for exato: faltar um idioma, entrar outro ou mudar 
   for (const [name, def] of [
     [{}, true], [{ en: 'Wavy', pt: 'Ondulado' }, true], [{ en: 'Highlight', pt: 'Marca-texto' }, true],
     [{ en: 'Highlight', pt: 'Realce' }, true],
-    [{ en: 'Wavy' }, false], [{ pt: 'Ondulado' }, false], [{ en: 'Wavy', pt: 'Ondulado', es: 'Ondulado' }, false],
+    [{ en: 'Wavy' }, false], [{ pt: 'Ondulado' }, false], [{ en: 'Wavy', pt: 'Ondulado', es: 'Ondulado' }, true], [{ en: 'Wavy', pt: 'Ondulado', es: 'Olitas' }, false], [{ en: 'Wavy', pt: 'Ondulado', de: 'Wellen' }, false],
     [{ en: 'wavy', pt: 'Ondulado' }, false], ['Wavy', false], [{ en: 'Highlight', pt: 'Ondulado' }, false],
   ]) {
     t.name = name;

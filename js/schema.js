@@ -142,8 +142,7 @@ export function langIndexFor(tag) {
   return i < 0 ? 0 : i;
 }
 
-// Nomes de exemplo (placeholder). Só existem em português e inglês, como no plugin;
-// nos outros idiomas vai o inglês.
+// Nomes de exemplo (placeholder), nos cinco idiomas do plugin. Nos outros vai o inglês.
 const PH = {
   pt: {
     preset: 'Meu preset',
@@ -155,40 +154,53 @@ const PH = {
     styles: ['Highlight', 'Underline', 'Strikeout', 'Invert'],
     colors: { red: 'red', orange: 'orange', lilac: 'purple', yellow: 'yellow', green: 'green', pink: 'pink', blue: 'blue', turquoise: 'turquoise', brown: 'brown', gray: 'gray' },
   },
+  es: {
+    preset: 'Mi preset',
+    colors: { red: 'rojo', orange: 'naranja', lilac: 'morado', yellow: 'amarillo', green: 'verde', pink: 'rosa', blue: 'azul', turquoise: 'turquesa', brown: 'marrón', gray: 'gris' },
+  },
+  fr: {
+    preset: 'Mon preset',
+    colors: { red: 'rouge', orange: 'orange', lilac: 'violet', yellow: 'jaune', green: 'vert', pink: 'rose', blue: 'bleu', turquoise: 'turquoise', brown: 'marron', gray: 'gris' },
+  },
+  it: {
+    preset: 'Il mio preset',
+    colors: { red: 'rosso', orange: 'arancione', lilac: 'viola', yellow: 'giallo', green: 'verde', pink: 'rosa', blue: 'blu', turquoise: 'turchese', brown: 'marrone', gray: 'grigio' },
+  },
 };
 const ph = (lang) => PH[lang] || PH.en;
 export const phPresetName = (lang) => ph(lang).preset;
 export const phLabelName = (color, lang) => ph(lang).colors[color] || color;
 
-// O nome de exemplo de cada categoria é o nome curto do disfarce dela (inglês, português),
+// O nome de exemplo de cada categoria é o nome curto do disfarce dela (inglês, português, espanhol, francês e italiano),
 // igual ao do plugin. Ele acompanha o disfarce: se o disfarce muda, o nome muda junto.
 // (Na escolha do disfarce continua o nome completo: veja maskName, em i18n.js.)
 export const MASK_SHORT = {
-  highlighter: ['Highlight', 'Realce'],
-  sidebar: ['Side bar', 'Barra'],
-  underline: ['Underline', 'Sublinhado'],
-  thin: ['Thin line', 'Linha fina'],
-  thick: ['Bold line', 'Grifo'],
-  double: ['Parallel', 'Paralelas'],
-  wavy: ['Wavy', 'Ondulado'],
-  zigzag: ['Zigzag', 'Ziguezague'],
-  dashed: ['Dashed', 'Tracejado'],
-  dotted: ['Dotted', 'Pontilhado'],
-  strike: ['Strikeout', 'Riscado'],
-  outline: ['Outline', 'Contorno'],
-  frame: ['Frame', 'Moldura'],
-  stripes: ['Stripes', 'Listras'],
-  stripes2: ['Veil', 'Véu'],
-  dots: ['Dots', 'Pontinhos'],
-  waves: ['Waves', 'Ondas'],
-  diagonal: ['Diagonal', 'Diagonal'],
-  grid: ['Grid', 'Grade'],
-  crosshatch: ['Crosshatch', 'Trama'],
-  invert: ['Invert', 'Invertido'],
-  none: ['None', 'Nenhum'],
+  highlighter: ['Highlight', 'Realce', 'Resaltado', 'Surlignage', 'Evidenzia'],
+  sidebar: ['Side bar', 'Barra', 'Barra', 'Barre', 'Barra'],
+  underline: ['Underline', 'Sublinhado', 'Subrayado', 'Souligné', 'Sottolinea'],
+  thin: ['Thin line', 'Linha fina', 'Línea fina', 'Trait fin', 'Riga fine'],
+  thick: ['Bold line', 'Grifo', 'Grueso', 'Trait gras', 'Riga forte'],
+  double: ['Parallel', 'Paralelas', 'Paralelas', 'Parallèles', 'Parallele'],
+  wavy: ['Wavy', 'Ondulado', 'Ondulado', 'Ondulé', 'Ondulato'],
+  zigzag: ['Zigzag', 'Ziguezague', 'Zigzag', 'Zigzag', 'Zigzag'],
+  dashed: ['Dashed', 'Tracejado', 'Guiones', 'Tirets', 'Tratteggio'],
+  dotted: ['Dotted', 'Pontilhado', 'Punteado', 'Pointillé', 'Puntinato'],
+  strike: ['Strikeout', 'Riscado', 'Tachado', 'Barré', 'Barrato'],
+  outline: ['Outline', 'Contorno', 'Contorno', 'Contour', 'Contorno'],
+  frame: ['Frame', 'Moldura', 'Marco', 'Cadre', 'Cornice'],
+  stripes: ['Stripes', 'Listras', 'Rayas', 'Rayures', 'Strisce'],
+  stripes2: ['Veil', 'Véu', 'Velo', 'Voile', 'Velo'],
+  dots: ['Dots', 'Pontinhos', 'Puntos', 'Points', 'Puntini'],
+  waves: ['Waves', 'Ondas', 'Ondas', 'Vagues', 'Onde'],
+  diagonal: ['Diagonal', 'Diagonal', 'Diagonal', 'Diagonale', 'Diagonale'],
+  grid: ['Grid', 'Grade', 'Cuadrícula', 'Grille', 'Griglia'],
+  crosshatch: ['Crosshatch', 'Trama', 'Trama', 'Trame', 'Trama'],
+  invert: ['Invert', 'Invertido', 'Invertido', 'Inversé', 'Invertito'],
+  none: ['None', 'Nenhum', 'Ninguna', 'Aucun', 'Nessuna'],
 };
+const SHORT_LANGS = ['en', 'pt', 'es', 'fr', 'it'];
 // Nome de exemplo da categoria, pelo disfarce. Nos outros idiomas vai o inglês.
-export const phTypeName = (mask, lang) => (MASK_SHORT[mask] || [''])[lang === 'pt' ? 1 : 0];
+export const phTypeName = (mask, lang) => (MASK_SHORT[mask] || [''])[Math.max(0, SHORT_LANGS.indexOf(lang))];
 // O par que vai para o arquivo quando a pessoa não muda o nome.
 export const typePair = (mask) => ({ en: phTypeName(mask, 'en'), pt: phTypeName(mask, 'pt') });
 export const labelPair = (color) => ({ en: phLabelName(color, 'en'), pt: phLabelName(color, 'pt') });

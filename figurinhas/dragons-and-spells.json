@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Dragões, castelos, poções e varinhas para as suas leituras de fantasia.",
-  "en": "Dragons, castles, potions and wands for your fantasy reads."
+  "en": "Dragons, castles, potions and wands for your fantasy reads.",
+  "es": "Dragones, castillos, pociones y varitas para tus lecturas de fantasía.",
+  "fr": "Dragons, châteaux, potions et baguettes pour vos lectures de fantasy.",
+  "it": "Draghi, castelli, pozioni e bacchette per le tue letture fantasy."
  },
  "tags": {
   "pt": [
@@ -11,6 +14,18 @@
   "en": [
    "fantasy",
    "black and white"
+  ],
+  "es": [
+   "fantasía",
+   "blanco y negro"
+  ],
+  "fr": [
+   "fantasy",
+   "noir et blanc"
+  ],
+  "it": [
+   "fantasy",
+   "bianco e nero"
   ]
  }
 }

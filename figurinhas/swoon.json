@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Corações, flores e balões em inglês para os romances, de “Slow burn” a “Only one bed!”.",
-  "en": "Hearts, flowers and balloons for romance, from “Slow burn” to “Only one bed!”."
+  "en": "Hearts, flowers and balloons for romance, from “Slow burn” to “Only one bed!”.",
+  "es": "Corazones, flores y globos en inglés para los romances, de “Slow burn” a “Only one bed!”.",
+  "fr": "Des cœurs, des fleurs et des bulles en anglais pour les romances, de « Slow burn » à « Only one bed! ».",
+  "it": "Cuori, fiori e fumetti in inglese per i romanzi d’amore, da “Slow burn” a “Only one bed!”."
  },
  "tags": {
   "pt": [
@@ -13,6 +16,21 @@
    "romance",
    "balloons",
    "color"
+  ],
+  "es": [
+   "romance",
+   "globos",
+   "a color"
+  ],
+  "fr": [
+   "romance",
+   "bulles",
+   "en couleur"
+  ],
+  "it": [
+   "romance",
+   "fumetti",
+   "a colori"
   ]
  }
 }

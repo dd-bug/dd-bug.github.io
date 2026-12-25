@@ -48,12 +48,12 @@ Il plugin chiede una volta per libro che cosa fare su ogni lato:
 
 ## Scaricare pacchetti pronti
 
-La [biblioteca di sticker](https://dd-bug.github.io/#/biblioteca) (in inglese e portoghese) ha pacchetti pronti, dalle faccine ai draghi. Scarica il **.zip** che ti piace, copialo in **koreader/konnotation/figurinhas/** e apri la finestra degli sticker. Il pacchetto appare lì.
+La [biblioteca di sticker](https://dd-bug.github.io/#/biblioteca) ha pacchetti pronti, dalle faccine ai draghi. Scarica il **.zip** che ti piace, copialo in **koreader/konnotation/figurinhas/** e apri la finestra degli sticker. Il pacchetto appare lì.
 
 ## Usare le tue immagini
 
 Una cartella di immagini è già un pacchetto. Copia la cartella, o un suo **.zip**, in **koreader/konnotation/figurinhas/** e apri la finestra degli sticker.
 
-- Il [creatore di sticker](https://dd-bug.github.io/#/figurinhas) ritaglia, regola e ti dà il **.zip** pronto (in inglese e portoghese). Le tue immagini non escono dal browser.
+- Il [creatore di sticker](https://dd-bug.github.io/#/figurinhas) ritaglia, regola e ti dà il **.zip** pronto. Le tue immagini non escono dal browser.
 - Il formato migliore è PNG con sfondo trasparente e 480 px sul lato più lungo.
 - Dopo aver usato uno sticker, non rinominare né lui né la sua cartella. È con quel nome che la nota lo trova.

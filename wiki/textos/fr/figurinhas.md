@@ -48,12 +48,12 @@ Le plugin demande une fois par livre quoi faire de chaque côté :
 
 ## Télécharger des packs prêts
 
-La [bibliothèque de stickers](https://dd-bug.github.io/#/biblioteca) (en anglais et en portugais) propose des packs prêts à l’emploi, des smileys aux dragons. Téléchargez le **.zip** qui vous plaît, copiez-le dans **koreader/konnotation/figurinhas/** et ouvrez la fenêtre des stickers. Le pack y apparaît.
+La [bibliothèque de stickers](https://dd-bug.github.io/#/biblioteca) propose des packs prêts à l’emploi, des smileys aux dragons. Téléchargez le **.zip** qui vous plaît, copiez-le dans **koreader/konnotation/figurinhas/** et ouvrez la fenêtre des stickers. Le pack y apparaît.
 
 ## Utiliser vos images
 
 Un dossier d’images est déjà un pack. Copiez le dossier, ou un **.zip** de celui-ci, dans **koreader/konnotation/figurinhas/** et ouvrez la fenêtre des stickers.
 
-- Le [créateur de stickers](https://dd-bug.github.io/#/figurinhas) recadre, ajuste et vous donne le **.zip** prêt (en anglais et en portugais). Vos images ne quittent pas le navigateur.
+- Le [créateur de stickers](https://dd-bug.github.io/#/figurinhas) recadre, ajuste et vous donne le **.zip** prêt. Vos images ne quittent pas le navigateur.
 - Le meilleur format est le PNG à fond transparent, avec 480 px sur le grand côté.
 - Après avoir utilisé un sticker, ne le renommez pas, ni son dossier. C’est par ce nom que la note le retrouve.

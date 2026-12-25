@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Bichos e monstrinhos engraçados, feitos à mão e cheios de cor.",
-  "en": "Funny hand-drawn animals and little monsters, full of color."
+  "en": "Funny hand-drawn animals and little monsters, full of color.",
+  "es": "Animales y monstruitos divertidos, hechos a mano y llenos de color.",
+  "fr": "Des animaux et des petits monstres rigolos, dessinés à la main et pleins de couleurs.",
+  "it": "Animali e mostriciattoli buffi, disegnati a mano e pieni di colore."
  },
  "tags": {
   "pt": [
@@ -15,6 +18,24 @@
    "animals",
    "doodles",
    "color"
+  ],
+  "es": [
+   "divertido",
+   "animales",
+   "garabatos",
+   "a color"
+  ],
+  "fr": [
+   "rigolo",
+   "animaux",
+   "gribouillis",
+   "en couleur"
+  ],
+  "it": [
+   "buffo",
+   "animali",
+   "scarabocchi",
+   "a colori"
   ]
  }
 }

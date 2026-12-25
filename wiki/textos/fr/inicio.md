@@ -20,5 +20,5 @@ Première fois ? Voyez comment [installer](instalar) et faire la [configuration 
 
 - [Surligner un passage](marcar) : du premier geste jusqu’au retour à l’histoire.
 - [Presets](presets) : choisissez une façon de lire, ou créez la vôtre.
-- [Créateur de presets et de stickers](https://dd-bug.github.io/) : faites les vôtres sur ordinateur ou téléphone (en anglais et en portugais).
+- [Créateur de presets et de stickers](https://dd-bug.github.io/) : faites les vôtres sur ordinateur ou téléphone.
 - [Questions et problèmes](perguntas) : les réponses courtes.

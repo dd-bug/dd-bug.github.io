@@ -14,10 +14,13 @@ Os pacotes desta pasta aparecem na página **Biblioteca** do site, prontos para 
 
 ```json
 {
- "description": { "pt": "Gatos preguiçosos para uma leitura tranquila.", "en": "Lazy cats for a quiet read." },
- "tags": { "pt": ["fofo", "animais"], "en": ["cute", "animals"] }
+ "description": { "pt": "Gatos preguiçosos para uma leitura tranquila.", "en": "Lazy cats for a quiet read.", "es": "…", "fr": "…", "it": "…" },
+ "tags": { "pt": ["fofo", "animais"], "en": ["cute", "animals"], "es": ["mono", "animales"], "fr": ["mignon", "animaux"], "it": ["carino", "animali"] }
 }
 ```
+
+Os nomes das figurinhas em espanhol, francês e italiano ficam em `tools/nomes-figurinhas.txt`, uma linha para cada nome em
+inglês. Valem só para o site: dentro do `.zip` os nomes continuam os do pacote.
 
 O programa refaz o `index.json` (a lista) e a pasta `miniaturas/`. Não mexa nesses dois à mão.
 Para tirar um pacote, apague os arquivos dele e rode de novo. Sem nenhum pacote, o site não mostra a Biblioteca.

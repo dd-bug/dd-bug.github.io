@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Balões de fala com reações bem brasileiras, como “Eita!” e “Só mais um capítulo”.",
-  "en": "Speech balloons with quick reactions in Brazilian Portuguese, like “Eita!” and “Kkkk”."
+  "en": "Speech balloons with quick reactions in Brazilian Portuguese, like “Eita!” and “Kkkk”.",
+  "es": "Globos con reacciones muy brasileñas, en portugués, como “Eita!” y “Kkkk”.",
+  "fr": "Des bulles avec des réactions bien brésiliennes, en portugais, comme « Eita! » et « Kkkk ».",
+  "it": "Fumetti con reazioni tipicamente brasiliane, in portoghese, come “Eita!” e “Kkkk”."
  },
  "tags": {
   "pt": [
@@ -13,6 +16,21 @@
    "balloons",
    "feelings",
    "black and white"
+  ],
+  "es": [
+   "globos",
+   "emociones",
+   "blanco y negro"
+  ],
+  "fr": [
+   "bulles",
+   "émotions",
+   "noir et blanc"
+  ],
+  "it": [
+   "fumetti",
+   "emozioni",
+   "bianco e nero"
   ]
  }
 }

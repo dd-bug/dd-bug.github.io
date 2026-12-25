@@ -20,5 +20,5 @@ Cada página de esta wiki trata un tema, con las pantallas en el idioma que elij
 
 - [Destacar un pasaje](marcar): desde el primer toque hasta volver a la historia.
 - [Presets](presets): elige una forma de leer, o crea la tuya.
-- [Creador de presets y de stickers](https://dd-bug.github.io/): crea los tuyos en el ordenador o en el móvil (en inglés y portugués).
+- [Creador de presets y de stickers](https://dd-bug.github.io/): crea los tuyos en el ordenador o en el móvil.
 - [Preguntas y problemas](perguntas): las respuestas cortas.

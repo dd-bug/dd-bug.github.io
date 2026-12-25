@@ -32,7 +32,7 @@ Les étiquettes ne sont pas écrites dans le livre. Changez un nom dans le prese
 ## Créer le vôtre
 
 - **Sur l’appareil :** modifiez un preset et touchez **Enregistrer comme mon preset**.
-- **Dans le navigateur :** le [créateur de presets](https://dd-bug.github.io/) montre le panneau pendant que vous écrivez (en anglais et en portugais). Copiez le fichier **.json** dans **koreader/konnotation/presets/**.
+- **Dans le navigateur :** le [créateur de presets](https://dd-bug.github.io/) montre le panneau pendant que vous écrivez. Copiez le fichier **.json** dans **koreader/konnotation/presets/**.
 - **À partir d’un exemple :** il y en a [cinq tout prêts](https://github.com/dd-bug/konnotation.koplugin/tree/main/docs/presets-de-exemplo), comme club de lecture et apprendre une langue.
 
 > Il y a quatre catégories au maximum, car KOReader a quatre styles de surlignage. Chacune peut avoir jusqu’à dix étiquettes, une par couleur.

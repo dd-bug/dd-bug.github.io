@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Rabiscos simples de caneta: carinhas, corações, estrelas e sinais para a margem.",
-  "en": "Simple pen scribbles: faces, hearts, stars and signs for the margin."
+  "en": "Simple pen scribbles: faces, hearts, stars and signs for the margin.",
+  "es": "Garabatos sencillos a bolígrafo: caritas, corazones, estrellas y signos para el margen.",
+  "fr": "De simples gribouillis au stylo : visages, cœurs, étoiles et signes pour la marge.",
+  "it": "Semplici scarabocchi a penna: faccine, cuori, stelle e segni per il margine."
  },
  "tags": {
   "pt": [
@@ -13,6 +16,21 @@
    "doodles",
    "feelings",
    "black and white"
+  ],
+  "es": [
+   "garabatos",
+   "emociones",
+   "blanco y negro"
+  ],
+  "fr": [
+   "gribouillis",
+   "émotions",
+   "noir et blanc"
+  ],
+  "it": [
+   "scarabocchi",
+   "emozioni",
+   "bianco e nero"
   ]
  }
 }

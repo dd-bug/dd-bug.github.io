@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Bichinhos e objetos de bochecha rosada, em cores suaves.",
-  "en": "Rosy-cheeked animals and little things in soft colors."
+  "en": "Rosy-cheeked animals and little things in soft colors.",
+  "es": "Animalitos y objetos de mejillas sonrosadas, en colores suaves.",
+  "fr": "Des petits animaux et objets aux joues roses, en couleurs douces.",
+  "it": "Animaletti e oggetti dalle guance rosa, in colori tenui."
  },
  "tags": {
   "pt": [
@@ -13,6 +16,21 @@
    "cute",
    "animals",
    "color"
+  ],
+  "es": [
+   "mono",
+   "animales",
+   "a color"
+  ],
+  "fr": [
+   "mignon",
+   "animaux",
+   "en couleur"
+  ],
+  "it": [
+   "carino",
+   "animali",
+   "a colori"
   ]
  }
 }

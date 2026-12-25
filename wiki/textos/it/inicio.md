@@ -20,5 +20,5 @@ Ogni pagina di questa wiki tratta un argomento, con le schermate nella lingua sc
 
 - [Evidenziare un passaggio](marcar): dal primo tocco fino al ritorno alla storia.
 - [Preset](presets): scegli un modo di leggere, o crea il tuo.
-- [Creatore di preset e sticker](https://dd-bug.github.io/): crea i tuoi al computer o al telefono (in inglese e portoghese).
+- [Creatore di preset e sticker](https://dd-bug.github.io/): crea i tuoi al computer o al telefono.
 - [Domande e problemi](perguntas): le risposte brevi.

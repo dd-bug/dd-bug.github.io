@@ -7,8 +7,8 @@ const prefs = () => { try { return JSON.parse(localStorage.getItem(PREFS) || '{}
 const remember = (k, v) => { try { localStorage.setItem(PREFS, JSON.stringify({ ...prefs(), [k]: v })); } catch { /* sem guardar */ } };
 
 function firstLang() {
-  const saved = prefs().wiki;
-  if (LANGS[saved]) return saved;
+  const { wiki, ui } = prefs();
+  for (const saved of [wiki, ui]) if (LANGS[saved]) return saved;
   for (const l of navigator.languages || [navigator.language || 'en']) {
     const code = l.slice(0, 2).toLowerCase();
     if (LANGS[code]) return code;
@@ -29,17 +29,17 @@ const PLACES = [
   ['wiki', '', line('<path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/>')],
 ];
 const MENU = line('<path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/>');
+const DOWN = line('<path d="m6 9 6 6 6-6"/>'); // Lucide: chevron-down
 
 document.body.insertAdjacentHTML('beforeend', `
   <header class="top">
-    <button type="button" class="iconbtn open">${MENU}</button>
     <a class="brand"><svg class="logo" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${LOGO}"/></svg><b>KOnnotation Suite</b></a>
     <nav class="modes"></nav>
     <span class="spacer"></span>
     <button type="button" class="iconbtn theme"></button>
     <select class="lang">${Object.entries(LANGS).map(([k, v]) => `<option value="${k}" lang="${k}">${v}</option>`).join('')}</select>
   </header>
-  <div class="frame"><nav class="side"></nav><main tabindex="-1"></main></div>
+  <div class="frame"><div class="topics"><button type="button" class="open" aria-controls="temas">${MENU}<span></span><b></b>${DOWN}</button><nav class="side" id="temas"></nav></div><main tabindex="-1"></main></div>
   <dialog class="big"><button type="button" class="closebig"></button><img alt=""></dialog>`);
 const $ = (s) => document.querySelector(s);
 const side = $('.side'), main = $('main'), pick = $('.lang'), big = $('.big'), openBtn = $('.open'), themeBtn = $('.theme');
@@ -58,7 +58,9 @@ function drawFrame() {
   document.documentElement.lang = lang;
   pick.value = lang;
   pick.setAttribute('aria-label', ui.language);
-  openBtn.setAttribute('aria-label', ui.menu);
+  // No celular, a barra diz o que abre (todos os temas) e onde a pessoa está.
+  openBtn.querySelector('span').textContent = ui.menu;
+  openBtn.querySelector('b').textContent = (PAGES.find((p) => p.id === page) || PAGES[0]).name[lang];
   side.setAttribute('aria-label', ui.menu);
   $('.brand').href = `#/${lang}/inicio`;
   $('.modes').setAttribute('aria-label', ui.places);
@@ -102,11 +104,19 @@ async function show() {
 function setMenu(on) {
   document.body.classList.toggle('menu', on);
   openBtn.setAttribute('aria-expanded', String(on));
+  if (on) side.scrollTop = 0;
+  // No celular, a lista usa toda a altura que sobra embaixo da barra.
+  side.style.maxHeight = on ? `${window.innerHeight - openBtn.getBoundingClientRect().bottom}px` : '';
+  // O tema aberto já aparece na lista, mesmo que seja um dos últimos.
+  const now = on && side.querySelector('[aria-current]');
+  if (now) side.scrollTop = Math.max(0, now.offsetTop + now.offsetHeight + 60 - side.clientHeight);
 }
 
 openBtn.onclick = () => setMenu(!document.body.classList.contains('menu'));
 side.onclick = (e) => { if (e.target.closest('a')) setMenu(false); };
-pick.onchange = () => { remember('wiki', pick.value); location.hash = `#/${pick.value}/${page}`; };
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.body.classList.contains('menu')) { setMenu(false); openBtn.focus(); } });
+document.addEventListener('click', (e) => { if (!e.target.closest('.topics')) setMenu(false); });
+pick.onchange = () => { remember('wiki', pick.value); remember('ui', pick.value); /* vale para o site inteiro */ location.hash = `#/${pick.value}/${page}`; };
 themeBtn.onclick = () => {
   const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   document.documentElement.dataset.theme = next;

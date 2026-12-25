@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Gatos cheios de expressão e muitos outros bichos, da coruja ao bicho-preguiça.",
-  "en": "Cats with a lot to say and many other animals, from owls to sloths."
+  "en": "Cats with a lot to say and many other animals, from owls to sloths.",
+  "es": "Gatos muy expresivos y muchos otros animales, del búho al perezoso.",
+  "fr": "Des chats très expressifs et beaucoup d’autres animaux, du hibou au paresseux.",
+  "it": "Gatti molto espressivi e tanti altri animali, dal gufo al bradipo."
  },
  "tags": {
   "pt": [
@@ -13,6 +16,21 @@
    "animals",
    "feelings",
    "color"
+  ],
+  "es": [
+   "animales",
+   "emociones",
+   "a color"
+  ],
+  "fr": [
+   "animaux",
+   "émotions",
+   "en couleur"
+  ],
+  "it": [
+   "animali",
+   "emozioni",
+   "a colori"
   ]
  }
 }

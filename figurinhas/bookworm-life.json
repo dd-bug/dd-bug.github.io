@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "A vida de quem lê: pilhas de livros, estrelas para dar nota e balões em inglês, como “TBR” e “One more page”.",
-  "en": "A reader's life: piles of books, star ratings and balloons like “TBR” and “One more page”."
+  "en": "A reader's life: piles of books, star ratings and balloons like “TBR” and “One more page”.",
+  "es": "La vida de quien lee: pilas de libros, estrellas para puntuar y globos en inglés, como “TBR” y “One more page”.",
+  "fr": "La vie de lecteur : des piles de livres, des étoiles pour noter et des bulles en anglais, comme « TBR » et « One more page ».",
+  "it": "La vita di chi legge: pile di libri, stelle per dare un voto e fumetti in inglese, come “TBR” e “One more page”."
  },
  "tags": {
   "pt": [
@@ -13,6 +16,21 @@
    "books",
    "balloons",
    "black and white"
+  ],
+  "es": [
+   "libros",
+   "globos",
+   "blanco y negro"
+  ],
+  "fr": [
+   "livres",
+   "bulles",
+   "noir et blanc"
+  ],
+  "it": [
+   "libri",
+   "fumetti",
+   "bianco e nero"
   ]
  }
 }

@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Carinhas coloridas para cada emoção da leitura, do riso ao choro.",
-  "en": "Colorful faces for every feeling a book gives you, from laughing to crying."
+  "en": "Colorful faces for every feeling a book gives you, from laughing to crying.",
+  "es": "Caritas de colores para cada emoción de la lectura, de la risa al llanto.",
+  "fr": "Des visages colorés pour chaque émotion de lecture, du rire aux larmes.",
+  "it": "Faccine colorate per ogni emozione della lettura, dal riso al pianto."
  },
  "tags": {
   "pt": [
@@ -11,6 +14,18 @@
   "en": [
    "feelings",
    "color"
+  ],
+  "es": [
+   "emociones",
+   "a color"
+  ],
+  "fr": [
+   "émotions",
+   "en couleur"
+  ],
+  "it": [
+   "emozioni",
+   "a colori"
   ]
  }
 }

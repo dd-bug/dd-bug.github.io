@@ -32,7 +32,7 @@ Las etiquetas no se graban en el libro. Cambias el nombre en el preset, y todos 
 ## Crear el tuyo
 
 - **En el dispositivo:** cambia un preset y toca **Guardar como mi preset**.
-- **En el navegador:** el [creador de presets](https://dd-bug.github.io/) muestra el panel mientras escribes (en inglés y portugués). Copia el archivo **.json** en **koreader/konnotation/presets/**.
+- **En el navegador:** el [creador de presets](https://dd-bug.github.io/) muestra el panel mientras escribes. Copia el archivo **.json** en **koreader/konnotation/presets/**.
 - **A partir de un ejemplo:** hay [cinco listos](https://github.com/dd-bug/konnotation.koplugin/tree/main/docs/presets-de-exemplo), como club de lectura y aprender un idioma.
 
 > Son hasta cuatro categorías porque KOReader tiene cuatro estilos de destacado. Cada una puede tener hasta diez etiquetas, una por color.

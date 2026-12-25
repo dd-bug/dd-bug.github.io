@@ -55,7 +55,7 @@ export function setText(obj, field, lang, text, { required = false } = {}) {
 export function blankPreset(lang) {
   return {
     format: FORMAT,
-    id: lang === 'pt' ? 'meu-preset' : 'my-preset',
+    id: slugify(phPresetName(lang)),
     name: {},
     types: SLOTS.map(({ slot, native }) => ({
       slot, tab: slot, enabled: true, name: {}, mask: native, margin: { kind: 'none' },
@@ -159,14 +159,20 @@ export function setPresetName(p, lang, text) {
   if (text) for (const l of langs) p.name[l] = text;
 }
 
-// Nome que a pessoa não mudou: em branco, ou o par de fábrica exato (inglês e português, nada mais),
+// Nome que a pessoa não mudou: em branco, ou o par de fábrica exato (inglês e português),
 // de qualquer disfarce para a categoria, ou da cor dele para o rótulo. É assim que o plugin reconhece:
-// se faltar um idioma, entrar um terceiro ou mudar uma letra, é nome escolhido pela pessoa.
+// se faltar um dos dois, entrar outro idioma ou mudar uma letra, é nome escolhido pela pessoa.
 const isBlank = (value) => langsOf(value).length === 0;
-const fitsPair = (value, pair) => isBlank(value) || (!!value && typeof value === 'object'
-  && langsOf(value).length === 2 && value.en === pair.en && value.pt === pair.pt);
-export const typeNameIsDefault = (t) => [...Object.keys(MASK_SHORT).map(typePair), ...OLD_TYPE_PAIRS].some((pair) => fitsPair(t.name, pair));
-export const labelNameIsDefault = (l) => fitsPair(l.label, labelPair(l.color));
+// name(idioma): o nome de fábrica. Espanhol, francês e italiano podem faltar; se vierem, têm de ser os de fábrica.
+const EXTRA = ['es', 'fr', 'it'];
+const fitsPair = (value, pair, name) => isBlank(value) || (!!value && typeof value === 'object'
+  && value.en === pair.en && value.pt === pair.pt
+  && langsOf(value).every((l) => l === 'en' || l === 'pt' || (EXTRA.includes(l) && !!name && value[l] === name(l))));
+export const typeNameIsDefault = (t) => Object.keys(MASK_SHORT).some((m) => fitsPair(t.name, typePair(m), (l) => phTypeName(m, l)))
+  || OLD_TYPE_PAIRS.some((pair) => fitsPair(t.name, pair));
+export const labelNameIsDefault = (l) => fitsPair(l.label, labelPair(l.color), (lang) => phLabelName(l.color, lang));
+// O nome de fábrica de agora: o par, e os outros idiomas que o texto já tinha.
+const factory = (old, pair, name) => ({ ...pair, ...Object.fromEntries(EXTRA.filter((l) => langsOf(old).includes(l)).map((l) => [l, name(l)])) });
 
 export const typeName = (t, lang) => (typeNameIsDefault(t) ? '' : textIn(t.name, lang)) || phTypeName(maskOf(t), lang);
 export const labelName = (l, lang) => (labelNameIsDefault(l) ? '' : textIn(l.label, lang)) || phLabelName(l.color, lang);
@@ -182,11 +188,11 @@ export function withDefaults(preset, lang) {
   for (const l of new Set([...allLangs(p), lang])) if (!textIn(p.name, l)) setText(p, 'name', l, name, { required: true });
   for (const t of Array.isArray(p.types) ? p.types : []) {
     if (!t || typeof t !== 'object') continue;
-    if (typeNameIsDefault(t)) t.name = typePair(maskOf(t));
+    if (typeNameIsDefault(t)) t.name = factory(t.name, typePair(maskOf(t)), (x) => phTypeName(maskOf(t), x));
     else fill(t, 'name', phTypeName(maskOf(t), lang));
     for (const l of Array.isArray(t.labels) ? t.labels : []) {
       if (!l || typeof l !== 'object') continue;
-      if (labelNameIsDefault(l)) l.label = labelPair(l.color);
+      if (labelNameIsDefault(l)) l.label = factory(l.label, labelPair(l.color), (x) => phLabelName(l.color, x));
       else fill(l, 'label', phLabelName(l.color, lang));
     }
   }

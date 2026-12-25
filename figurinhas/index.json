@@ -11,6 +11,9 @@
    {
     "img": "in-love.webp",
     "name": {
+     "es": "con ojos de amor",
+     "fr": "sous le charme",
+     "it": "con gli occhi a cuore",
      "en": "in love",
      "pt": "apaixonado"
     }
@@ -18,6 +21,9 @@
    {
     "img": "loved.webp",
     "name": {
+     "es": "lleno de amor",
+     "fr": "plein d’amour",
+     "it": "pieno d’amore",
      "en": "loved",
      "pt": "cheio de amor"
     }
@@ -25,6 +31,9 @@
    {
     "img": "blowing-a-kiss.webp",
     "name": {
+     "es": "mandando un beso",
+     "fr": "envoie un baiser",
+     "it": "manda un bacio",
      "en": "blowing a kiss",
      "pt": "mandando beijo"
     }
@@ -32,6 +41,9 @@
    {
     "img": "happy.webp",
     "name": {
+     "es": "feliz",
+     "fr": "heureux",
+     "it": "felice",
      "en": "happy",
      "pt": "feliz"
     }
@@ -39,6 +51,9 @@
    {
     "img": "laughing.webp",
     "name": {
+     "es": "riendo",
+     "fr": "rit",
+     "it": "ride",
      "en": "laughing",
      "pt": "rindo"
     }
@@ -46,6 +61,9 @@
    {
     "img": "tears-of-joy.webp",
     "name": {
+     "es": "llorando de risa",
+     "fr": "pleure de rire",
+     "it": "piange dal ridere",
      "en": "tears of joy",
      "pt": "chorando de rir"
     }
@@ -53,6 +71,9 @@
    {
     "img": "giggle.webp",
     "name": {
+     "es": "risita",
+     "fr": "petit rire",
+     "it": "risatina",
      "en": "giggle",
      "pt": "risadinha"
     }
@@ -60,6 +81,9 @@
    {
     "img": "relieved.webp",
     "name": {
+     "es": "aliviado",
+     "fr": "soulagé",
+     "it": "sollevato",
      "en": "relieved",
      "pt": "aliviado"
     }
@@ -67,6 +91,9 @@
    {
     "img": "phew.webp",
     "name": {
+     "es": "uf",
+     "fr": "ouf",
+     "it": "fiuu",
      "en": "phew",
      "pt": "ufa"
     }
@@ -74,6 +101,9 @@
    {
     "img": "moved.webp",
     "name": {
+     "es": "conmovido",
+     "fr": "ému",
+     "it": "commosso",
      "en": "moved",
      "pt": "emocionado"
     }
@@ -81,6 +111,9 @@
    {
     "img": "pleading.webp",
     "name": {
+     "es": "ojos suplicantes",
+     "fr": "yeux suppliants",
+     "it": "occhi supplicanti",
      "en": "pleading",
      "pt": "olhos pidões"
     }
@@ -88,6 +121,9 @@
    {
     "img": "sad.webp",
     "name": {
+     "es": "triste",
+     "fr": "triste",
+     "it": "triste",
      "en": "sad",
      "pt": "triste"
     }
@@ -95,6 +131,9 @@
    {
     "img": "sobbing.webp",
     "name": {
+     "es": "llorando a mares",
+     "fr": "pleure à chaudes larmes",
+     "it": "piange a dirotto",
      "en": "sobbing",
      "pt": "chorando muito"
     }
@@ -102,6 +141,9 @@
    {
     "img": "disappointed.webp",
     "name": {
+     "es": "decepcionado",
+     "fr": "déçu",
+     "it": "deluso",
      "en": "disappointed",
      "pt": "decepcionado"
     }
@@ -109,6 +151,9 @@
    {
     "img": "shocked.webp",
     "name": {
+     "es": "impactado",
+     "fr": "choqué",
+     "it": "scioccato",
      "en": "shocked",
      "pt": "chocado"
     }
@@ -116,6 +161,9 @@
    {
     "img": "surprised.webp",
     "name": {
+     "es": "sorprendido",
+     "fr": "surpris",
+     "it": "sorpreso",
      "en": "surprised",
      "pt": "surpreso"
     }
@@ -123,6 +171,9 @@
    {
     "img": "blushing.webp",
     "name": {
+     "es": "sonrojado",
+     "fr": "rougit",
+     "it": "arrossisce",
      "en": "blushing",
      "pt": "sem graça"
     }
@@ -130,6 +181,9 @@
    {
     "img": "mind-blown.webp",
     "name": {
+     "es": "cabeza que explota",
+     "fr": "tête qui explose",
+     "it": "testa che esplode",
      "en": "mind blown",
      "pt": "cabeça explodindo"
     }
@@ -137,6 +191,9 @@
    {
     "img": "spinning.webp",
     "name": {
+     "es": "mareado",
+     "fr": "étourdi",
+     "it": "frastornato",
      "en": "spinning",
      "pt": "tonto"
     }
@@ -144,6 +201,9 @@
    {
     "img": "shaken.webp",
     "name": {
+     "es": "sacudido",
+     "fr": "secoué",
+     "it": "scosso",
      "en": "shaken",
      "pt": "abalado"
     }
@@ -151,6 +211,9 @@
    {
     "img": "thinking.webp",
     "name": {
+     "es": "pensando",
+     "fr": "réfléchit",
+     "it": "pensa",
      "en": "thinking",
      "pt": "pensando"
     }
@@ -158,6 +221,9 @@
    {
     "img": "suspicious.webp",
     "name": {
+     "es": "sospechoso",
+     "fr": "soupçonneux",
+     "it": "sospettoso",
      "en": "suspicious",
      "pt": "desconfiado"
     }
@@ -165,6 +231,9 @@
    {
     "img": "investigating.webp",
     "name": {
+     "es": "investigando",
+     "fr": "enquête",
+     "it": "indaga",
      "en": "investigating",
      "pt": "investigando"
     }
@@ -172,6 +241,9 @@
    {
     "img": "peeking.webp",
     "name": {
+     "es": "espiando",
+     "fr": "jette un œil",
+     "it": "sbircia",
      "en": "peeking",
      "pt": "espiando"
     }
@@ -179,6 +251,9 @@
    {
     "img": "smirk.webp",
     "name": {
+     "es": "sonrisa de lado",
+     "fr": "sourire en coin",
+     "it": "sorrisetto",
      "en": "smirk",
      "pt": "sorriso de lado"
     }
@@ -186,6 +261,9 @@
    {
     "img": "eye-roll.webp",
     "name": {
+     "es": "ojos en blanco",
+     "fr": "yeux au ciel",
+     "it": "occhi al cielo",
      "en": "eye roll",
      "pt": "revirando os olhos"
     }
@@ -193,6 +271,9 @@
    {
     "img": "bored.webp",
     "name": {
+     "es": "aburrido",
+     "fr": "lassé",
+     "it": "annoiato",
      "en": "bored",
      "pt": "sem paciência"
     }
@@ -200,6 +281,9 @@
    {
     "img": "awkward.webp",
     "name": {
+     "es": "qué situación",
+     "fr": "quel malaise",
+     "it": "che imbarazzo",
      "en": "awkward",
      "pt": "que situação"
     }
@@ -207,6 +291,9 @@
    {
     "img": "annoyed.webp",
     "name": {
+     "es": "resoplando",
+     "fr": "agacé",
+     "it": "seccato",
      "en": "annoyed",
      "pt": "bufando"
     }
@@ -214,6 +301,9 @@
    {
     "img": "angry.webp",
     "name": {
+     "es": "enfadado",
+     "fr": "en colère",
+     "it": "arrabbiato",
      "en": "angry",
      "pt": "bravo"
     }
@@ -221,6 +311,9 @@
    {
     "img": "melting.webp",
     "name": {
+     "es": "derritiéndose",
+     "fr": "fond",
+     "it": "si scioglie",
      "en": "melting",
      "pt": "derretendo"
     }
@@ -228,6 +321,9 @@
    {
     "img": "secret.webp",
     "name": {
+     "es": "boca cerrada",
+     "fr": "bouche cousue",
+     "it": "bocca cucita",
      "en": "secret",
      "pt": "boca fechada"
     }
@@ -235,6 +331,9 @@
    {
     "img": "hush.webp",
     "name": {
+     "es": "silencio",
+     "fr": "chut",
+     "it": "silenzio",
      "en": "hush",
      "pt": "silêncio"
     }
@@ -242,6 +341,9 @@
    {
     "img": "cool.webp",
     "name": {
+     "es": "con estilo",
+     "fr": "stylé",
+     "it": "alla moda",
      "en": "cool",
      "pt": "estiloso"
     }
@@ -249,6 +351,9 @@
    {
     "img": "smart.webp",
     "name": {
+     "es": "inteligente",
+     "fr": "futé",
+     "it": "intelligente",
      "en": "smart",
      "pt": "inteligente"
     }
@@ -256,6 +361,9 @@
    {
     "img": "celebrating.webp",
     "name": {
+     "es": "de fiesta",
+     "fr": "fait la fête",
+     "it": "festeggia",
      "en": "celebrating",
      "pt": "festejando"
     }
@@ -263,6 +371,9 @@
    {
     "img": "mischief.webp",
     "name": {
+     "es": "tramando algo",
+     "fr": "prépare un coup",
+     "it": "ne combina una",
      "en": "mischief",
      "pt": "aprontando"
     }
@@ -270,6 +381,9 @@
    {
     "img": "broken-heart.webp",
     "name": {
+     "es": "corazón roto",
+     "fr": "cœur brisé",
+     "it": "cuore spezzato",
      "en": "broken heart",
      "pt": "coração partido"
     }
@@ -277,6 +391,9 @@
    {
     "img": "watching.webp",
     "name": {
+     "es": "atento",
+     "fr": "à l’affût",
+     "it": "all’erta",
      "en": "watching",
      "pt": "de olho"
     }
@@ -284,6 +401,9 @@
    {
     "img": "sleepy.webp",
     "name": {
+     "es": "con sueño",
+     "fr": "a sommeil",
+     "it": "assonnato",
      "en": "sleepy",
      "pt": "com sono"
     }
@@ -291,7 +411,10 @@
   ],
   "description": {
    "pt": "Carinhas coloridas para cada emoção da leitura, do riso ao choro.",
-   "en": "Colorful faces for every feeling a book gives you, from laughing to crying."
+   "en": "Colorful faces for every feeling a book gives you, from laughing to crying.",
+   "es": "Caritas de colores para cada emoción de la lectura, de la risa al llanto.",
+   "fr": "Des visages colorés pour chaque émotion de lecture, du rire aux larmes.",
+   "it": "Faccine colorate per ogni emozione della lettura, dal riso al pianto."
   },
   "tags": {
    "pt": [
@@ -301,6 +424,18 @@
    "en": [
     "feelings",
     "color"
+   ],
+   "es": [
+    "emociones",
+    "a color"
+   ],
+   "fr": [
+    "émotions",
+    "en couleur"
+   ],
+   "it": [
+    "emozioni",
+    "a colori"
    ]
   }
  },
@@ -316,6 +451,9 @@
    {
     "img": "reader.webp",
     "name": {
+     "es": "leyendo",
+     "fr": "en pleine lecture",
+     "it": "sta leggendo",
      "en": "reader",
      "pt": "lendo"
     }
@@ -323,6 +461,9 @@
    {
     "img": "five-stars.webp",
     "name": {
+     "es": "cinco estrellas",
+     "fr": "cinq étoiles",
+     "it": "cinque stelle",
      "en": "five stars",
      "pt": "cinco estrelas"
     }
@@ -330,6 +471,9 @@
    {
     "img": "four-stars.webp",
     "name": {
+     "es": "cuatro estrellas",
+     "fr": "quatre étoiles",
+     "it": "quattro stelle",
      "en": "four stars",
      "pt": "quatro estrelas"
     }
@@ -337,6 +481,9 @@
    {
     "img": "three-stars.webp",
     "name": {
+     "es": "tres estrellas",
+     "fr": "trois étoiles",
+     "it": "tre stelle",
      "en": "three stars",
      "pt": "três estrelas"
     }
@@ -344,6 +491,9 @@
    {
     "img": "two-stars.webp",
     "name": {
+     "es": "dos estrellas",
+     "fr": "deux étoiles",
+     "it": "due stelle",
      "en": "two stars",
      "pt": "duas estrelas"
     }
@@ -351,6 +501,9 @@
    {
     "img": "one-star.webp",
     "name": {
+     "es": "una estrella",
+     "fr": "une étoile",
+     "it": "una stella",
      "en": "one star",
      "pt": "uma estrela"
     }
@@ -358,6 +511,9 @@
    {
     "img": "favorite.webp",
     "name": {
+     "es": "favorito",
+     "fr": "coup de cœur",
+     "it": "preferito",
      "en": "favorite",
      "pt": "favorito"
     }
@@ -365,6 +521,9 @@
    {
     "img": "book-pile.webp",
     "name": {
+     "es": "pila de libros",
+     "fr": "pile de livres",
+     "it": "pila di libri",
      "en": "book pile",
      "pt": "pilha de livros"
     }
@@ -372,6 +531,9 @@
    {
     "img": "bookshelf.webp",
     "name": {
+     "es": "estantería",
+     "fr": "étagère",
+     "it": "scaffale",
      "en": "bookshelf",
      "pt": "estante"
     }
@@ -379,6 +541,9 @@
    {
     "img": "magical-read.webp",
     "name": {
+     "es": "lectura mágica",
+     "fr": "lecture magique",
+     "it": "lettura magica",
      "en": "magical read",
      "pt": "leitura mágica"
     }
@@ -386,6 +551,9 @@
    {
     "img": "armchair.webp",
     "name": {
+     "es": "sillón",
+     "fr": "fauteuil",
+     "it": "poltrona",
      "en": "armchair",
      "pt": "poltrona"
     }
@@ -393,6 +561,9 @@
    {
     "img": "reading-lamp.webp",
     "name": {
+     "es": "lámpara de lectura",
+     "fr": "lampe de lecture",
+     "it": "lampada da lettura",
      "en": "reading lamp",
      "pt": "abajur"
     }
@@ -400,6 +571,9 @@
    {
     "img": "coffee.webp",
     "name": {
+     "es": "café",
+     "fr": "café",
+     "it": "caffè",
      "en": "coffee",
      "pt": "café"
     }
@@ -407,6 +581,9 @@
    {
     "img": "up-late.webp",
     "name": {
+     "es": "en vela",
+     "fr": "nuit blanche",
+     "it": "notte in bianco",
      "en": "up late",
      "pt": "virando a noite"
     }
@@ -414,6 +591,9 @@
    {
     "img": "fell-asleep-reading.webp",
     "name": {
+     "es": "me dormí leyendo",
+     "fr": "endormi en lisant",
+     "it": "addormentato leggendo",
      "en": "fell asleep reading",
      "pt": "dormi lendo"
     }
@@ -421,6 +601,9 @@
    {
     "img": "flashlight.webp",
     "name": {
+     "es": "linterna",
+     "fr": "lampe de poche",
+     "it": "torcia",
      "en": "flashlight",
      "pt": "lanterna"
     }
@@ -428,6 +611,9 @@
    {
     "img": "late-again.webp",
     "name": {
+     "es": "otra vez tarde",
+     "fr": "encore en retard",
+     "it": "di nuovo in ritardo",
      "en": "late again",
      "pt": "perdi a hora"
     }
@@ -435,6 +621,9 @@
    {
     "img": "phone-off.webp",
     "name": {
+     "es": "móvil apagado",
+     "fr": "téléphone éteint",
+     "it": "telefono spento",
      "en": "phone off",
      "pt": "celular desligado"
     }
@@ -442,6 +631,9 @@
    {
     "img": "audiobook.webp",
     "name": {
+     "es": "audiolibro",
+     "fr": "livre audio",
+     "it": "audiolibro",
      "en": "audiobook",
      "pt": "audiolivro"
     }
@@ -449,6 +641,9 @@
    {
     "img": "low-battery.webp",
     "name": {
+     "es": "sin batería",
+     "fr": "batterie faible",
+     "it": "batteria scarica",
      "en": "low battery",
      "pt": "sem bateria"
     }
@@ -456,6 +651,9 @@
    {
     "img": "book-haul.webp",
     "name": {
+     "es": "compré libros",
+     "fr": "achats de livres",
+     "it": "ho comprato libri",
      "en": "book haul",
      "pt": "comprei livros"
     }
@@ -463,6 +661,9 @@
    {
     "img": "new-arrival.webp",
     "name": {
+     "es": "llegó un libro",
+     "fr": "un livre est arrivé",
+     "it": "è arrivato un libro",
      "en": "new arrival",
      "pt": "chegou livro"
     }
@@ -470,6 +671,9 @@
    {
     "img": "there-goes-my-money.webp",
     "name": {
+     "es": "adiós, dinero",
+     "fr": "adieu, mon argent",
+     "it": "addio, soldi",
      "en": "there goes my money",
      "pt": "lá se vai o dinheiro"
     }
@@ -477,6 +681,9 @@
    {
     "img": "mind-blown.webp",
     "name": {
+     "es": "cabeza que explota",
+     "fr": "tête qui explose",
+     "it": "testa che esplode",
      "en": "mind blown",
      "pt": "cabeça explodindo"
     }
@@ -484,6 +691,9 @@
    {
     "img": "reading-buddy.webp",
     "name": {
+     "es": "compañía de lectura",
+     "fr": "compagnon de lecture",
+     "it": "compagnia di lettura",
      "en": "reading buddy",
      "pt": "companhia de leitura"
     }
@@ -491,6 +701,9 @@
    {
     "img": "goal-reached.webp",
     "name": {
+     "es": "meta cumplida",
+     "fr": "objectif atteint",
+     "it": "obiettivo raggiunto",
      "en": "goal reached",
      "pt": "meta cumprida"
     }
@@ -498,6 +711,9 @@
    {
     "img": "one-more-page.webp",
     "name": {
+     "es": "solo una página más",
+     "fr": "encore une page",
+     "it": "ancora una pagina",
      "en": "one more page",
      "pt": "só mais uma página"
     }
@@ -505,6 +721,9 @@
    {
     "img": "3-am.webp",
     "name": {
+     "es": "¡las tres de la mañana!",
+     "fr": "trois heures du matin !",
+     "it": "le tre di notte!",
      "en": "3 am",
      "pt": "três da manhã!"
     }
@@ -512,6 +731,9 @@
    {
     "img": "book-hangover.webp",
     "name": {
+     "es": "resaca literaria",
+     "fr": "gueule de bois littéraire",
+     "it": "postumi da libro",
      "en": "book hangover",
      "pt": "ressaca literária"
     }
@@ -519,6 +741,9 @@
    {
     "img": "dnf.webp",
     "name": {
+     "es": "lo dejé",
+     "fr": "abandonné",
+     "it": "abbandonato",
      "en": "dnf",
      "pt": "abandonei"
     }
@@ -526,6 +751,9 @@
    {
     "img": "tbr.webp",
     "name": {
+     "es": "por leer",
+     "fr": "à lire",
+     "it": "da leggere",
      "en": "tbr",
      "pt": "quero ler"
     }
@@ -533,6 +761,9 @@
    {
     "img": "to-be-reread.webp",
     "name": {
+     "es": "para releer",
+     "fr": "à relire",
+     "it": "da rileggere",
      "en": "to be reread",
      "pt": "vou reler"
     }
@@ -540,6 +771,9 @@
    {
     "img": "new-favorite.webp",
     "name": {
+     "es": "¡nuevo favorito!",
+     "fr": "nouveau coup de cœur !",
+     "it": "nuovo preferito!",
      "en": "new favorite",
      "pt": "novo favorito!"
     }
@@ -547,6 +781,9 @@
    {
     "img": "unputdownable.webp",
     "name": {
+     "es": "no puedo soltarlo",
+     "fr": "impossible à lâcher",
+     "it": "non riesco a smettere",
      "en": "unputdownable",
      "pt": "não consigo parar"
     }
@@ -554,6 +791,9 @@
    {
     "img": "do-not-disturb.webp",
     "name": {
+     "es": "silencio, estoy leyendo",
+     "fr": "chut, je lis",
+     "it": "silenzio, sto leggendo",
      "en": "do not disturb",
      "pt": "silêncio, estou lendo"
     }
@@ -561,6 +801,9 @@
    {
     "img": "no-spoilers.webp",
     "name": {
+     "es": "¡sin spoilers!",
+     "fr": "pas de spoilers !",
+     "it": "niente spoiler!",
      "en": "no spoilers",
      "pt": "sem spoilers!"
     }
@@ -568,6 +811,9 @@
    {
     "img": "the-book-was-better.webp",
     "name": {
+     "es": "el libro es mejor",
+     "fr": "le livre est mieux",
+     "it": "il libro è meglio",
      "en": "the book was better",
      "pt": "o livro é melhor"
     }
@@ -575,6 +821,9 @@
    {
     "img": "i-need-the-sequel.webp",
     "name": {
+     "es": "¡quiero la continuación!",
+     "fr": "vite, la suite !",
+     "it": "voglio il seguito!",
      "en": "i need the sequel",
      "pt": "quero a continuação!"
     }
@@ -582,6 +831,9 @@
    {
     "img": "that-ending.webp",
     "name": {
+     "es": "¡qué final!",
+     "fr": "quelle fin !",
+     "it": "che finale!",
      "en": "that ending",
      "pt": "que final!"
     }
@@ -589,6 +841,9 @@
    {
     "img": "too-good.webp",
     "name": {
+     "es": "¡demasiado bueno!",
+     "fr": "trop bien !",
+     "it": "troppo bello!",
      "en": "too good",
      "pt": "bom demais!"
     }
@@ -596,7 +851,10 @@
   ],
   "description": {
    "pt": "A vida de quem lê: pilhas de livros, estrelas para dar nota e balões em inglês, como “TBR” e “One more page”.",
-   "en": "A reader's life: piles of books, star ratings and balloons like “TBR” and “One more page”."
+   "en": "A reader's life: piles of books, star ratings and balloons like “TBR” and “One more page”.",
+   "es": "La vida de quien lee: pilas de libros, estrellas para puntuar y globos en inglés, como “TBR” y “One more page”.",
+   "fr": "La vie de lecteur : des piles de livres, des étoiles pour noter et des bulles en anglais, comme « TBR » et « One more page ».",
+   "it": "La vita di chi legge: pile di libri, stelle per dare un voto e fumetti in inglese, come “TBR” e “One more page”."
   },
   "tags": {
    "pt": [
@@ -608,6 +866,21 @@
     "books",
     "balloons",
     "black and white"
+   ],
+   "es": [
+    "libros",
+    "globos",
+    "blanco y negro"
+   ],
+   "fr": [
+    "livres",
+    "bulles",
+    "noir et blanc"
+   ],
+   "it": [
+    "libri",
+    "fumetti",
+    "bianco e nero"
    ]
   }
  },
@@ -763,7 +1036,10 @@
   ],
   "description": {
    "pt": "Balões de fala com reações curtas em inglês, como “OMG!” e “Plot twist!”.",
-   "en": "Speech balloons with quick reactions, like “OMG!” and “Plot twist!”."
+   "en": "Speech balloons with quick reactions, like “OMG!” and “Plot twist!”.",
+   "es": "Globos con reacciones cortas en inglés, como “OMG!” y “Plot twist!”.",
+   "fr": "Des bulles avec des réactions courtes en anglais, comme « OMG! » et « Plot twist! ».",
+   "it": "Fumetti con reazioni brevi in inglese, come “OMG!” e “Plot twist!”."
   },
   "tags": {
    "pt": [
@@ -775,6 +1051,21 @@
     "balloons",
     "feelings",
     "black and white"
+   ],
+   "es": [
+    "globos",
+    "emociones",
+    "blanco y negro"
+   ],
+   "fr": [
+    "bulles",
+    "émotions",
+    "noir et blanc"
+   ],
+   "it": [
+    "fumetti",
+    "emozioni",
+    "bianco e nero"
    ]
   }
  },
@@ -930,7 +1221,10 @@
   ],
   "description": {
    "pt": "Balões de fala com reações bem brasileiras, como “Eita!” e “Só mais um capítulo”.",
-   "en": "Speech balloons with quick reactions in Brazilian Portuguese, like “Eita!” and “Kkkk”."
+   "en": "Speech balloons with quick reactions in Brazilian Portuguese, like “Eita!” and “Kkkk”.",
+   "es": "Globos con reacciones muy brasileñas, en portugués, como “Eita!” y “Kkkk”.",
+   "fr": "Des bulles avec des réactions bien brésiliennes, en portugais, comme « Eita! » et « Kkkk ».",
+   "it": "Fumetti con reazioni tipicamente brasiliane, in portoghese, come “Eita!” e “Kkkk”."
   },
   "tags": {
    "pt": [
@@ -942,6 +1236,21 @@
     "balloons",
     "feelings",
     "black and white"
+   ],
+   "es": [
+    "globos",
+    "emociones",
+    "blanco y negro"
+   ],
+   "fr": [
+    "bulles",
+    "émotions",
+    "noir et blanc"
+   ],
+   "it": [
+    "fumetti",
+    "emozioni",
+    "bianco e nero"
    ]
   }
  },
@@ -957,6 +1266,9 @@
    {
     "img": "hot-tea.webp",
     "name": {
+     "es": "té calentito",
+     "fr": "thé bien chaud",
+     "it": "tè caldo",
      "en": "hot tea",
      "pt": "chá quentinho"
     }
@@ -964,6 +1276,9 @@
    {
     "img": "teapot.webp",
     "name": {
+     "es": "tetera",
+     "fr": "théière",
+     "it": "teiera",
      "en": "teapot",
      "pt": "bule de chá"
     }
@@ -971,6 +1286,9 @@
    {
     "img": "coffee.webp",
     "name": {
+     "es": "café",
+     "fr": "café",
+     "it": "caffè",
      "en": "coffee",
      "pt": "café"
     }
@@ -978,6 +1296,9 @@
    {
     "img": "open-book.webp",
     "name": {
+     "es": "libro abierto",
+     "fr": "livre ouvert",
+     "it": "libro aperto",
      "en": "open book",
      "pt": "livro aberto"
     }
@@ -985,6 +1306,9 @@
    {
     "img": "books.webp",
     "name": {
+     "es": "libros",
+     "fr": "livres",
+     "it": "libri",
      "en": "books",
      "pt": "livros"
     }
@@ -992,6 +1316,9 @@
    {
     "img": "bookmark.webp",
     "name": {
+     "es": "marcapáginas",
+     "fr": "marque-page",
+     "it": "segnalibro",
      "en": "bookmark",
      "pt": "marcador"
     }
@@ -999,6 +1326,9 @@
    {
     "img": "glasses.webp",
     "name": {
+     "es": "gafas de lectura",
+     "fr": "lunettes de lecture",
+     "it": "occhiali da lettura",
      "en": "glasses",
      "pt": "óculos de leitura"
     }
@@ -1006,6 +1336,9 @@
    {
     "img": "candle.webp",
     "name": {
+     "es": "vela",
+     "fr": "bougie",
+     "it": "candela",
      "en": "candle",
      "pt": "vela"
     }
@@ -1013,6 +1346,9 @@
    {
     "img": "armchair.webp",
     "name": {
+     "es": "sillón",
+     "fr": "fauteuil",
+     "it": "poltrona",
      "en": "armchair",
      "pt": "cantinho de leitura"
     }
@@ -1020,6 +1356,9 @@
    {
     "img": "bed.webp",
     "name": {
+     "es": "cama",
+     "fr": "lit",
+     "it": "letto",
      "en": "bed",
      "pt": "cama"
     }
@@ -1027,6 +1366,9 @@
    {
     "img": "sleepy.webp",
     "name": {
+     "es": "con sueño",
+     "fr": "a sommeil",
+     "it": "assonnato",
      "en": "sleepy",
      "pt": "que sono"
     }
@@ -1034,6 +1376,9 @@
    {
     "img": "teddy-bear.webp",
     "name": {
+     "es": "osito de peluche",
+     "fr": "ours en peluche",
+     "it": "orsacchiotto",
      "en": "teddy bear",
      "pt": "ursinho"
     }
@@ -1041,6 +1386,9 @@
    {
     "img": "hug.webp",
     "name": {
+     "es": "abrazo",
+     "fr": "câlin",
+     "it": "abbraccio",
      "en": "hug",
      "pt": "abraço"
     }
@@ -1048,6 +1396,9 @@
    {
     "img": "socks.webp",
     "name": {
+     "es": "calcetines",
+     "fr": "chaussettes",
+     "it": "calzini",
      "en": "socks",
      "pt": "meias"
     }
@@ -1055,6 +1406,9 @@
    {
     "img": "scarf.webp",
     "name": {
+     "es": "bufanda",
+     "fr": "écharpe",
+     "it": "sciarpa",
      "en": "scarf",
      "pt": "cachecol"
     }
@@ -1062,6 +1416,9 @@
    {
     "img": "yarn.webp",
     "name": {
+     "es": "ovillo de lana",
+     "fr": "pelote de laine",
+     "it": "gomitolo di lana",
      "en": "yarn",
      "pt": "novelo de lã"
     }
@@ -1069,6 +1426,9 @@
    {
     "img": "home.webp",
     "name": {
+     "es": "casa",
+     "fr": "maison",
+     "it": "casa",
      "en": "home",
      "pt": "casa"
     }
@@ -1076,6 +1436,9 @@
    {
     "img": "window.webp",
     "name": {
+     "es": "ventana",
+     "fr": "fenêtre",
+     "it": "finestra",
      "en": "window",
      "pt": "janela"
     }
@@ -1083,6 +1446,9 @@
    {
     "img": "rain.webp",
     "name": {
+     "es": "lluvia",
+     "fr": "pluie",
+     "it": "pioggia",
      "en": "rain",
      "pt": "chuva"
     }
@@ -1090,6 +1456,9 @@
    {
     "img": "umbrella.webp",
     "name": {
+     "es": "paraguas",
+     "fr": "parapluie",
+     "it": "ombrello",
      "en": "umbrella",
      "pt": "guarda-chuva"
     }
@@ -1097,6 +1466,9 @@
    {
     "img": "snowflake.webp",
     "name": {
+     "es": "copo de nieve",
+     "fr": "flocon de neige",
+     "it": "fiocco di neve",
      "en": "snowflake",
      "pt": "floco de neve"
     }
@@ -1104,6 +1476,9 @@
    {
     "img": "snowman.webp",
     "name": {
+     "es": "muñeco de nieve",
+     "fr": "bonhomme de neige",
+     "it": "pupazzo di neve",
      "en": "snowman",
      "pt": "boneco de neve"
     }
@@ -1111,6 +1486,9 @@
    {
     "img": "bath.webp",
     "name": {
+     "es": "baño caliente",
+     "fr": "bain chaud",
+     "it": "bagno caldo",
      "en": "bath",
      "pt": "banho de banheira"
     }
@@ -1118,6 +1496,9 @@
    {
     "img": "camping.webp",
     "name": {
+     "es": "acampada",
+     "fr": "camping",
+     "it": "campeggio",
      "en": "camping",
      "pt": "acampamento"
     }
@@ -1125,6 +1506,9 @@
    {
     "img": "music.webp",
     "name": {
+     "es": "música",
+     "fr": "musique",
+     "it": "musica",
      "en": "music",
      "pt": "música"
     }
@@ -1132,6 +1516,9 @@
    {
     "img": "headphones.webp",
     "name": {
+     "es": "auriculares",
+     "fr": "casque audio",
+     "it": "cuffie",
      "en": "headphones",
      "pt": "fones de ouvido"
     }
@@ -1139,6 +1526,9 @@
    {
     "img": "cookie.webp",
     "name": {
+     "es": "galleta",
+     "fr": "biscuit",
+     "it": "biscotto",
      "en": "cookie",
      "pt": "biscoito"
     }
@@ -1146,6 +1536,9 @@
    {
     "img": "croissant.webp",
     "name": {
+     "es": "cruasán",
+     "fr": "croissant",
+     "it": "cornetto",
      "en": "croissant",
      "pt": "croissant"
     }
@@ -1153,6 +1546,9 @@
    {
     "img": "cupcake.webp",
     "name": {
+     "es": "magdalena",
+     "fr": "cupcake",
+     "it": "cupcake",
      "en": "cupcake",
      "pt": "bolinho"
     }
@@ -1160,6 +1556,9 @@
    {
     "img": "cake.webp",
     "name": {
+     "es": "trozo de pastel",
+     "fr": "part de gâteau",
+     "it": "fetta di torta",
      "en": "cake",
      "pt": "fatia de bolo"
     }
@@ -1167,6 +1566,9 @@
    {
     "img": "chocolate.webp",
     "name": {
+     "es": "chocolate",
+     "fr": "chocolat",
+     "it": "cioccolato",
      "en": "chocolate",
      "pt": "chocolate"
     }
@@ -1174,6 +1576,9 @@
    {
     "img": "honey.webp",
     "name": {
+     "es": "tarro de miel",
+     "fr": "pot de miel",
+     "it": "vasetto di miele",
      "en": "honey",
      "pt": "pote de mel"
     }
@@ -1181,6 +1586,9 @@
    {
     "img": "plant.webp",
     "name": {
+     "es": "plantita",
+     "fr": "petite plante",
+     "it": "piantina",
      "en": "plant",
      "pt": "plantinha"
     }
@@ -1188,6 +1596,9 @@
    {
     "img": "sunflower.webp",
     "name": {
+     "es": "girasol",
+     "fr": "tournesol",
+     "it": "girasole",
      "en": "sunflower",
      "pt": "girassol"
     }
@@ -1195,6 +1606,9 @@
    {
     "img": "tulip.webp",
     "name": {
+     "es": "tulipán",
+     "fr": "tulipe",
+     "it": "tulipano",
      "en": "tulip",
      "pt": "tulipa"
     }
@@ -1202,6 +1616,9 @@
    {
     "img": "autumn-leaf.webp",
     "name": {
+     "es": "hoja de otoño",
+     "fr": "feuille d’automne",
+     "it": "foglia d’autunno",
      "en": "autumn leaf",
      "pt": "folha de outono"
     }
@@ -1209,6 +1626,9 @@
    {
     "img": "mushroom.webp",
     "name": {
+     "es": "seta",
+     "fr": "champignon",
+     "it": "fungo",
      "en": "mushroom",
      "pt": "cogumelo"
     }
@@ -1216,6 +1636,9 @@
    {
     "img": "butterfly.webp",
     "name": {
+     "es": "mariposa",
+     "fr": "papillon",
+     "it": "farfalla",
      "en": "butterfly",
      "pt": "borboleta"
     }
@@ -1223,6 +1646,9 @@
    {
     "img": "sun.webp",
     "name": {
+     "es": "sol",
+     "fr": "soleil",
+     "it": "sole",
      "en": "sun",
      "pt": "sol"
     }
@@ -1230,6 +1656,9 @@
    {
     "img": "moon.webp",
     "name": {
+     "es": "luna",
+     "fr": "lune",
+     "it": "luna",
      "en": "moon",
      "pt": "lua cheia"
     }
@@ -1237,7 +1666,10 @@
   ],
   "description": {
    "pt": "Chá quente, meias quentinhas, chuva na janela: tudo para uma tarde aconchegante com um livro.",
-   "en": "Hot tea, warm socks and rain outside: everything for a cozy afternoon with a book."
+   "en": "Hot tea, warm socks and rain outside: everything for a cozy afternoon with a book.",
+   "es": "Té caliente, calcetines calentitos y lluvia en la ventana: todo para una tarde acogedora con un libro.",
+   "fr": "Thé chaud, chaussettes douillettes et pluie à la fenêtre : tout pour un après-midi cocooning avec un livre.",
+   "it": "Tè caldo, calzini morbidi e pioggia alla finestra: tutto per un pomeriggio accogliente con un libro."
   },
   "tags": {
    "pt": [
@@ -1249,6 +1681,21 @@
     "cozy",
     "cute",
     "black and white"
+   ],
+   "es": [
+    "acogedor",
+    "mono",
+    "blanco y negro"
+   ],
+   "fr": [
+    "cocooning",
+    "mignon",
+    "noir et blanc"
+   ],
+   "it": [
+    "accogliente",
+    "carino",
+    "bianco e nero"
    ]
   }
  },
@@ -1264,6 +1711,9 @@
    {
     "img": "dragon.webp",
     "name": {
+     "es": "dragón",
+     "fr": "dragon",
+     "it": "drago",
      "en": "dragon",
      "pt": "dragão"
     }
@@ -1271,6 +1721,9 @@
    {
     "img": "spiked-dragon.webp",
     "name": {
+     "es": "dragón con púas",
+     "fr": "dragon à piques",
+     "it": "drago con le spine",
      "en": "spiked dragon",
      "pt": "dragão com espinhos"
     }
@@ -1278,6 +1731,9 @@
    {
     "img": "treasure-chest.webp",
     "name": {
+     "es": "cofre del tesoro",
+     "fr": "coffre au trésor",
+     "it": "forziere del tesoro",
      "en": "treasure chest",
      "pt": "baú do tesouro"
     }
@@ -1285,6 +1741,9 @@
    {
     "img": "two-dragons.webp",
     "name": {
+     "es": "dos dragones",
+     "fr": "deux dragons",
+     "it": "due draghi",
      "en": "two dragons",
      "pt": "dois dragões"
     }
@@ -1292,6 +1751,9 @@
    {
     "img": "sea-dragon.webp",
     "name": {
+     "es": "dragón de mar",
+     "fr": "dragon des mers",
+     "it": "drago marino",
      "en": "sea dragon",
      "pt": "dragão do mar"
     }
@@ -1299,6 +1761,9 @@
    {
     "img": "wolf.webp",
     "name": {
+     "es": "lobo",
+     "fr": "loup",
+     "it": "lupo",
      "en": "wolf",
      "pt": "lobo"
     }
@@ -1306,6 +1771,9 @@
    {
     "img": "howling-wolf.webp",
     "name": {
+     "es": "lobo aullando",
+     "fr": "loup qui hurle",
+     "it": "lupo che ulula",
      "en": "howling wolf",
      "pt": "lobo uivando"
     }
@@ -1313,6 +1781,9 @@
    {
     "img": "werewolf.webp",
     "name": {
+     "es": "hombre lobo",
+     "fr": "loup-garou",
+     "it": "lupo mannaro",
      "en": "werewolf",
      "pt": "lobisomem"
     }
@@ -1320,6 +1791,9 @@
    {
     "img": "raven.webp",
     "name": {
+     "es": "cuervo",
+     "fr": "corbeau",
+     "it": "corvo",
      "en": "raven",
      "pt": "corvo"
     }
@@ -1327,6 +1801,9 @@
    {
     "img": "owl.webp",
     "name": {
+     "es": "búho",
+     "fr": "hibou",
+     "it": "gufo",
      "en": "owl",
      "pt": "coruja"
     }
@@ -1334,6 +1811,9 @@
    {
     "img": "fox.webp",
     "name": {
+     "es": "zorro",
+     "fr": "renard",
+     "it": "volpe",
      "en": "fox",
      "pt": "raposa"
     }
@@ -1341,6 +1821,9 @@
    {
     "img": "cat.webp",
     "name": {
+     "es": "gato",
+     "fr": "chat",
+     "it": "gatto",
      "en": "cat",
      "pt": "gato"
     }
@@ -1348,6 +1831,9 @@
    {
     "img": "unicorn.webp",
     "name": {
+     "es": "unicornio",
+     "fr": "licorne",
+     "it": "unicorno",
      "en": "unicorn",
      "pt": "unicórnio"
     }
@@ -1355,6 +1841,9 @@
    {
     "img": "griffin.webp",
     "name": {
+     "es": "grifo",
+     "fr": "griffon",
+     "it": "grifone",
      "en": "griffin",
      "pt": "grifo"
     }
@@ -1362,6 +1851,9 @@
    {
     "img": "fairy.webp",
     "name": {
+     "es": "hada",
+     "fr": "fée",
+     "it": "fata",
      "en": "fairy",
      "pt": "fada"
     }
@@ -1369,6 +1861,9 @@
    {
     "img": "mermaid.webp",
     "name": {
+     "es": "sirena",
+     "fr": "sirène",
+     "it": "sirena",
      "en": "mermaid",
      "pt": "sereia"
     }
@@ -1376,6 +1871,9 @@
    {
     "img": "witch.webp",
     "name": {
+     "es": "bruja",
+     "fr": "sorcière",
+     "it": "strega",
      "en": "witch",
      "pt": "bruxa"
     }
@@ -1383,6 +1881,9 @@
    {
     "img": "wizard.webp",
     "name": {
+     "es": "mago",
+     "fr": "magicien",
+     "it": "mago",
      "en": "wizard",
      "pt": "mago"
     }
@@ -1390,6 +1891,9 @@
    {
     "img": "hooded-figure.webp",
     "name": {
+     "es": "figura encapuchada",
+     "fr": "silhouette encapuchonnée",
+     "it": "figura incappucciata",
      "en": "hooded figure",
      "pt": "encapuzado"
     }
@@ -1397,6 +1901,9 @@
    {
     "img": "crown.webp",
     "name": {
+     "es": "corona",
+     "fr": "couronne",
+     "it": "corona",
      "en": "crown",
      "pt": "coroa"
     }
@@ -1404,6 +1911,9 @@
    {
     "img": "castle.webp",
     "name": {
+     "es": "castillo",
+     "fr": "château",
+     "it": "castello",
      "en": "castle",
      "pt": "castelo"
     }
@@ -1411,6 +1921,9 @@
    {
     "img": "elven-castle.webp",
     "name": {
+     "es": "castillo élfico",
+     "fr": "château elfique",
+     "it": "castello elfico",
      "en": "elven castle",
      "pt": "castelo élfico"
     }
@@ -1418,6 +1931,9 @@
    {
     "img": "crossed-swords.webp",
     "name": {
+     "es": "espadas cruzadas",
+     "fr": "épées croisées",
+     "it": "spade incrociate",
      "en": "crossed swords",
      "pt": "espadas cruzadas"
     }
@@ -1425,6 +1941,9 @@
    {
     "img": "sword-in-stone.webp",
     "name": {
+     "es": "espada en la piedra",
+     "fr": "épée dans la pierre",
+     "it": "spada nella roccia",
      "en": "sword in stone",
      "pt": "espada na pedra"
     }
@@ -1432,6 +1951,9 @@
    {
     "img": "shield.webp",
     "name": {
+     "es": "escudo",
+     "fr": "bouclier",
+     "it": "scudo",
      "en": "shield",
      "pt": "escudo"
     }
@@ -1439,6 +1961,9 @@
    {
     "img": "spell-book.webp",
     "name": {
+     "es": "libro de hechizos",
+     "fr": "livre de sorts",
+     "it": "libro degli incantesimi",
      "en": "spell book",
      "pt": "livro de feitiços"
     }
@@ -1446,6 +1971,9 @@
    {
     "img": "magic-potion.webp",
     "name": {
+     "es": "poción mágica",
+     "fr": "potion magique",
+     "it": "pozione magica",
      "en": "magic potion",
      "pt": "poção mágica"
     }
@@ -1453,6 +1981,9 @@
    {
     "img": "crystal-ball.webp",
     "name": {
+     "es": "bola de cristal",
+     "fr": "boule de cristal",
+     "it": "sfera di cristallo",
      "en": "crystal ball",
      "pt": "bola de cristal"
     }
@@ -1460,6 +1991,9 @@
    {
     "img": "fairy-wand.webp",
     "name": {
+     "es": "varita",
+     "fr": "baguette magique",
+     "it": "bacchetta magica",
      "en": "fairy wand",
      "pt": "varinha"
     }
@@ -1467,6 +2001,9 @@
    {
     "img": "moon.webp",
     "name": {
+     "es": "luna",
+     "fr": "lune",
+     "it": "luna",
      "en": "moon",
      "pt": "lua"
     }
@@ -1474,6 +2011,9 @@
    {
     "img": "treasure-map.webp",
     "name": {
+     "es": "mapa del tesoro",
+     "fr": "carte au trésor",
+     "it": "mappa del tesoro",
      "en": "treasure map",
      "pt": "mapa do tesouro"
     }
@@ -1481,6 +2021,9 @@
    {
     "img": "key.webp",
     "name": {
+     "es": "llave",
+     "fr": "clé",
+     "it": "chiave",
      "en": "key",
      "pt": "chave"
     }
@@ -1488,6 +2031,9 @@
    {
     "img": "rose.webp",
     "name": {
+     "es": "rosa",
+     "fr": "rose",
+     "it": "rosa",
      "en": "rose",
      "pt": "rosa"
     }
@@ -1495,6 +2041,9 @@
    {
     "img": "winged-heart.webp",
     "name": {
+     "es": "corazón con alas",
+     "fr": "cœur ailé",
+     "it": "cuore con le ali",
      "en": "winged heart",
      "pt": "coração com asas"
     }
@@ -1502,6 +2051,9 @@
    {
     "img": "broken-heart.webp",
     "name": {
+     "es": "corazón roto",
+     "fr": "cœur brisé",
+     "it": "cuore spezzato",
      "en": "broken heart",
      "pt": "coração partido"
     }
@@ -1509,6 +2061,9 @@
    {
     "img": "quill.webp",
     "name": {
+     "es": "pluma y tintero",
+     "fr": "plume et encrier",
+     "it": "penna d’oca e calamaio",
      "en": "quill",
      "pt": "pena e tinteiro"
     }
@@ -1516,7 +2071,10 @@
   ],
   "description": {
    "pt": "Dragões, castelos, poções e varinhas para as suas leituras de fantasia.",
-   "en": "Dragons, castles, potions and wands for your fantasy reads."
+   "en": "Dragons, castles, potions and wands for your fantasy reads.",
+   "es": "Dragones, castillos, pociones y varitas para tus lecturas de fantasía.",
+   "fr": "Dragons, châteaux, potions et baguettes pour vos lectures de fantasy.",
+   "it": "Draghi, castelli, pozioni e bacchette per le tue letture fantasy."
   },
   "tags": {
    "pt": [
@@ -1526,6 +2084,18 @@
    "en": [
     "fantasy",
     "black and white"
+   ],
+   "es": [
+    "fantasía",
+    "blanco y negro"
+   ],
+   "fr": [
+    "fantasy",
+    "noir et blanc"
+   ],
+   "it": [
+    "fantasy",
+    "bianco e nero"
    ]
   }
  },
@@ -1541,6 +2111,9 @@
    {
     "img": "cat.webp",
     "name": {
+     "es": "gato",
+     "fr": "chat",
+     "it": "gatto",
      "en": "cat",
      "pt": "gatinho"
     }
@@ -1548,6 +2121,9 @@
    {
     "img": "black-cat.webp",
     "name": {
+     "es": "gato negro",
+     "fr": "chat noir",
+     "it": "gatto nero",
      "en": "black cat",
      "pt": "gato arrepiado"
     }
@@ -1555,6 +2131,9 @@
    {
     "img": "dog.webp",
     "name": {
+     "es": "perro",
+     "fr": "chien",
+     "it": "cane",
      "en": "dog",
      "pt": "cachorro"
     }
@@ -1562,6 +2141,9 @@
    {
     "img": "fox.webp",
     "name": {
+     "es": "zorro",
+     "fr": "renard",
+     "it": "volpe",
      "en": "fox",
      "pt": "raposa"
     }
@@ -1569,6 +2151,9 @@
    {
     "img": "bee.webp",
     "name": {
+     "es": "abeja",
+     "fr": "abeille",
+     "it": "ape",
      "en": "bee",
      "pt": "abelha"
     }
@@ -1576,6 +2161,9 @@
    {
     "img": "owl.webp",
     "name": {
+     "es": "búho",
+     "fr": "hibou",
+     "it": "gufo",
      "en": "owl",
      "pt": "coruja"
     }
@@ -1583,6 +2171,9 @@
    {
     "img": "bunny.webp",
     "name": {
+     "es": "conejito",
+     "fr": "petit lapin",
+     "it": "coniglietto",
      "en": "bunny",
      "pt": "coelho"
     }
@@ -1590,6 +2181,9 @@
    {
     "img": "penguin.webp",
     "name": {
+     "es": "pingüino",
+     "fr": "pingouin",
+     "it": "pinguino",
      "en": "penguin",
      "pt": "pinguim"
     }
@@ -1597,6 +2191,9 @@
    {
     "img": "unicorn.webp",
     "name": {
+     "es": "unicornio",
+     "fr": "licorne",
+     "it": "unicorno",
      "en": "unicorn",
      "pt": "unicórnio"
     }
@@ -1604,6 +2201,9 @@
    {
     "img": "dino.webp",
     "name": {
+     "es": "dinosaurio",
+     "fr": "dinosaure",
+     "it": "dinosauro",
      "en": "dino",
      "pt": "dinossauro"
     }
@@ -1611,6 +2211,9 @@
    {
     "img": "dragon.webp",
     "name": {
+     "es": "dragón",
+     "fr": "dragon",
+     "it": "drago",
      "en": "dragon",
      "pt": "dragão"
     }
@@ -1618,6 +2221,9 @@
    {
     "img": "bat.webp",
     "name": {
+     "es": "murciélago",
+     "fr": "chauve-souris",
+     "it": "pipistrello",
      "en": "bat",
      "pt": "morcego"
     }
@@ -1625,6 +2231,9 @@
    {
     "img": "ghost.webp",
     "name": {
+     "es": "fantasma",
+     "fr": "fantôme",
+     "it": "fantasma",
      "en": "ghost",
      "pt": "fantasma"
     }
@@ -1632,6 +2241,9 @@
    {
     "img": "monster.webp",
     "name": {
+     "es": "monstruito",
+     "fr": "petit monstre",
+     "it": "mostriciattolo",
      "en": "monster",
      "pt": "monstrinho"
     }
@@ -1639,6 +2251,9 @@
    {
     "img": "bear.webp",
     "name": {
+     "es": "oso",
+     "fr": "ours",
+     "it": "orso",
      "en": "bear",
      "pt": "ursinho"
     }
@@ -1646,6 +2261,9 @@
    {
     "img": "snail.webp",
     "name": {
+     "es": "caracol",
+     "fr": "escargot",
+     "it": "lumaca",
      "en": "snail",
      "pt": "caracol"
     }
@@ -1653,6 +2271,9 @@
    {
     "img": "whale.webp",
     "name": {
+     "es": "ballena",
+     "fr": "baleine",
+     "it": "balena",
      "en": "whale",
      "pt": "baleia"
     }
@@ -1660,6 +2281,9 @@
    {
     "img": "heart.webp",
     "name": {
+     "es": "corazón",
+     "fr": "cœur",
+     "it": "cuore",
      "en": "heart",
      "pt": "coração"
     }
@@ -1667,6 +2291,9 @@
    {
     "img": "hearts.webp",
     "name": {
+     "es": "dos corazones",
+     "fr": "deux cœurs",
+     "it": "due cuori",
      "en": "hearts",
      "pt": "dois corações"
     }
@@ -1674,6 +2301,9 @@
    {
     "img": "broken-heart.webp",
     "name": {
+     "es": "corazón roto",
+     "fr": "cœur brisé",
+     "it": "cuore spezzato",
      "en": "broken heart",
      "pt": "coração partido"
     }
@@ -1681,6 +2311,9 @@
    {
     "img": "love-letter.webp",
     "name": {
+     "es": "carta de amor",
+     "fr": "lettre d’amour",
+     "it": "lettera d’amore",
      "en": "love letter",
      "pt": "carta de amor"
     }
@@ -1688,6 +2321,9 @@
    {
     "img": "rose.webp",
     "name": {
+     "es": "rosa",
+     "fr": "rose",
+     "it": "rosa",
      "en": "rose",
      "pt": "rosa"
     }
@@ -1695,6 +2331,9 @@
    {
     "img": "cupid.webp",
     "name": {
+     "es": "flecha de Cupido",
+     "fr": "flèche de Cupidon",
+     "it": "freccia di Cupido",
      "en": "cupid",
      "pt": "flecha do cupido"
     }
@@ -1702,6 +2341,9 @@
    {
     "img": "smile.webp",
     "name": {
+     "es": "sonrisa",
+     "fr": "sourire",
+     "it": "sorriso",
      "en": "smile",
      "pt": "sorriso"
     }
@@ -1709,6 +2351,9 @@
    {
     "img": "laugh.webp",
     "name": {
+     "es": "risa",
+     "fr": "rire",
+     "it": "risata",
      "en": "laugh",
      "pt": "gargalhada"
     }
@@ -1716,6 +2361,9 @@
    {
     "img": "frog.webp",
     "name": {
+     "es": "rana",
+     "fr": "grenouille",
+     "it": "rana",
      "en": "frog",
      "pt": "sapinho"
     }
@@ -1723,6 +2371,9 @@
    {
     "img": "mushroom.webp",
     "name": {
+     "es": "seta",
+     "fr": "champignon",
+     "it": "fungo",
      "en": "mushroom",
      "pt": "cogumelo"
     }
@@ -1730,6 +2381,9 @@
    {
     "img": "worried.webp",
     "name": {
+     "es": "preocupado",
+     "fr": "inquiet",
+     "it": "preoccupato",
      "en": "worried",
      "pt": "preocupado"
     }
@@ -1737,6 +2391,9 @@
    {
     "img": "angry.webp",
     "name": {
+     "es": "enfadado",
+     "fr": "en colère",
+     "it": "arrabbiato",
      "en": "angry",
      "pt": "bravo"
     }
@@ -1744,6 +2401,9 @@
    {
     "img": "book.webp",
     "name": {
+     "es": "libro",
+     "fr": "livre",
+     "it": "libro",
      "en": "book",
      "pt": "livro do coração"
     }
@@ -1751,6 +2411,9 @@
    {
     "img": "open-book.webp",
     "name": {
+     "es": "libro abierto",
+     "fr": "livre ouvert",
+     "it": "libro aperto",
      "en": "open book",
      "pt": "livro aberto"
     }
@@ -1758,6 +2421,9 @@
    {
     "img": "tea.webp",
     "name": {
+     "es": "té",
+     "fr": "thé",
+     "it": "tè",
      "en": "tea",
      "pt": "bule de chá"
     }
@@ -1765,6 +2431,9 @@
    {
     "img": "cocoa.webp",
     "name": {
+     "es": "chocolate caliente",
+     "fr": "chocolat chaud",
+     "it": "cioccolata calda",
      "en": "cocoa",
      "pt": "chocolate quente"
     }
@@ -1772,6 +2441,9 @@
    {
     "img": "cookie.webp",
     "name": {
+     "es": "galleta",
+     "fr": "biscuit",
+     "it": "biscotto",
      "en": "cookie",
      "pt": "biscoito"
     }
@@ -1779,6 +2451,9 @@
    {
     "img": "popcorn.webp",
     "name": {
+     "es": "palomitas",
+     "fr": "pop-corn",
+     "it": "popcorn",
      "en": "popcorn",
      "pt": "pipoca"
     }
@@ -1786,6 +2461,9 @@
    {
     "img": "idea.webp",
     "name": {
+     "es": "idea",
+     "fr": "idée",
+     "it": "idea",
      "en": "idea",
      "pt": "ideia"
     }
@@ -1793,6 +2471,9 @@
    {
     "img": "clue.webp",
     "name": {
+     "es": "pista",
+     "fr": "indice",
+     "it": "indizio",
      "en": "clue",
      "pt": "pista"
     }
@@ -1800,6 +2481,9 @@
    {
     "img": "sparkles.webp",
     "name": {
+     "es": "brillo",
+     "fr": "étincelles",
+     "it": "scintille",
      "en": "sparkles",
      "pt": "brilho"
     }
@@ -1807,6 +2491,9 @@
    {
     "img": "moon.webp",
     "name": {
+     "es": "luna",
+     "fr": "lune",
+     "it": "luna",
      "en": "moon",
      "pt": "lua"
     }
@@ -1814,6 +2501,9 @@
    {
     "img": "star.webp",
     "name": {
+     "es": "estrella",
+     "fr": "étoile",
+     "it": "stella",
      "en": "star",
      "pt": "estrela"
     }
@@ -1821,7 +2511,10 @@
   ],
   "description": {
    "pt": "Bichinhos e objetos de bochecha rosada, em cores suaves.",
-   "en": "Rosy-cheeked animals and little things in soft colors."
+   "en": "Rosy-cheeked animals and little things in soft colors.",
+   "es": "Animalitos y objetos de mejillas sonrosadas, en colores suaves.",
+   "fr": "Des petits animaux et objets aux joues roses, en couleurs douces.",
+   "it": "Animaletti e oggetti dalle guance rosa, in colori tenui."
   },
   "tags": {
    "pt": [
@@ -1833,6 +2526,21 @@
     "cute",
     "animals",
     "color"
+   ],
+   "es": [
+    "mono",
+    "animales",
+    "a color"
+   ],
+   "fr": [
+    "mignon",
+    "animaux",
+    "en couleur"
+   ],
+   "it": [
+    "carino",
+    "animali",
+    "a colori"
    ]
   }
  },
@@ -1848,6 +2556,9 @@
    {
     "img": "doki-doki.webp",
     "name": {
+     "es": "doki doki: corazón a mil",
+     "fr": "doki doki : cœur qui bat",
+     "it": "doki doki: cuore che batte",
      "en": "doki doki: heart pounding",
      "pt": "doki doki: coração batendo"
     }
@@ -1855,6 +2566,9 @@
    {
     "img": "kira-kira.webp",
     "name": {
+     "es": "kira kira: brillando",
+     "fr": "kira kira : ça brille",
+     "it": "kira kira: brilla",
      "en": "kira kira: sparkling",
      "pt": "kira kira: brilhando"
     }
@@ -1862,6 +2576,9 @@
    {
     "img": "gogogo.webp",
     "name": {
+     "es": "gogogo: tensión en el aire",
+     "fr": "gogogo : la tension monte",
+     "it": "gogogo: sale la tensione",
      "en": "gogogo: tension rising",
      "pt": "gogogo: clima tenso"
     }
@@ -1869,6 +2586,9 @@
    {
     "img": "doon.webp",
     "name": {
+     "es": "doon: gran impacto",
+     "fr": "doon : gros impact",
+     "it": "doon: grande impatto",
      "en": "doon: big impact",
      "pt": "doon: impacto"
     }
@@ -1876,6 +2596,9 @@
    {
     "img": "gaan.webp",
     "name": {
+     "es": "gaan: conmoción",
+     "fr": "gaan : choc",
+     "it": "gaan: shock",
      "en": "gaan: shock",
      "pt": "gaan: choque"
     }
@@ -1883,6 +2606,9 @@
    {
     "img": "waku-waku.webp",
     "name": {
+     "es": "waku waku: emoción",
+     "fr": "waku waku : excitation",
+     "it": "waku waku: entusiasmo",
      "en": "waku waku: excitement",
      "pt": "waku waku: empolgação"
     }
@@ -1890,6 +2616,9 @@
    {
     "img": "niya-niya.webp",
     "name": {
+     "es": "niya niya: sonrisita",
+     "fr": "niya niya : petit sourire",
+     "it": "niya niya: sorrisetto",
      "en": "niya niya: smirking",
      "pt": "niya niya: sorrisinho"
     }
@@ -1897,6 +2626,9 @@
    {
     "img": "shiin.webp",
     "name": {
+     "es": "shiin: silencio total",
+     "fr": "shiin : silence total",
+     "it": "shiin: silenzio assoluto",
      "en": "shiin: dead silence",
      "pt": "shiin: silêncio total"
     }
@@ -1904,6 +2636,9 @@
    {
     "img": "nani.webp",
     "name": {
+     "es": "nani: ¿¡qué!?",
+     "fr": "nani : quoi ?!",
+     "it": "nani: cosa?!",
      "en": "nani: what?!",
      "pt": "nani: o quê?!"
     }
@@ -1911,6 +2646,9 @@
    {
     "img": "eh.webp",
     "name": {
+     "es": "eh: ¿¡eh!?",
+     "fr": "eh : hein ?!",
+     "it": "eh: eh?!",
      "en": "eh: huh?!",
      "pt": "eh: hein?!"
     }
@@ -1918,6 +2656,9 @@
    {
     "img": "sugoi.webp",
     "name": {
+     "es": "sugoi: increíble",
+     "fr": "sugoi : incroyable",
+     "it": "sugoi: fantastico",
      "en": "sugoi: amazing",
      "pt": "sugoi: incrível"
     }
@@ -1925,6 +2666,9 @@
    {
     "img": "kawaii.webp",
     "name": {
+     "es": "kawaii: qué mono",
+     "fr": "kawaii : trop mignon",
+     "it": "kawaii: che carino",
      "en": "kawaii: so cute",
      "pt": "kawaii: que fofo"
     }
@@ -1932,6 +2676,9 @@
    {
     "img": "yatta.webp",
     "name": {
+     "es": "yatta: ¡lo logramos!",
+     "fr": "yatta : on a réussi",
+     "it": "yatta: ce l’abbiamo fatta",
      "en": "yatta: we did it",
      "pt": "yatta: consegui"
     }
@@ -1939,6 +2686,9 @@
    {
     "img": "dame.webp",
     "name": {
+     "es": "dame: de eso nada",
+     "fr": "dame : pas question",
+     "it": "dame: non si può",
      "en": "dame: no way",
      "pt": "dame: não pode"
     }
@@ -1946,6 +2696,9 @@
    {
     "img": "daisuki.webp",
     "name": {
+     "es": "daisuki: me encanta",
+     "fr": "daisuki : j’adore",
+     "it": "daisuki: lo adoro",
      "en": "daisuki: love it",
      "pt": "daisuki: amo muito"
     }
@@ -1953,6 +2706,9 @@
    {
     "img": "tsuzuku.webp",
     "name": {
+     "es": "tsuzuku: continuará",
+     "fr": "tsuzuku : à suivre",
+     "it": "tsuzuku: continua",
      "en": "tsuzuku: to be continued",
      "pt": "tsuzuku: continua"
     }
@@ -1960,6 +2716,9 @@
    {
     "img": "happy.webp",
     "name": {
+     "es": "feliz",
+     "fr": "heureux",
+     "it": "felice",
      "en": "happy",
      "pt": "feliz"
     }
@@ -1967,6 +2726,9 @@
    {
     "img": "crying.webp",
     "name": {
+     "es": "llorando",
+     "fr": "pleure",
+     "it": "piange",
      "en": "crying",
      "pt": "chorando"
     }
@@ -1974,6 +2736,9 @@
    {
     "img": "overwhelmed.webp",
     "name": {
+     "es": "no puedo más",
+     "fr": "c’en est trop",
+     "it": "non ce la faccio",
      "en": "overwhelmed",
      "pt": "não aguento"
     }
@@ -1981,6 +2746,9 @@
    {
     "img": "stunned.webp",
     "name": {
+     "es": "sin palabras",
+     "fr": "sans réaction",
+     "it": "senza parole",
      "en": "stunned",
      "pt": "sem reação"
     }
@@ -1988,6 +2756,9 @@
    {
     "img": "anger-mark.webp",
     "name": {
+     "es": "marca de enfado",
+     "fr": "marque de colère",
+     "it": "segno di rabbia",
      "en": "anger mark",
      "pt": "marca de raiva"
     }
@@ -1995,6 +2766,9 @@
    {
     "img": "sweat-drops.webp",
     "name": {
+     "es": "gotas de sudor",
+     "fr": "gouttes de sueur",
+     "it": "gocce di sudore",
      "en": "sweat drops",
      "pt": "gotas de nervoso"
     }
@@ -2002,6 +2776,9 @@
    {
     "img": "impact.webp",
     "name": {
+     "es": "golpe",
+     "fr": "impact",
+     "it": "colpo",
      "en": "impact",
      "pt": "pancada"
     }
@@ -2009,6 +2786,9 @@
    {
     "img": "starry-eyes.webp",
     "name": {
+     "es": "ojos de estrella",
+     "fr": "étoiles dans les yeux",
+     "it": "occhi a stella",
      "en": "starry eyes",
      "pt": "olhos de estrela"
     }
@@ -2016,6 +2796,9 @@
    {
     "img": "sakura.webp",
     "name": {
+     "es": "flor de cerezo",
+     "fr": "fleur de cerisier",
+     "it": "fiore di ciliegio",
      "en": "sakura",
      "pt": "flor de cerejeira"
     }
@@ -2023,6 +2806,9 @@
    {
     "img": "ramen.webp",
     "name": {
+     "es": "ramen",
+     "fr": "ramen",
+     "it": "ramen",
      "en": "ramen",
      "pt": "lámen"
     }
@@ -2030,6 +2816,9 @@
    {
     "img": "onigiri.webp",
     "name": {
+     "es": "onigiri",
+     "fr": "onigiri",
+     "it": "onigiri",
      "en": "onigiri",
      "pt": "onigiri"
     }
@@ -2037,6 +2826,9 @@
    {
     "img": "dango.webp",
     "name": {
+     "es": "dango",
+     "fr": "dango",
+     "it": "dango",
      "en": "dango",
      "pt": "dango"
     }
@@ -2044,6 +2836,9 @@
    {
     "img": "sushi.webp",
     "name": {
+     "es": "sushi",
+     "fr": "sushi",
+     "it": "sushi",
      "en": "sushi",
      "pt": "sushi"
     }
@@ -2051,6 +2846,9 @@
    {
     "img": "mount-fuji.webp",
     "name": {
+     "es": "monte Fuji",
+     "fr": "mont Fuji",
+     "it": "monte Fuji",
      "en": "mount fuji",
      "pt": "monte Fuji"
     }
@@ -2058,6 +2856,9 @@
    {
     "img": "shrine-gate.webp",
     "name": {
+     "es": "puerta del santuario",
+     "fr": "portail du sanctuaire",
+     "it": "portale del santuario",
      "en": "shrine gate",
      "pt": "portal do templo"
     }
@@ -2065,6 +2866,9 @@
    {
     "img": "paper-lantern.webp",
     "name": {
+     "es": "farolillo de papel",
+     "fr": "lanterne en papier",
+     "it": "lanterna di carta",
      "en": "paper lantern",
      "pt": "lanterna de papel"
     }
@@ -2072,6 +2876,9 @@
    {
     "img": "ninja.webp",
     "name": {
+     "es": "ninja",
+     "fr": "ninja",
+     "it": "ninja",
      "en": "ninja",
      "pt": "ninja"
     }
@@ -2079,6 +2886,9 @@
    {
     "img": "shuriken.webp",
     "name": {
+     "es": "shuriken",
+     "fr": "shuriken",
+     "it": "shuriken",
      "en": "shuriken",
      "pt": "shuriken"
     }
@@ -2086,6 +2896,9 @@
    {
     "img": "katana.webp",
     "name": {
+     "es": "katana",
+     "fr": "katana",
+     "it": "katana",
      "en": "katana",
      "pt": "katana"
     }
@@ -2093,6 +2906,9 @@
    {
     "img": "samurai.webp",
     "name": {
+     "es": "samurái",
+     "fr": "samouraï",
+     "it": "samurai",
      "en": "samurai",
      "pt": "samurai"
     }
@@ -2100,6 +2916,9 @@
    {
     "img": "oni.webp",
     "name": {
+     "es": "oni",
+     "fr": "oni",
+     "it": "oni",
      "en": "oni",
      "pt": "oni"
     }
@@ -2107,6 +2926,9 @@
    {
     "img": "mecha.webp",
     "name": {
+     "es": "robot gigante",
+     "fr": "robot géant",
+     "it": "robot gigante",
      "en": "mecha",
      "pt": "robô gigante"
     }
@@ -2114,6 +2936,9 @@
    {
     "img": "power-up.webp",
     "name": {
+     "es": "golpe especial",
+     "fr": "coup spécial",
+     "it": "colpo speciale",
      "en": "power up",
      "pt": "golpe especial"
     }
@@ -2121,6 +2946,9 @@
    {
     "img": "gamer.webp",
     "name": {
+     "es": "gamer",
+     "fr": "gamer",
+     "it": "gamer",
      "en": "gamer",
      "pt": "gamer"
     }
@@ -2128,7 +2956,10 @@
   ],
   "description": {
    "pt": "Efeitos de mangá em japonês, carinhas como ^_^ e um toque de Japão.",
-   "en": "Manga sound effects in Japanese, faces like ^_^ and a touch of Japan."
+   "en": "Manga sound effects in Japanese, faces like ^_^ and a touch of Japan.",
+   "es": "Efectos de manga en japonés, caritas como ^_^ y un toque de Japón.",
+   "fr": "Des onomatopées de manga en japonais, des visages comme ^_^ et une touche de Japon.",
+   "it": "Effetti sonori dei manga in giapponese, faccine come ^_^ e un tocco di Giappone."
   },
   "tags": {
    "pt": [
@@ -2140,6 +2971,21 @@
     "manga",
     "feelings",
     "black and white"
+   ],
+   "es": [
+    "manga",
+    "emociones",
+    "blanco y negro"
+   ],
+   "fr": [
+    "manga",
+    "émotions",
+    "noir et blanc"
+   ],
+   "it": [
+    "manga",
+    "emozioni",
+    "bianco e nero"
    ]
   }
  },
@@ -2155,6 +3001,9 @@
    {
     "img": "key-idea.webp",
     "name": {
+     "es": "idea principal",
+     "fr": "idée clé",
+     "it": "idea chiave",
      "en": "key idea",
      "pt": "ideia principal"
     }
@@ -2162,6 +3011,9 @@
    {
     "img": "important.webp",
     "name": {
+     "es": "¡importante!",
+     "fr": "important !",
+     "it": "importante!",
      "en": "important",
      "pt": "importante!"
     }
@@ -2169,6 +3021,9 @@
    {
     "img": "reread.webp",
     "name": {
+     "es": "releer",
+     "fr": "à relire",
+     "it": "da rileggere",
      "en": "reread",
      "pt": "reler"
     }
@@ -2176,6 +3031,9 @@
    {
     "img": "quote-this.webp",
     "name": {
+     "es": "citar esto",
+     "fr": "à citer",
+     "it": "da citare",
      "en": "quote this",
      "pt": "citar isto"
     }
@@ -2183,6 +3041,9 @@
    {
     "img": "theme.webp",
     "name": {
+     "es": "tema",
+     "fr": "thème",
+     "it": "tema",
      "en": "theme",
      "pt": "tema"
     }
@@ -2190,6 +3051,9 @@
    {
     "img": "symbolism.webp",
     "name": {
+     "es": "símbolo",
+     "fr": "symbole",
+     "it": "simbolo",
      "en": "symbolism",
      "pt": "símbolo"
     }
@@ -2197,6 +3061,9 @@
    {
     "img": "foreshadowing.webp",
     "name": {
+     "es": "pista de lo que viene",
+     "fr": "annonce la suite",
+     "it": "anticipazione",
      "en": "foreshadowing",
      "pt": "dica do que vem aí"
     }
@@ -2204,6 +3071,9 @@
    {
     "img": "turning-point.webp",
     "name": {
+     "es": "punto de inflexión",
+     "fr": "tournant",
+     "it": "punto di svolta",
      "en": "turning point",
      "pt": "ponto de virada"
     }
@@ -2211,6 +3081,9 @@
    {
     "img": "callback.webp",
     "name": {
+     "es": "retoma algo de antes",
+     "fr": "rappel d’un passage",
+     "it": "richiama qualcosa di prima",
      "en": "callback",
      "pt": "retoma algo de antes"
     }
@@ -2218,6 +3091,9 @@
    {
     "img": "motive.webp",
     "name": {
+     "es": "¿motivo?",
+     "fr": "motif ?",
+     "it": "movente?",
      "en": "motive",
      "pt": "motivo?"
     }
@@ -2225,6 +3101,9 @@
    {
     "img": "why.webp",
     "name": {
+     "es": "¿por qué?",
+     "fr": "pourquoi ?",
+     "it": "perché?",
      "en": "why",
      "pt": "por quê?"
     }
@@ -2232,6 +3111,9 @@
    {
     "img": "true.webp",
     "name": {
+     "es": "¡verdad!",
+     "fr": "vrai !",
+     "it": "vero!",
      "en": "true",
      "pt": "verdade!"
     }
@@ -2239,6 +3121,9 @@
    {
     "img": "i-agree.webp",
     "name": {
+     "es": "de acuerdo",
+     "fr": "d’accord",
+     "it": "sono d’accordo",
      "en": "i agree",
      "pt": "concordo"
     }
@@ -2246,6 +3131,9 @@
    {
     "img": "i-disagree.webp",
     "name": {
+     "es": "no estoy de acuerdo",
+     "fr": "pas d’accord",
+     "it": "non sono d’accordo",
      "en": "i disagree",
      "pt": "discordo"
     }
@@ -2253,6 +3141,9 @@
    {
     "img": "look-up.webp",
     "name": {
+     "es": "buscar",
+     "fr": "à chercher",
+     "it": "da cercare",
      "en": "look up",
      "pt": "pesquisar"
     }
@@ -2260,6 +3151,9 @@
    {
     "img": "new-word.webp",
     "name": {
+     "es": "palabra nueva",
+     "fr": "nouveau mot",
+     "it": "parola nuova",
      "en": "new word",
      "pt": "palavra nova"
     }
@@ -2267,6 +3161,9 @@
    {
     "img": "example.webp",
     "name": {
+     "es": "ejemplo",
+     "fr": "exemple",
+     "it": "esempio",
      "en": "example",
      "pt": "exemplo"
     }
@@ -2274,6 +3171,9 @@
    {
     "img": "summary.webp",
     "name": {
+     "es": "resumen",
+     "fr": "résumé",
+     "it": "riassunto",
      "en": "summary",
      "pt": "resumo"
     }
@@ -2281,6 +3181,9 @@
    {
     "img": "beautiful.webp",
     "name": {
+     "es": "qué bonito",
+     "fr": "magnifique",
+     "it": "che bello",
      "en": "beautiful",
      "pt": "que lindo"
     }
@@ -2288,6 +3191,9 @@
    {
     "img": "discuss.webp",
     "name": {
+     "es": "para conversar",
+     "fr": "à discuter",
+     "it": "da discutere",
      "en": "discuss",
      "pt": "para conversar"
     }
@@ -2295,6 +3201,9 @@
    {
     "img": "arrow-left.webp",
     "name": {
+     "es": "flecha a la izquierda",
+     "fr": "flèche à gauche",
+     "it": "freccia a sinistra",
      "en": "arrow left",
      "pt": "seta para a esquerda"
     }
@@ -2302,6 +3211,9 @@
    {
     "img": "arrow-right.webp",
     "name": {
+     "es": "flecha a la derecha",
+     "fr": "flèche à droite",
+     "it": "freccia a destra",
      "en": "arrow right",
      "pt": "seta para a direita"
     }
@@ -2309,6 +3221,9 @@
    {
     "img": "arrow-up.webp",
     "name": {
+     "es": "flecha hacia arriba",
+     "fr": "flèche vers le haut",
+     "it": "freccia in su",
      "en": "arrow up",
      "pt": "seta para cima"
     }
@@ -2316,6 +3231,9 @@
    {
     "img": "arrow-down.webp",
     "name": {
+     "es": "flecha hacia abajo",
+     "fr": "flèche vers le bas",
+     "it": "freccia in giù",
      "en": "arrow down",
      "pt": "seta para baixo"
     }
@@ -2323,6 +3241,9 @@
    {
     "img": "circle.webp",
     "name": {
+     "es": "círculo",
+     "fr": "cercle",
+     "it": "cerchio",
      "en": "circle",
      "pt": "círculo"
     }
@@ -2330,6 +3251,9 @@
    {
     "img": "open-brace.webp",
     "name": {
+     "es": "abre llave",
+     "fr": "accolade ouvrante",
+     "it": "graffa aperta",
      "en": "open brace",
      "pt": "abre chave"
     }
@@ -2337,6 +3261,9 @@
    {
     "img": "close-brace.webp",
     "name": {
+     "es": "cierra llave",
+     "fr": "accolade fermante",
+     "it": "graffa chiusa",
      "en": "close brace",
      "pt": "fecha chave"
     }
@@ -2344,6 +3271,9 @@
    {
     "img": "quote-marks.webp",
     "name": {
+     "es": "comillas",
+     "fr": "guillemets",
+     "it": "virgolette",
      "en": "quote marks",
      "pt": "aspas"
     }
@@ -2351,6 +3281,9 @@
    {
     "img": "check.webp",
     "name": {
+     "es": "visto",
+     "fr": "coche",
+     "it": "spunta",
      "en": "check",
      "pt": "certo"
     }
@@ -2358,6 +3291,9 @@
    {
     "img": "cross.webp",
     "name": {
+     "es": "cruz",
+     "fr": "croix",
+     "it": "croce",
      "en": "cross",
      "pt": "xis"
     }
@@ -2365,6 +3301,9 @@
    {
     "img": "star.webp",
     "name": {
+     "es": "estrella",
+     "fr": "étoile",
+     "it": "stella",
      "en": "star",
      "pt": "estrela"
     }
@@ -2372,6 +3311,9 @@
    {
     "img": "heads-up.webp",
     "name": {
+     "es": "atención",
+     "fr": "attention",
+     "it": "attenzione",
      "en": "heads up",
      "pt": "atenção"
     }
@@ -2379,6 +3321,9 @@
    {
     "img": "question.webp",
     "name": {
+     "es": "pregunta",
+     "fr": "question",
+     "it": "domanda",
      "en": "question",
      "pt": "dúvida"
     }
@@ -2386,6 +3331,9 @@
    {
     "img": "idea.webp",
     "name": {
+     "es": "idea",
+     "fr": "idée",
+     "it": "idea",
      "en": "idea",
      "pt": "ideia"
     }
@@ -2393,6 +3341,9 @@
    {
     "img": "eye.webp",
     "name": {
+     "es": "fíjate",
+     "fr": "à remarquer",
+     "it": "da notare",
      "en": "eye",
      "pt": "repare"
     }
@@ -2400,6 +3351,9 @@
    {
     "img": "search.webp",
     "name": {
+     "es": "investigar",
+     "fr": "à creuser",
+     "it": "da indagare",
      "en": "search",
      "pt": "investigar"
     }
@@ -2407,6 +3361,9 @@
    {
     "img": "bookmark.webp",
     "name": {
+     "es": "marcapáginas",
+     "fr": "marque-page",
+     "it": "segnalibro",
      "en": "bookmark",
      "pt": "marcador"
     }
@@ -2414,6 +3371,9 @@
    {
     "img": "pin.webp",
     "name": {
+     "es": "chincheta",
+     "fr": "punaise",
+     "it": "puntina",
      "en": "pin",
      "pt": "alfinete"
     }
@@ -2421,6 +3381,9 @@
    {
     "img": "flag.webp",
     "name": {
+     "es": "banderita",
+     "fr": "petit drapeau",
+     "it": "bandierina",
      "en": "flag",
      "pt": "bandeirinha"
     }
@@ -2428,6 +3391,9 @@
    {
     "img": "link.webp",
     "name": {
+     "es": "tiene relación",
+     "fr": "c’est lié",
+     "it": "è collegato",
      "en": "link",
      "pt": "tem ligação"
     }
@@ -2435,7 +3401,10 @@
   ],
   "description": {
    "pt": "Setas, chaves e lembretes escritos à mão, em inglês, para estudar e analisar o livro.",
-   "en": "Arrows, brackets and handwritten reminders for studying and close reading."
+   "en": "Arrows, brackets and handwritten reminders for studying and close reading.",
+   "es": "Flechas, llaves y recordatorios escritos a mano, en inglés, para estudiar y analizar el libro.",
+   "fr": "Des flèches, des accolades et des rappels écrits à la main, en anglais, pour étudier et analyser le livre.",
+   "it": "Frecce, graffe e promemoria scritti a mano, in inglese, per studiare e analizzare il libro."
   },
   "tags": {
    "pt": [
@@ -2445,6 +3414,18 @@
    "en": [
     "study",
     "black and white"
+   ],
+   "es": [
+    "estudio",
+    "blanco y negro"
+   ],
+   "fr": [
+    "étude",
+    "noir et blanc"
+   ],
+   "it": [
+    "studio",
+    "bianco e nero"
    ]
   }
  },
@@ -2460,6 +3441,9 @@
    {
     "img": "wolf.webp",
     "name": {
+     "es": "lobo",
+     "fr": "loup",
+     "it": "lupo",
      "en": "wolf",
      "pt": "lobo"
     }
@@ -2467,6 +3451,9 @@
    {
     "img": "bee.webp",
     "name": {
+     "es": "abeja",
+     "fr": "abeille",
+     "it": "ape",
      "en": "bee",
      "pt": "abelha"
     }
@@ -2474,6 +3461,9 @@
    {
     "img": "dragon.webp",
     "name": {
+     "es": "dragón",
+     "fr": "dragon",
+     "it": "drago",
      "en": "dragon",
      "pt": "dragão"
     }
@@ -2481,6 +3471,9 @@
    {
     "img": "dragon-face.webp",
     "name": {
+     "es": "cara de dragón",
+     "fr": "tête de dragon",
+     "it": "muso di drago",
      "en": "dragon face",
      "pt": "cara de dragão"
     }
@@ -2488,6 +3481,9 @@
    {
     "img": "dog-face.webp",
     "name": {
+     "es": "cara de perro",
+     "fr": "tête de chien",
+     "it": "muso di cane",
      "en": "dog face",
      "pt": "cara de cachorro"
     }
@@ -2495,6 +3491,9 @@
    {
     "img": "dog.webp",
     "name": {
+     "es": "perro",
+     "fr": "chien",
+     "it": "cane",
      "en": "dog",
      "pt": "cachorro"
     }
@@ -2502,6 +3501,9 @@
    {
     "img": "poodle.webp",
     "name": {
+     "es": "caniche",
+     "fr": "caniche",
+     "it": "barboncino",
      "en": "poodle",
      "pt": "poodle"
     }
@@ -2509,6 +3511,9 @@
    {
     "img": "paws.webp",
     "name": {
+     "es": "huellas",
+     "fr": "empreintes de pattes",
+     "it": "zampette",
      "en": "paws",
      "pt": "patinhas"
     }
@@ -2516,6 +3521,9 @@
    {
     "img": "cat-face.webp",
     "name": {
+     "es": "cara de gato",
+     "fr": "tête de chat",
+     "it": "muso di gatto",
      "en": "cat face",
      "pt": "cara de gato"
     }
@@ -2523,6 +3531,9 @@
    {
     "img": "cat.webp",
     "name": {
+     "es": "gato",
+     "fr": "chat",
+     "it": "gatto",
      "en": "cat",
      "pt": "gato"
     }
@@ -2530,6 +3541,9 @@
    {
     "img": "black-cat.webp",
     "name": {
+     "es": "gato negro",
+     "fr": "chat noir",
+     "it": "gatto nero",
      "en": "black cat",
      "pt": "gato preto"
     }
@@ -2537,6 +3551,9 @@
    {
     "img": "cat-happy.webp",
     "name": {
+     "es": "gato feliz",
+     "fr": "chat heureux",
+     "it": "gatto felice",
      "en": "cat happy",
      "pt": "gato feliz"
     }
@@ -2544,6 +3561,9 @@
    {
     "img": "cat-laughing.webp",
     "name": {
+     "es": "gato llorando de risa",
+     "fr": "chat mort de rire",
+     "it": "gatto che ride",
      "en": "cat laughing",
      "pt": "gato chorando de rir"
     }
@@ -2551,6 +3571,9 @@
    {
     "img": "cat-in-love.webp",
     "name": {
+     "es": "gato enamorado",
+     "fr": "chat amoureux",
+     "it": "gatto innamorato",
      "en": "cat in love",
      "pt": "gato apaixonado"
     }
@@ -2558,6 +3581,9 @@
    {
     "img": "cat-kiss.webp",
     "name": {
+     "es": "gato mandando un beso",
+     "fr": "chat qui envoie un baiser",
+     "it": "gatto che manda un bacio",
      "en": "cat kiss",
      "pt": "gato mandando beijo"
     }
@@ -2565,6 +3591,9 @@
    {
     "img": "cat-smirk.webp",
     "name": {
+     "es": "gato irónico",
+     "fr": "chat ironique",
+     "it": "gatto ironico",
      "en": "cat smirk",
      "pt": "gato irônico"
     }
@@ -2572,6 +3601,9 @@
    {
     "img": "cat-shocked.webp",
     "name": {
+     "es": "gato impactado",
+     "fr": "chat choqué",
+     "it": "gatto scioccato",
      "en": "cat shocked",
      "pt": "gato chocado"
     }
@@ -2579,6 +3611,9 @@
    {
     "img": "cat-crying.webp",
     "name": {
+     "es": "gato llorando",
+     "fr": "chat qui pleure",
+     "it": "gatto che piange",
      "en": "cat crying",
      "pt": "gato chorando"
     }
@@ -2586,6 +3621,9 @@
    {
     "img": "cat-grumpy.webp",
     "name": {
+     "es": "gato enfurruñado",
+     "fr": "chat grognon",
+     "it": "gatto imbronciato",
      "en": "cat grumpy",
      "pt": "gato emburrado"
     }
@@ -2593,6 +3631,9 @@
    {
     "img": "fox.webp",
     "name": {
+     "es": "zorro",
+     "fr": "renard",
+     "it": "volpe",
      "en": "fox",
      "pt": "raposa"
     }
@@ -2600,6 +3641,9 @@
    {
     "img": "owl.webp",
     "name": {
+     "es": "búho",
+     "fr": "hibou",
+     "it": "gufo",
      "en": "owl",
      "pt": "coruja"
     }
@@ -2607,6 +3651,9 @@
    {
     "img": "raven.webp",
     "name": {
+     "es": "cuervo",
+     "fr": "corbeau",
+     "it": "corvo",
      "en": "raven",
      "pt": "corvo"
     }
@@ -2614,6 +3661,9 @@
    {
     "img": "bat.webp",
     "name": {
+     "es": "murciélago",
+     "fr": "chauve-souris",
+     "it": "pipistrello",
      "en": "bat",
      "pt": "morcego"
     }
@@ -2621,6 +3671,9 @@
    {
     "img": "unicorn.webp",
     "name": {
+     "es": "unicornio",
+     "fr": "licorne",
+     "it": "unicorno",
      "en": "unicorn",
      "pt": "unicórnio"
     }
@@ -2628,6 +3681,9 @@
    {
     "img": "horse.webp",
     "name": {
+     "es": "caballo",
+     "fr": "cheval",
+     "it": "cavallo",
      "en": "horse",
      "pt": "cavalo"
     }
@@ -2635,6 +3691,9 @@
    {
     "img": "bear.webp",
     "name": {
+     "es": "oso",
+     "fr": "ours",
+     "it": "orso",
      "en": "bear",
      "pt": "urso"
     }
@@ -2642,6 +3701,9 @@
    {
     "img": "panda.webp",
     "name": {
+     "es": "panda",
+     "fr": "panda",
+     "it": "panda",
      "en": "panda",
      "pt": "panda"
     }
@@ -2649,6 +3711,9 @@
    {
     "img": "tiger.webp",
     "name": {
+     "es": "tigre",
+     "fr": "tigre",
+     "it": "tigre",
      "en": "tiger",
      "pt": "tigre"
     }
@@ -2656,6 +3721,9 @@
    {
     "img": "rabbit.webp",
     "name": {
+     "es": "conejo",
+     "fr": "lapin",
+     "it": "coniglio",
      "en": "rabbit",
      "pt": "coelho"
     }
@@ -2663,6 +3731,9 @@
    {
     "img": "mouse.webp",
     "name": {
+     "es": "ratoncito",
+     "fr": "souris",
+     "it": "topolino",
      "en": "mouse",
      "pt": "ratinho"
     }
@@ -2670,6 +3741,9 @@
    {
     "img": "otter.webp",
     "name": {
+     "es": "nutria",
+     "fr": "loutre",
+     "it": "lontra",
      "en": "otter",
      "pt": "lontra"
     }
@@ -2677,6 +3751,9 @@
    {
     "img": "sloth.webp",
     "name": {
+     "es": "perezoso",
+     "fr": "paresseux",
+     "it": "bradipo",
      "en": "sloth",
      "pt": "preguiça"
     }
@@ -2684,6 +3761,9 @@
    {
     "img": "penguin.webp",
     "name": {
+     "es": "pingüino",
+     "fr": "pingouin",
+     "it": "pinguino",
      "en": "penguin",
      "pt": "pinguim"
     }
@@ -2691,6 +3771,9 @@
    {
     "img": "frog.webp",
     "name": {
+     "es": "rana",
+     "fr": "grenouille",
+     "it": "rana",
      "en": "frog",
      "pt": "sapo"
     }
@@ -2698,6 +3781,9 @@
    {
     "img": "turtle.webp",
     "name": {
+     "es": "tortuga",
+     "fr": "tortue",
+     "it": "tartaruga",
      "en": "turtle",
      "pt": "tartaruga"
     }
@@ -2705,6 +3791,9 @@
    {
     "img": "snail.webp",
     "name": {
+     "es": "caracol",
+     "fr": "escargot",
+     "it": "lumaca",
      "en": "snail",
      "pt": "caracol"
     }
@@ -2712,6 +3801,9 @@
    {
     "img": "see-no-evil.webp",
     "name": {
+     "es": "mono que no ve",
+     "fr": "singe qui ne voit rien",
+     "it": "scimmia che non vede",
      "en": "see no evil",
      "pt": "macaco não vê"
     }
@@ -2719,6 +3811,9 @@
    {
     "img": "hear-no-evil.webp",
     "name": {
+     "es": "mono que no oye",
+     "fr": "singe qui n’entend rien",
+     "it": "scimmia che non sente",
      "en": "hear no evil",
      "pt": "macaco não ouve"
     }
@@ -2726,6 +3821,9 @@
    {
     "img": "speak-no-evil.webp",
     "name": {
+     "es": "mono que no habla",
+     "fr": "singe qui ne dit rien",
+     "it": "scimmia che non parla",
      "en": "speak no evil",
      "pt": "macaco não fala"
     }
@@ -2733,6 +3831,9 @@
    {
     "img": "ghost.webp",
     "name": {
+     "es": "fantasma",
+     "fr": "fantôme",
+     "it": "fantasma",
      "en": "ghost",
      "pt": "fantasma"
     }
@@ -2740,7 +3841,10 @@
   ],
   "description": {
    "pt": "Gatos cheios de expressão e muitos outros bichos, da coruja ao bicho-preguiça.",
-   "en": "Cats with a lot to say and many other animals, from owls to sloths."
+   "en": "Cats with a lot to say and many other animals, from owls to sloths.",
+   "es": "Gatos muy expresivos y muchos otros animales, del búho al perezoso.",
+   "fr": "Des chats très expressifs et beaucoup d’autres animaux, du hibou au paresseux.",
+   "it": "Gatti molto espressivi e tanti altri animali, dal gufo al bradipo."
   },
   "tags": {
    "pt": [
@@ -2752,6 +3856,21 @@
     "animals",
     "feelings",
     "color"
+   ],
+   "es": [
+    "animales",
+    "emociones",
+    "a color"
+   ],
+   "fr": [
+    "animaux",
+    "émotions",
+    "en couleur"
+   ],
+   "it": [
+    "animali",
+    "emozioni",
+    "a colori"
    ]
   }
  },
@@ -2767,6 +3886,9 @@
    {
     "img": "heart-eyes.webp",
     "name": {
+     "es": "ojos de corazón",
+     "fr": "yeux en cœur",
+     "it": "occhi a cuore",
      "en": "heart eyes",
      "pt": "apaixonado"
     }
@@ -2774,6 +3896,9 @@
    {
     "img": "laugh.webp",
     "name": {
+     "es": "risa",
+     "fr": "rire",
+     "it": "risata",
      "en": "laugh",
      "pt": "risada"
     }
@@ -2781,6 +3906,9 @@
    {
     "img": "laughing-hard.webp",
     "name": {
+     "es": "muriendo de risa",
+     "fr": "mort de rire",
+     "it": "ride a crepapelle",
      "en": "laughing hard",
      "pt": "rindo muito"
     }
@@ -2788,6 +3916,9 @@
    {
     "img": "smile.webp",
     "name": {
+     "es": "sonrisa",
+     "fr": "sourire",
+     "it": "sorriso",
      "en": "smile",
      "pt": "sorriso"
     }
@@ -2795,6 +3926,9 @@
    {
     "img": "wink.webp",
     "name": {
+     "es": "guiño",
+     "fr": "clin d’œil",
+     "it": "occhiolino",
      "en": "wink",
      "pt": "piscadinha"
     }
@@ -2802,6 +3936,9 @@
    {
     "img": "cool.webp",
     "name": {
+     "es": "con estilo",
+     "fr": "stylé",
+     "it": "alla moda",
      "en": "cool",
      "pt": "estiloso"
     }
@@ -2809,6 +3946,9 @@
    {
     "img": "surprised.webp",
     "name": {
+     "es": "sorprendido",
+     "fr": "surpris",
+     "it": "sorpreso",
      "en": "surprised",
      "pt": "surpreso"
     }
@@ -2816,6 +3956,9 @@
    {
     "img": "shocked.webp",
     "name": {
+     "es": "impactado",
+     "fr": "choqué",
+     "it": "scioccato",
      "en": "shocked",
      "pt": "chocado"
     }
@@ -2823,6 +3966,9 @@
    {
     "img": "confused.webp",
     "name": {
+     "es": "confundido",
+     "fr": "perplexe",
+     "it": "confuso",
      "en": "confused",
      "pt": "confuso"
     }
@@ -2830,6 +3976,9 @@
    {
     "img": "worried.webp",
     "name": {
+     "es": "preocupado",
+     "fr": "inquiet",
+     "it": "preoccupato",
      "en": "worried",
      "pt": "preocupado"
     }
@@ -2837,6 +3986,9 @@
    {
     "img": "sad.webp",
     "name": {
+     "es": "triste",
+     "fr": "triste",
+     "it": "triste",
      "en": "sad",
      "pt": "triste"
     }
@@ -2844,6 +3996,9 @@
    {
     "img": "crying.webp",
     "name": {
+     "es": "llorando",
+     "fr": "pleure",
+     "it": "piange",
      "en": "crying",
      "pt": "chorando"
     }
@@ -2851,6 +4006,9 @@
    {
     "img": "heart.webp",
     "name": {
+     "es": "corazón",
+     "fr": "cœur",
+     "it": "cuore",
      "en": "heart",
      "pt": "coração"
     }
@@ -2858,6 +4016,9 @@
    {
     "img": "heartbeat.webp",
     "name": {
+     "es": "latido",
+     "fr": "battement de cœur",
+     "it": "battito",
      "en": "heartbeat",
      "pt": "coração batendo"
     }
@@ -2865,6 +4026,9 @@
    {
     "img": "star.webp",
     "name": {
+     "es": "estrella",
+     "fr": "étoile",
+     "it": "stella",
      "en": "star",
      "pt": "estrela"
     }
@@ -2872,6 +4036,9 @@
    {
     "img": "fire.webp",
     "name": {
+     "es": "fuego",
+     "fr": "feu",
+     "it": "fuoco",
      "en": "fire",
      "pt": "fogo"
     }
@@ -2879,6 +4046,9 @@
    {
     "img": "lightning.webp",
     "name": {
+     "es": "rayo",
+     "fr": "éclair",
+     "it": "fulmine",
      "en": "lightning",
      "pt": "raio"
     }
@@ -2886,6 +4056,9 @@
    {
     "img": "idea.webp",
     "name": {
+     "es": "idea",
+     "fr": "idée",
+     "it": "idea",
      "en": "idea",
      "pt": "ideia"
     }
@@ -2893,6 +4066,9 @@
    {
     "img": "question.webp",
     "name": {
+     "es": "pregunta",
+     "fr": "question",
+     "it": "domanda",
      "en": "question",
      "pt": "pergunta"
     }
@@ -2900,6 +4076,9 @@
    {
     "img": "attention.webp",
     "name": {
+     "es": "atención",
+     "fr": "attention",
+     "it": "attenzione",
      "en": "attention",
      "pt": "atenção"
     }
@@ -2907,6 +4086,9 @@
    {
     "img": "clue.webp",
     "name": {
+     "es": "pista",
+     "fr": "indice",
+     "it": "indizio",
      "en": "clue",
      "pt": "pista"
     }
@@ -2914,6 +4096,9 @@
    {
     "img": "puzzle.webp",
     "name": {
+     "es": "rompecabezas",
+     "fr": "puzzle",
+     "it": "puzzle",
      "en": "puzzle",
      "pt": "quebra-cabeça"
     }
@@ -2921,6 +4106,9 @@
    {
     "img": "magic.webp",
     "name": {
+     "es": "magia",
+     "fr": "magie",
+     "it": "magia",
      "en": "magic",
      "pt": "magia"
     }
@@ -2928,6 +4116,9 @@
    {
     "img": "crown.webp",
     "name": {
+     "es": "corona",
+     "fr": "couronne",
+     "it": "corona",
      "en": "crown",
      "pt": "coroa"
     }
@@ -2935,6 +4126,9 @@
    {
     "img": "key.webp",
     "name": {
+     "es": "llave",
+     "fr": "clé",
+     "it": "chiave",
      "en": "key",
      "pt": "chave"
     }
@@ -2942,6 +4136,9 @@
    {
     "img": "thumbs-up.webp",
     "name": {
+     "es": "me gusta",
+     "fr": "j’aime",
+     "it": "mi piace",
      "en": "thumbs up",
      "pt": "gostei"
     }
@@ -2949,6 +4146,9 @@
    {
     "img": "thumbs-down.webp",
     "name": {
+     "es": "no me gusta",
+     "fr": "je n’aime pas",
+     "it": "non mi piace",
      "en": "thumbs down",
      "pt": "não gostei"
     }
@@ -2956,6 +4156,9 @@
    {
     "img": "clap.webp",
     "name": {
+     "es": "aplausos",
+     "fr": "applaudissements",
+     "it": "applausi",
      "en": "clap",
      "pt": "palmas"
     }
@@ -2963,6 +4166,9 @@
    {
     "img": "music.webp",
     "name": {
+     "es": "música",
+     "fr": "musique",
+     "it": "musica",
      "en": "music",
      "pt": "música"
     }
@@ -2970,6 +4176,9 @@
    {
     "img": "letter.webp",
     "name": {
+     "es": "carta",
+     "fr": "lettre",
+     "it": "lettera",
      "en": "letter",
      "pt": "carta"
     }
@@ -2977,6 +4186,9 @@
    {
     "img": "coffee.webp",
     "name": {
+     "es": "café",
+     "fr": "café",
+     "it": "caffè",
      "en": "coffee",
      "pt": "café"
     }
@@ -2984,6 +4196,9 @@
    {
     "img": "cookie.webp",
     "name": {
+     "es": "galleta",
+     "fr": "biscuit",
+     "it": "biscotto",
      "en": "cookie",
      "pt": "biscoito"
     }
@@ -2991,6 +4206,9 @@
    {
     "img": "night.webp",
     "name": {
+     "es": "noche",
+     "fr": "nuit",
+     "it": "notte",
      "en": "night",
      "pt": "noite"
     }
@@ -2998,6 +4216,9 @@
    {
     "img": "storm.webp",
     "name": {
+     "es": "tormenta",
+     "fr": "orage",
+     "it": "temporale",
      "en": "storm",
      "pt": "tempestade"
     }
@@ -3005,6 +4226,9 @@
    {
     "img": "arrow.webp",
     "name": {
+     "es": "flecha",
+     "fr": "flèche",
+     "it": "freccia",
      "en": "arrow",
      "pt": "seta"
     }
@@ -3012,6 +4236,9 @@
    {
     "img": "trophy.webp",
     "name": {
+     "es": "trofeo",
+     "fr": "trophée",
+     "it": "trofeo",
      "en": "trophy",
      "pt": "troféu"
     }
@@ -3019,7 +4246,10 @@
   ],
   "description": {
    "pt": "Rabiscos simples de caneta: carinhas, corações, estrelas e sinais para a margem.",
-   "en": "Simple pen scribbles: faces, hearts, stars and signs for the margin."
+   "en": "Simple pen scribbles: faces, hearts, stars and signs for the margin.",
+   "es": "Garabatos sencillos a bolígrafo: caritas, corazones, estrellas y signos para el margen.",
+   "fr": "De simples gribouillis au stylo : visages, cœurs, étoiles et signes pour la marge.",
+   "it": "Semplici scarabocchi a penna: faccine, cuori, stelle e segni per il margine."
   },
   "tags": {
    "pt": [
@@ -3031,6 +4261,21 @@
     "doodles",
     "feelings",
     "black and white"
+   ],
+   "es": [
+    "garabatos",
+    "emociones",
+    "blanco y negro"
+   ],
+   "fr": [
+    "gribouillis",
+    "émotions",
+    "noir et blanc"
+   ],
+   "it": [
+    "scarabocchi",
+    "emozioni",
+    "bianco e nero"
    ]
   }
  },
@@ -3046,6 +4291,9 @@
    {
     "img": "reader-cat.webp",
     "name": {
+     "es": "gato lector",
+     "fr": "chat lecteur",
+     "it": "gatto lettore",
      "en": "reader cat",
      "pt": "gato leitor"
     }
@@ -3053,6 +4301,9 @@
    {
     "img": "belly-laugh.webp",
     "name": {
+     "es": "gato con flotador",
+     "fr": "chat à la bouée",
+     "it": "gatto con il salvagente",
      "en": "belly laugh",
      "pt": "gato de boia"
     }
@@ -3060,6 +4311,9 @@
    {
     "img": "sleepy-cat.webp",
     "name": {
+     "es": "gato dormido",
+     "fr": "chat endormi",
+     "it": "gatto addormentato",
      "en": "sleepy cat",
      "pt": "gato dormindo"
     }
@@ -3067,6 +4321,9 @@
    {
     "img": "stretching-cat.webp",
     "name": {
+     "es": "gato estirándose",
+     "fr": "chat qui s’étire",
+     "it": "gatto che si stiracchia",
      "en": "stretching cat",
      "pt": "gato se esticando"
     }
@@ -3074,6 +4331,9 @@
    {
     "img": "upside-down-cat.webp",
     "name": {
+     "es": "gato boca abajo",
+     "fr": "chat à l’envers",
+     "it": "gatto a testa in giù",
      "en": "upside down cat",
      "pt": "gato de ponta-cabeça"
     }
@@ -3081,6 +4341,9 @@
    {
     "img": "puppy.webp",
     "name": {
+     "es": "perrito",
+     "fr": "chiot",
+     "it": "cagnolino",
      "en": "puppy",
      "pt": "cachorrinho"
     }
@@ -3088,6 +4351,9 @@
    {
     "img": "good-dog.webp",
     "name": {
+     "es": "buen perro",
+     "fr": "bon chien",
+     "it": "bravo cane",
      "en": "good dog",
      "pt": "cachorro"
     }
@@ -3095,6 +4361,9 @@
    {
     "img": "happy-fox.webp",
     "name": {
+     "es": "zorro feliz",
+     "fr": "renard heureux",
+     "it": "volpe felice",
      "en": "happy fox",
      "pt": "raposa feliz"
     }
@@ -3102,6 +4371,9 @@
    {
     "img": "calm-fox.webp",
     "name": {
+     "es": "zorro tranquilo",
+     "fr": "renard tranquille",
+     "it": "volpe tranquilla",
      "en": "calm fox",
      "pt": "raposa calma"
     }
@@ -3109,6 +4381,9 @@
    {
     "img": "surprised-chick.webp",
     "name": {
+     "es": "pollito sorprendido",
+     "fr": "poussin surpris",
+     "it": "pulcino sorpreso",
      "en": "surprised chick",
      "pt": "pintinho surpreso"
     }
@@ -3116,6 +4391,9 @@
    {
     "img": "grinning-bear.webp",
     "name": {
+     "es": "oso sonriente",
+     "fr": "ours souriant",
+     "it": "orso sorridente",
      "en": "grinning bear",
      "pt": "urso sorrindo"
     }
@@ -3123,6 +4401,9 @@
    {
     "img": "yelling-bear.webp",
     "name": {
+     "es": "oso gritando",
+     "fr": "ours qui crie",
+     "it": "orso che urla",
      "en": "yelling bear",
      "pt": "urso gritando"
     }
@@ -3130,6 +4411,9 @@
    {
     "img": "cozy-bear.webp",
     "name": {
+     "es": "oso a gusto",
+     "fr": "ours tranquille",
+     "it": "orso beato",
      "en": "cozy bear",
      "pt": "urso tranquilo"
     }
@@ -3137,6 +4421,9 @@
    {
     "img": "shy.webp",
     "name": {
+     "es": "con vergüenza",
+     "fr": "timide",
+     "it": "timido",
      "en": "shy",
      "pt": "com vergonha"
     }
@@ -3144,6 +4431,9 @@
    {
     "img": "little-dragon.webp",
     "name": {
+     "es": "dragoncito",
+     "fr": "petit dragon",
+     "it": "draghetto",
      "en": "little dragon",
      "pt": "dragãozinho"
     }
@@ -3151,6 +4441,9 @@
    {
     "img": "dino.webp",
     "name": {
+     "es": "dinosaurio",
+     "fr": "dinosaure",
+     "it": "dinosauro",
      "en": "dino",
      "pt": "dinossauro"
     }
@@ -3158,6 +4451,9 @@
    {
     "img": "raccoon.webp",
     "name": {
+     "es": "mapache",
+     "fr": "raton laveur",
+     "it": "procione",
      "en": "raccoon",
      "pt": "guaxinim"
     }
@@ -3165,6 +4461,9 @@
    {
     "img": "hedgehog.webp",
     "name": {
+     "es": "erizo",
+     "fr": "hérisson",
+     "it": "riccio",
      "en": "hedgehog",
      "pt": "ouriço"
     }
@@ -3172,6 +4471,9 @@
    {
     "img": "frog.webp",
     "name": {
+     "es": "rana",
+     "fr": "grenouille",
+     "it": "rana",
      "en": "frog",
      "pt": "sapo"
     }
@@ -3179,6 +4481,9 @@
    {
     "img": "narwhal.webp",
     "name": {
+     "es": "narval",
+     "fr": "narval",
+     "it": "narvalo",
      "en": "narwhal",
      "pt": "narval"
     }
@@ -3186,6 +4491,9 @@
    {
     "img": "shocked-ghost.webp",
     "name": {
+     "es": "fantasma impactado",
+     "fr": "fantôme choqué",
+     "it": "fantasma scioccato",
      "en": "shocked ghost",
      "pt": "fantasma chocado"
     }
@@ -3193,6 +4501,9 @@
    {
     "img": "friendly-ghost.webp",
     "name": {
+     "es": "fantasma amigo",
+     "fr": "gentil fantôme",
+     "it": "fantasma amico",
      "en": "friendly ghost",
      "pt": "fantasma amigo"
     }
@@ -3200,6 +4511,9 @@
    {
     "img": "yelling-monster.webp",
     "name": {
+     "es": "monstruito gritando",
+     "fr": "petit monstre qui crie",
+     "it": "mostriciattolo che urla",
      "en": "yelling monster",
      "pt": "monstrinho gritando"
     }
@@ -3207,6 +4521,9 @@
    {
     "img": "silly-monster.webp",
     "name": {
+     "es": "monstruito sacando la lengua",
+     "fr": "petit monstre qui tire la langue",
+     "it": "mostriciattolo con la lingua fuori",
      "en": "silly monster",
      "pt": "monstrinho de língua para fora"
     }
@@ -3214,6 +4531,9 @@
    {
     "img": "yeti.webp",
     "name": {
+     "es": "yeti",
+     "fr": "yéti",
+     "it": "yeti",
      "en": "yeti",
      "pt": "yeti"
     }
@@ -3221,6 +4541,9 @@
    {
     "img": "laughing.webp",
     "name": {
+     "es": "riendo",
+     "fr": "rit",
+     "it": "ride",
      "en": "laughing",
      "pt": "rindo"
     }
@@ -3228,6 +4551,9 @@
    {
     "img": "flying-smile.webp",
     "name": {
+     "es": "sonrisa voladora",
+     "fr": "sourire volant",
+     "it": "sorriso volante",
      "en": "flying smile",
      "pt": "sorriso voando"
     }
@@ -3235,6 +4561,9 @@
    {
     "img": "smiling-cloud.webp",
     "name": {
+     "es": "nube sonriente",
+     "fr": "nuage souriant",
+     "it": "nuvola sorridente",
      "en": "smiling cloud",
      "pt": "nuvem sorrindo"
     }
@@ -3242,6 +4571,9 @@
    {
     "img": "storm.webp",
     "name": {
+     "es": "tormenta",
+     "fr": "orage",
+     "it": "temporale",
      "en": "storm",
      "pt": "tempestade"
     }
@@ -3249,6 +4581,9 @@
    {
     "img": "sunny.webp",
     "name": {
+     "es": "sol",
+     "fr": "soleil",
+     "it": "sole",
      "en": "sunny",
      "pt": "sol"
     }
@@ -3256,6 +4591,9 @@
    {
     "img": "heart.webp",
     "name": {
+     "es": "corazón",
+     "fr": "cœur",
+     "it": "cuore",
      "en": "heart",
      "pt": "coração"
     }
@@ -3263,6 +4601,9 @@
    {
     "img": "star.webp",
     "name": {
+     "es": "estrella",
+     "fr": "étoile",
+     "it": "stella",
      "en": "star",
      "pt": "estrela cadente"
     }
@@ -3270,6 +4611,9 @@
    {
     "img": "fire.webp",
     "name": {
+     "es": "fuego",
+     "fr": "feu",
+     "it": "fuoco",
      "en": "fire",
      "pt": "fogueira"
     }
@@ -3277,6 +4621,9 @@
    {
     "img": "coffee.webp",
     "name": {
+     "es": "café",
+     "fr": "café",
+     "it": "caffè",
      "en": "coffee",
      "pt": "café"
     }
@@ -3284,6 +4631,9 @@
    {
     "img": "tea.webp",
     "name": {
+     "es": "té",
+     "fr": "thé",
+     "it": "tè",
      "en": "tea",
      "pt": "chá"
     }
@@ -3291,6 +4641,9 @@
    {
     "img": "book.webp",
     "name": {
+     "es": "libro",
+     "fr": "livre",
+     "it": "libro",
      "en": "book",
      "pt": "livro"
     }
@@ -3298,6 +4651,9 @@
    {
     "img": "mushroom.webp",
     "name": {
+     "es": "seta",
+     "fr": "champignon",
+     "it": "fungo",
      "en": "mushroom",
      "pt": "cogumelo"
     }
@@ -3305,6 +4661,9 @@
    {
     "img": "skull.webp",
     "name": {
+     "es": "calavera",
+     "fr": "tête de mort",
+     "it": "teschio",
      "en": "skull",
      "pt": "caveira"
     }
@@ -3312,6 +4671,9 @@
    {
     "img": "big-laugh.webp",
     "name": {
+     "es": "carcajada",
+     "fr": "grand éclat de rire",
+     "it": "gran risata",
      "en": "big laugh",
      "pt": "boca aberta"
     }
@@ -3319,6 +4681,9 @@
    {
     "img": "tongue-out.webp",
     "name": {
+     "es": "lengua fuera",
+     "fr": "langue tirée",
+     "it": "linguaccia",
      "en": "tongue out",
      "pt": "língua para fora"
     }
@@ -3326,7 +4691,10 @@
   ],
   "description": {
    "pt": "Bichos e monstrinhos engraçados, feitos à mão e cheios de cor.",
-   "en": "Funny hand-drawn animals and little monsters, full of color."
+   "en": "Funny hand-drawn animals and little monsters, full of color.",
+   "es": "Animales y monstruitos divertidos, hechos a mano y llenos de color.",
+   "fr": "Des animaux et des petits monstres rigolos, dessinés à la main et pleins de couleurs.",
+   "it": "Animali e mostriciattoli buffi, disegnati a mano e pieni di colore."
   },
   "tags": {
    "pt": [
@@ -3340,6 +4708,24 @@
     "animals",
     "doodles",
     "color"
+   ],
+   "es": [
+    "divertido",
+    "animales",
+    "garabatos",
+    "a color"
+   ],
+   "fr": [
+    "rigolo",
+    "animaux",
+    "gribouillis",
+    "en couleur"
+   ],
+   "it": [
+    "buffo",
+    "animali",
+    "scarabocchi",
+    "a colori"
    ]
   }
  },
@@ -3355,6 +4741,9 @@
    {
     "img": "heart-on-fire.webp",
     "name": {
+     "es": "corazón en llamas",
+     "fr": "cœur en feu",
+     "it": "cuore in fiamme",
      "en": "heart on fire",
      "pt": "coração em chamas"
     }
@@ -3362,6 +4751,9 @@
    {
     "img": "struck-by-love.webp",
     "name": {
+     "es": "flechazo",
+     "fr": "coup de foudre",
+     "it": "colpo di fulmine",
      "en": "struck by love",
      "pt": "flechada"
     }
@@ -3369,6 +4761,9 @@
    {
     "img": "beating-heart.webp",
     "name": {
+     "es": "corazón latiendo",
+     "fr": "cœur qui bat",
+     "it": "cuore che batte",
      "en": "beating heart",
      "pt": "coração batendo"
     }
@@ -3376,6 +4771,9 @@
    {
     "img": "falling-in-love.webp",
     "name": {
+     "es": "enamorándose",
+     "fr": "tombe amoureux",
+     "it": "si innamora",
      "en": "falling in love",
      "pt": "se apaixonando"
     }
@@ -3383,6 +4781,9 @@
    {
     "img": "sparkling-heart.webp",
     "name": {
+     "es": "corazón brillante",
+     "fr": "cœur étincelant",
+     "it": "cuore scintillante",
      "en": "sparkling heart",
      "pt": "coração brilhando"
     }
@@ -3390,6 +4791,9 @@
    {
     "img": "circling-hearts.webp",
     "name": {
+     "es": "corazones girando",
+     "fr": "cœurs qui tournent",
+     "it": "cuori che girano",
      "en": "circling hearts",
      "pt": "corações girando"
     }
@@ -3397,6 +4801,9 @@
    {
     "img": "two-hearts.webp",
     "name": {
+     "es": "dos corazones",
+     "fr": "deux cœurs",
+     "it": "due cuori",
      "en": "two hearts",
      "pt": "dois corações"
     }
@@ -3404,6 +4811,9 @@
    {
     "img": "mending-heart.webp",
     "name": {
+     "es": "corazón sanando",
+     "fr": "cœur qui guérit",
+     "it": "cuore che guarisce",
      "en": "mending heart",
      "pt": "coração se curando"
     }
@@ -3411,6 +4821,9 @@
    {
     "img": "broken-heart.webp",
     "name": {
+     "es": "corazón roto",
+     "fr": "cœur brisé",
+     "it": "cuore spezzato",
      "en": "broken heart",
      "pt": "coração partido"
     }
@@ -3418,6 +4831,9 @@
    {
     "img": "heart-hands.webp",
     "name": {
+     "es": "corazón con las manos",
+     "fr": "cœur avec les mains",
+     "it": "cuore con le mani",
      "en": "heart hands",
      "pt": "coração com as mãos"
     }
@@ -3425,6 +4841,9 @@
    {
     "img": "kiss.webp",
     "name": {
+     "es": "beso",
+     "fr": "baiser",
+     "it": "bacio",
      "en": "kiss",
      "pt": "beijo"
     }
@@ -3432,6 +4851,9 @@
    {
     "img": "love-letter.webp",
     "name": {
+     "es": "carta de amor",
+     "fr": "lettre d’amour",
+     "it": "lettera d’amore",
      "en": "love letter",
      "pt": "carta de amor"
     }
@@ -3439,6 +4861,9 @@
    {
     "img": "gift-of-love.webp",
     "name": {
+     "es": "corazón de regalo",
+     "fr": "cœur en cadeau",
+     "it": "cuore in regalo",
      "en": "gift of love",
      "pt": "coração de presente"
     }
@@ -3446,6 +4871,9 @@
    {
     "img": "butterfly.webp",
     "name": {
+     "es": "mariposa",
+     "fr": "papillon",
+     "it": "farfalla",
      "en": "butterfly",
      "pt": "borboleta"
     }
@@ -3453,6 +4881,9 @@
    {
     "img": "bouquet.webp",
     "name": {
+     "es": "ramo de flores",
+     "fr": "bouquet",
+     "it": "mazzo di fiori",
      "en": "bouquet",
      "pt": "buquê"
     }
@@ -3460,6 +4891,9 @@
    {
     "img": "rose.webp",
     "name": {
+     "es": "rosa",
+     "fr": "rose",
+     "it": "rosa",
      "en": "rose",
      "pt": "rosa"
     }
@@ -3467,6 +4901,9 @@
    {
     "img": "wilted-rose.webp",
     "name": {
+     "es": "rosa marchita",
+     "fr": "rose fanée",
+     "it": "rosa appassita",
      "en": "wilted rose",
      "pt": "rosa murcha"
     }
@@ -3474,6 +4911,9 @@
    {
     "img": "ring.webp",
     "name": {
+     "es": "anillo",
+     "fr": "bague",
+     "it": "anello",
      "en": "ring",
      "pt": "aliança"
     }
@@ -3481,6 +4921,9 @@
    {
     "img": "wedding.webp",
     "name": {
+     "es": "boda",
+     "fr": "mariage",
+     "it": "matrimonio",
      "en": "wedding",
      "pt": "casamento"
     }
@@ -3488,6 +4931,9 @@
    {
     "img": "toast.webp",
     "name": {
+     "es": "brindis",
+     "fr": "on trinque",
+     "it": "brindisi",
      "en": "toast",
      "pt": "brinde"
     }
@@ -3495,6 +4941,9 @@
    {
     "img": "chocolate.webp",
     "name": {
+     "es": "chocolate",
+     "fr": "chocolat",
+     "it": "cioccolato",
      "en": "chocolate",
      "pt": "chocolate"
     }
@@ -3502,6 +4951,9 @@
    {
     "img": "spicy.webp",
     "name": {
+     "es": "picante",
+     "fr": "pimenté",
+     "it": "piccante",
      "en": "spicy",
      "pt": "picante"
     }
@@ -3509,6 +4961,9 @@
    {
     "img": "slow-burn.webp",
     "name": {
+     "es": "romance a fuego lento",
+     "fr": "romance qui prend son temps",
+     "it": "amore a fuoco lento",
      "en": "slow burn",
      "pt": "romance que demora a acontecer"
     }
@@ -3516,6 +4971,9 @@
    {
     "img": "enemies-to-lovers.webp",
     "name": {
+     "es": "de enemigos a amantes",
+     "fr": "d’ennemis à amants",
+     "it": "da nemici ad amanti",
      "en": "enemies to lovers",
      "pt": "de inimigos a amantes"
     }
@@ -3523,6 +4981,9 @@
    {
     "img": "friends-to-lovers.webp",
     "name": {
+     "es": "de amigos a amantes",
+     "fr": "d’amis à amants",
+     "it": "da amici ad amanti",
      "en": "friends to lovers",
      "pt": "de amigos a amantes"
     }
@@ -3530,6 +4991,9 @@
    {
     "img": "fake-dating.webp",
     "name": {
+     "es": "noviazgo fingido",
+     "fr": "faux couple",
+     "it": "finto fidanzamento",
      "en": "fake dating",
      "pt": "namoro de mentira"
     }
@@ -3537,6 +5001,9 @@
    {
     "img": "only-one-bed.webp",
     "name": {
+     "es": "¡solo hay una cama!",
+     "fr": "un seul lit !",
+     "it": "c’è un letto solo!",
      "en": "only one bed",
      "pt": "só tem uma cama!"
     }
@@ -3544,6 +5011,9 @@
    {
     "img": "second-chance.webp",
     "name": {
+     "es": "segunda oportunidad",
+     "fr": "seconde chance",
+     "it": "seconda occasione",
      "en": "second chance",
      "pt": "segunda chance"
     }
@@ -3551,6 +5021,9 @@
    {
     "img": "forbidden-love.webp",
     "name": {
+     "es": "amor prohibido",
+     "fr": "amour interdit",
+     "it": "amore proibito",
      "en": "forbidden love",
      "pt": "amor proibido"
     }
@@ -3558,6 +5031,9 @@
    {
     "img": "grumpy-sunshine.webp",
     "name": {
+     "es": "gruñón y radiante",
+     "fr": "grognon et solaire",
+     "it": "burbero e solare",
      "en": "grumpy sunshine",
      "pt": "um rabugento, outro radiante"
     }
@@ -3565,6 +5041,9 @@
    {
     "img": "soulmates.webp",
     "name": {
+     "es": "almas gemelas",
+     "fr": "âmes sœurs",
+     "it": "anime gemelle",
      "en": "soulmates",
      "pt": "almas gêmeas"
     }
@@ -3572,6 +5051,9 @@
    {
     "img": "swoon.webp",
     "name": {
+     "es": "¡suspiros!",
+     "fr": "soupirs !",
+     "it": "sospiri!",
      "en": "swoon",
      "pt": "suspiros!"
     }
@@ -3579,6 +5061,9 @@
    {
     "img": "my-heart.webp",
     "name": {
+     "es": "¡mi corazón!",
+     "fr": "mon cœur !",
+     "it": "il mio cuore!",
      "en": "my heart",
      "pt": "meu coração!"
     }
@@ -3586,6 +5071,9 @@
    {
     "img": "butterflies.webp",
     "name": {
+     "es": "mariposas en el estómago",
+     "fr": "papillons dans le ventre",
+     "it": "farfalle nello stomaco",
      "en": "butterflies",
      "pt": "frio na barriga"
     }
@@ -3593,6 +5081,9 @@
    {
     "img": "i-ship-it.webp",
     "name": {
+     "es": "¡los shippeo!",
+     "fr": "je les shippe !",
+     "it": "li shippo!",
      "en": "i ship it",
      "pt": "eu shippo!"
     }
@@ -3600,6 +5091,9 @@
    {
     "img": "kiss-already.webp",
     "name": {
+     "es": "¡bésense ya!",
+     "fr": "embrassez-vous !",
+     "it": "baciatevi!",
      "en": "kiss already",
      "pt": "beija de uma vez!"
     }
@@ -3607,6 +5101,9 @@
    {
     "img": "book-crush.webp",
     "name": {
+     "es": "crush literario",
+     "fr": "crush littéraire",
+     "it": "cotta letteraria",
      "en": "book crush",
      "pt": "crush literário"
     }
@@ -3614,6 +5111,9 @@
    {
     "img": "green-flag.webp",
     "name": {
+     "es": "¡buena señal!",
+     "fr": "bon signe !",
+     "it": "buon segno!",
      "en": "green flag",
      "pt": "bom sinal!"
     }
@@ -3621,6 +5121,9 @@
    {
     "img": "red-flag.webp",
     "name": {
+     "es": "¡mala señal!",
+     "fr": "mauvais signe !",
+     "it": "brutto segno!",
      "en": "red flag",
      "pt": "mau sinal!"
     }
@@ -3628,6 +5131,9 @@
    {
     "img": "happily-ever-after.webp",
     "name": {
+     "es": "felices para siempre",
+     "fr": "heureux pour toujours",
+     "it": "felici e contenti",
      "en": "happily ever after",
      "pt": "felizes para sempre"
     }
@@ -3635,7 +5141,10 @@
   ],
   "description": {
    "pt": "Corações, flores e balões em inglês para os romances, de “Slow burn” a “Only one bed!”.",
-   "en": "Hearts, flowers and balloons for romance, from “Slow burn” to “Only one bed!”."
+   "en": "Hearts, flowers and balloons for romance, from “Slow burn” to “Only one bed!”.",
+   "es": "Corazones, flores y globos en inglés para los romances, de “Slow burn” a “Only one bed!”.",
+   "fr": "Des cœurs, des fleurs et des bulles en anglais pour les romances, de « Slow burn » à « Only one bed! ».",
+   "it": "Cuori, fiori e fumetti in inglese per i romanzi d’amore, da “Slow burn” a “Only one bed!”."
   },
   "tags": {
    "pt": [
@@ -3647,6 +5156,21 @@
     "romance",
     "balloons",
     "color"
+   ],
+   "es": [
+    "romance",
+    "globos",
+    "a color"
+   ],
+   "fr": [
+    "romance",
+    "bulles",
+    "en couleur"
+   ],
+   "it": [
+    "romance",
+    "fumetti",
+    "a colori"
    ]
   }
  },
@@ -3662,6 +5186,9 @@
    {
     "img": "detective.webp",
     "name": {
+     "es": "detective",
+     "fr": "détective",
+     "it": "detective",
      "en": "detective",
      "pt": "detetive"
     }
@@ -3669,6 +5196,9 @@
    {
     "img": "spy.webp",
     "name": {
+     "es": "espía",
+     "fr": "espion",
+     "it": "spia",
      "en": "spy",
      "pt": "espião"
     }
@@ -3676,6 +5206,9 @@
    {
     "img": "clue.webp",
     "name": {
+     "es": "pista",
+     "fr": "indice",
+     "it": "indizio",
      "en": "clue",
      "pt": "pista"
     }
@@ -3683,6 +5216,9 @@
    {
     "img": "fingerprint.webp",
     "name": {
+     "es": "huella dactilar",
+     "fr": "empreinte digitale",
+     "it": "impronta digitale",
      "en": "fingerprint",
      "pt": "impressão digital"
     }
@@ -3690,6 +5226,9 @@
    {
     "img": "footprint.webp",
     "name": {
+     "es": "pisada",
+     "fr": "trace de pas",
+     "it": "orma",
      "en": "footprint",
      "pt": "pegada"
     }
@@ -3697,6 +5236,9 @@
    {
     "img": "suspicious.webp",
     "name": {
+     "es": "sospechoso",
+     "fr": "soupçonneux",
+     "it": "sospettoso",
      "en": "suspicious",
      "pt": "quem será?"
     }
@@ -3704,6 +5246,9 @@
    {
     "img": "question.webp",
     "name": {
+     "es": "pregunta",
+     "fr": "question",
+     "it": "domanda",
      "en": "question",
      "pt": "pergunta"
     }
@@ -3711,6 +5256,9 @@
    {
     "img": "plot-twist.webp",
     "name": {
+     "es": "giro inesperado",
+     "fr": "coup de théâtre",
+     "it": "colpo di scena",
      "en": "plot twist",
      "pt": "reviravolta"
     }
@@ -3718,6 +5266,9 @@
    {
     "img": "thinking.webp",
     "name": {
+     "es": "pensando",
+     "fr": "réfléchit",
+     "it": "pensa",
      "en": "thinking",
      "pt": "pensando"
     }
@@ -3725,6 +5276,9 @@
    {
     "img": "watching.webp",
     "name": {
+     "es": "atento",
+     "fr": "à l’affût",
+     "it": "all’erta",
      "en": "watching",
      "pt": "de olho"
     }
@@ -3732,6 +5286,9 @@
    {
     "img": "binoculars.webp",
     "name": {
+     "es": "prismáticos",
+     "fr": "jumelles",
+     "it": "binocolo",
      "en": "binoculars",
      "pt": "binóculo"
     }
@@ -3739,6 +5296,9 @@
    {
     "img": "spyglass.webp",
     "name": {
+     "es": "catalejo",
+     "fr": "longue-vue",
+     "it": "cannocchiale",
      "en": "spyglass",
      "pt": "luneta"
     }
@@ -3746,6 +5306,9 @@
    {
     "img": "puzzle-piece.webp",
     "name": {
+     "es": "la pieza que faltaba",
+     "fr": "la pièce manquante",
+     "it": "il tassello mancante",
      "en": "puzzle piece",
      "pt": "peça que faltava"
     }
@@ -3753,6 +5316,9 @@
    {
     "img": "puzzle.webp",
     "name": {
+     "es": "rompecabezas",
+     "fr": "puzzle",
+     "it": "puzzle",
      "en": "puzzle",
      "pt": "quebra-cabeça"
     }
@@ -3760,6 +5326,9 @@
    {
     "img": "maze.webp",
     "name": {
+     "es": "laberinto",
+     "fr": "labyrinthe",
+     "it": "labirinto",
      "en": "maze",
      "pt": "labirinto"
     }
@@ -3767,6 +5336,9 @@
    {
     "img": "old-key.webp",
     "name": {
+     "es": "llave antigua",
+     "fr": "vieille clé",
+     "it": "vecchia chiave",
      "en": "old key",
      "pt": "chave antiga"
     }
@@ -3774,6 +5346,9 @@
    {
     "img": "keys.webp",
     "name": {
+     "es": "manojo de llaves",
+     "fr": "trousseau de clés",
+     "it": "mazzo di chiavi",
      "en": "keys",
      "pt": "molho de chaves"
     }
@@ -3781,6 +5356,9 @@
    {
     "img": "door.webp",
     "name": {
+     "es": "puerta cerrada",
+     "fr": "porte fermée",
+     "it": "porta chiusa",
      "en": "door",
      "pt": "porta fechada"
     }
@@ -3788,6 +5366,9 @@
    {
     "img": "secret-door.webp",
     "name": {
+     "es": "puerta secreta",
+     "fr": "porte secrète",
+     "it": "porta segreta",
      "en": "secret door",
      "pt": "porta secreta"
     }
@@ -3795,6 +5376,9 @@
    {
     "img": "way-out.webp",
     "name": {
+     "es": "salida",
+     "fr": "sortie",
+     "it": "uscita",
      "en": "way out",
      "pt": "saída"
     }
@@ -3802,6 +5386,9 @@
    {
     "img": "locked-chest.webp",
     "name": {
+     "es": "cofre cerrado",
+     "fr": "coffre fermé",
+     "it": "baule chiuso",
      "en": "locked chest",
      "pt": "baú trancado"
     }
@@ -3809,6 +5396,9 @@
    {
     "img": "secret-book.webp",
     "name": {
+     "es": "libro secreto",
+     "fr": "livre secret",
+     "it": "libro segreto",
      "en": "secret book",
      "pt": "livro secreto"
     }
@@ -3816,6 +5406,9 @@
    {
     "img": "notebook.webp",
     "name": {
+     "es": "cuaderno de pistas",
+     "fr": "carnet d’indices",
+     "it": "taccuino degli indizi",
      "en": "notebook",
      "pt": "caderno de pistas"
     }
@@ -3823,6 +5416,9 @@
    {
     "img": "newspaper.webp",
     "name": {
+     "es": "periódico",
+     "fr": "journal",
+     "it": "giornale",
      "en": "newspaper",
      "pt": "jornal"
     }
@@ -3830,6 +5426,9 @@
    {
     "img": "letter.webp",
     "name": {
+     "es": "carta",
+     "fr": "lettre",
+     "it": "lettera",
      "en": "letter",
      "pt": "carta"
     }
@@ -3837,6 +5436,9 @@
    {
     "img": "sealed.webp",
     "name": {
+     "es": "carta sellada",
+     "fr": "lettre cachetée",
+     "it": "lettera sigillata",
      "en": "sealed",
      "pt": "carta lacrada"
     }
@@ -3844,6 +5446,9 @@
    {
     "img": "old-scroll.webp",
     "name": {
+     "es": "pergamino",
+     "fr": "vieux parchemin",
+     "it": "pergamena",
      "en": "old scroll",
      "pt": "pergaminho"
     }
@@ -3851,6 +5456,9 @@
    {
     "img": "candle.webp",
     "name": {
+     "es": "vela",
+     "fr": "bougie",
+     "it": "candela",
      "en": "candle",
      "pt": "vela"
     }
@@ -3858,6 +5466,9 @@
    {
     "img": "lantern.webp",
     "name": {
+     "es": "farol",
+     "fr": "lanterne",
+     "it": "lanterna",
      "en": "lantern",
      "pt": "lampião"
     }
@@ -3865,6 +5476,9 @@
    {
     "img": "pocket-watch.webp",
     "name": {
+     "es": "reloj de bolsillo",
+     "fr": "montre à gousset",
+     "it": "orologio da taschino",
      "en": "pocket watch",
      "pt": "relógio de bolso"
     }
@@ -3872,6 +5486,9 @@
    {
     "img": "hourglass.webp",
     "name": {
+     "es": "reloj de arena",
+     "fr": "sablier",
+     "it": "clessidra",
      "en": "hourglass",
      "pt": "ampulheta"
     }
@@ -3879,6 +5496,9 @@
    {
     "img": "hat.webp",
     "name": {
+     "es": "sombrero",
+     "fr": "chapeau",
+     "it": "cappello",
      "en": "hat",
      "pt": "chapéu"
     }
@@ -3886,6 +5506,9 @@
    {
     "img": "mask.webp",
     "name": {
+     "es": "antifaz",
+     "fr": "masque",
+     "it": "maschera",
      "en": "mask",
      "pt": "máscara"
     }
@@ -3893,6 +5516,9 @@
    {
     "img": "two-faces.webp",
     "name": {
+     "es": "dos caras",
+     "fr": "deux visages",
+     "it": "due facce",
      "en": "two faces",
      "pt": "duas caras"
     }
@@ -3900,6 +5526,9 @@
    {
     "img": "poison.webp",
     "name": {
+     "es": "veneno",
+     "fr": "poison",
+     "it": "veleno",
      "en": "poison",
      "pt": "veneno"
     }
@@ -3907,6 +5536,9 @@
    {
     "img": "handcuffs.webp",
     "name": {
+     "es": "esposas",
+     "fr": "menottes",
+     "it": "manette",
      "en": "handcuffs",
      "pt": "algemas"
     }
@@ -3914,6 +5546,9 @@
    {
     "img": "photo.webp",
     "name": {
+     "es": "foto",
+     "fr": "photo",
+     "it": "foto",
      "en": "photo",
      "pt": "foto"
     }
@@ -3921,6 +5556,9 @@
    {
     "img": "train.webp",
     "name": {
+     "es": "tren de vapor",
+     "fr": "train à vapeur",
+     "it": "treno a vapore",
      "en": "train",
      "pt": "trem a vapor"
     }
@@ -3928,6 +5566,9 @@
    {
     "img": "black-cat.webp",
     "name": {
+     "es": "gato negro",
+     "fr": "chat noir",
+     "it": "gatto nero",
      "en": "black cat",
      "pt": "gato preto"
     }
@@ -3935,6 +5576,9 @@
    {
     "img": "justice.webp",
     "name": {
+     "es": "justicia",
+     "fr": "justice",
+     "it": "giustizia",
      "en": "justice",
      "pt": "justiça"
     }
@@ -3942,7 +5586,10 @@
   ],
   "description": {
    "pt": "Pistas, chaves, disfarces e lupas para investigar junto com o detetive.",
-   "en": "Clues, keys, masks and magnifying glasses to help you solve the case."
+   "en": "Clues, keys, masks and magnifying glasses to help you solve the case.",
+   "es": "Pistas, llaves, antifaces y lupas para investigar junto al detective.",
+   "fr": "Des indices, des clés, des masques et des loupes pour enquêter avec le détective.",
+   "it": "Indizi, chiavi, maschere e lenti d’ingrandimento per indagare insieme al detective."
   },
   "tags": {
    "pt": [
@@ -3952,6 +5599,18 @@
    "en": [
     "mystery",
     "black and white"
+   ],
+   "es": [
+    "misterio",
+    "blanco y negro"
+   ],
+   "fr": [
+    "mystère",
+    "noir et blanc"
+   ],
+   "it": [
+    "mistero",
+    "bianco e nero"
    ]
   }
  }

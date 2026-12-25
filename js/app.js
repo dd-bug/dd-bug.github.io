@@ -10,7 +10,7 @@ function brandMark() {
   s.innerHTML = logo();
   return s;
 }
-import { t, setUiLang, uiLang } from './i18n.js';
+import { t, setUiLang, uiLang, UI_LANGS } from './i18n.js';
 import { getPref, setPref, listDrafts } from './storage.js';
 import { state, openDraft, persist } from './state.js';
 import { renderStart } from './views/start.js';
@@ -28,12 +28,12 @@ const header = h('header.top');
 const main = h('div.main');
 const signature = h('footer.assinatura', null, h('b', null, 'dd-bug'), '.github.io');
 
+const $lang = () => header.querySelector('.lang');
+
 function renderHeader() {
-  // No celular estreito aparece só a sigla (PT/EN); o nome inteiro fica para o leitor de tela.
-  const langBtn = (l, label) => h(`button${uiLang() === l ? '.on' : ''}`, {
-    type: 'button', 'aria-pressed': uiLang() === l, 'aria-label': label, lang: l,
-    onclick: () => { setUiLang(l); setPref('ui', l); route(); },
-  }, h('span.full', null, label), h('span.short', { 'aria-hidden': 'true' }, l.toUpperCase()));
+  // O mesmo seletor da wiki. A escolha vale para o site inteiro (veja wiki/js/wiki.js).
+  const langSel = h('select.lang', { 'aria-label': t('pageLang'), onchange: () => { setUiLang(langSel.value); setPref('ui', langSel.value); setPref('wiki', langSel.value); route(); $lang().focus(); } },
+    Object.entries(UI_LANGS).map(([l, name]) => h('option', { value: l, lang: l, selected: l === uiLang() }, name)));
   const dark = document.documentElement.dataset.theme === 'dark';
   fill(header,
     h('a.brand', { href: ROUTES.start }, brandMark(), h('b', null, 'KOnnotation Suite')),
@@ -49,7 +49,7 @@ function renderHeader() {
       type: 'button', title: t(dark ? 'themeLight' : 'themeDark'), 'aria-label': t(dark ? 'themeLight' : 'themeDark'),
       onclick: () => { setTheme(dark ? 'light' : 'dark', true); renderHeader(); },
     }, icon(dark ? 'sun' : 'moon')),
-    h('div.langs', { role: 'group', 'aria-label': t('pageLang') }, langBtn('pt', 'Português'), langBtn('en', 'English')));
+langSel);
   document.title = `KOnnotation Suite · ${inLibrary() ? st('libTitle') : t(inStickers() ? 'modeStickers' : 'modePresets')}`;
 }
 
@@ -99,8 +99,10 @@ darkMq.addEventListener('change', () => {
   if (!getPref('theme', null)) { setTheme(darkMq.matches ? 'dark' : 'light'); renderHeader(); }
 });
 
-const browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase() === 'pt' ? 'pt' : 'en';
-setUiLang(getPref('ui', browserLang));
+// Idioma: o escolhido aqui ou na wiki; senão, o primeiro do navegador que a página tem; senão, inglês.
+const firstLang = [getPref('ui', null), getPref('wiki', null), ...(navigator.languages || [navigator.language || 'en']).map((l) => l.slice(0, 2).toLowerCase()), 'en']
+  .find((l) => l && UI_LANGS[l]);
+setUiLang(firstLang);
 state.gray = getPref('gray', false);
 fill(document.body, header, main, signature);
 window.addEventListener('hashchange', route);

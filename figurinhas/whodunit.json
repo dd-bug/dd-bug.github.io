@@ -1,7 +1,10 @@
 {
  "description": {
   "pt": "Pistas, chaves, disfarces e lupas para investigar junto com o detetive.",
-  "en": "Clues, keys, masks and magnifying glasses to help you solve the case."
+  "en": "Clues, keys, masks and magnifying glasses to help you solve the case.",
+  "es": "Pistas, llaves, antifaces y lupas para investigar junto al detective.",
+  "fr": "Des indices, des clés, des masques et des loupes pour enquêter avec le détective.",
+  "it": "Indizi, chiavi, maschere e lenti d’ingrandimento per indagare insieme al detective."
  },
  "tags": {
   "pt": [
@@ -11,6 +14,18 @@
   "en": [
    "mystery",
    "black and white"
+  ],
+  "es": [
+   "misterio",
+   "blanco y negro"
+  ],
+  "fr": [
+   "mystère",
+   "noir et blanc"
+  ],
+  "it": [
+   "mistero",
+   "bianco e nero"
   ]
  }
 }

@@ -1,6 +1,13 @@
-// Textos da página em português e inglês.
+// Textos da página. Português e inglês ficam aqui; espanhol, francês e italiano, em idiomas/.
 import { langLabel } from './schema.js';
+import * as es from './idiomas/es.js';
+import * as fr from './idiomas/fr.js';
+import * as it from './idiomas/it.js';
 // t('chave') devolve o texto no idioma da página; t('chave', {n: 3}) troca {n}.
+
+// Os idiomas da página, na ordem da lista: os mesmos cinco do plugin e da wiki.
+export const UI_LANGS = { pt: 'Português', en: 'English', es: 'Español', fr: 'Français', it: 'Italiano' };
+const MORE = { es, fr, it };
 
 const STR = {
   pt: {
@@ -450,6 +457,13 @@ const MSG = {
   },
 };
 
+// Os outros três: o que falta neles (a amostra de Lorem Ipsum, os nomes dos ícones) vem do inglês, como no plugin.
+for (const [l, x] of Object.entries(MORE)) {
+  STR[l] = x.ui;
+  NAMES[l] = { ...NAMES.en, ...x.names };
+  MSG[l] = x.messages({ cat, col, where, fld, inLang });
+}
+
 let current = 'pt';
 
 export function setUiLang(l) { current = STR[l] ? l : 'en'; document.documentElement.lang = current; }
@@ -471,27 +485,30 @@ export function message(issue) {
 }
 
 // ---- pedaços das mensagens ----
-function q(s) { return `"${s}"`; }
+function q(s) { return current === 'fr' ? `«\u00a0${s}\u00a0»` : MORE[current] ? `“${s}”` : `"${s}"`; }
+const PARTS = {
+  pt: { cat: (n) => `A categoria ${n}`, preset: 'No preset', typeName: 'o nome da categoria', labelName: 'o nome do rótulo' },
+  en: { cat: (n) => `Category ${n}`, preset: 'In the preset', typeName: 'the category name', labelName: 'the label name' },
+  es: es.parts, fr: fr.parts, it: it.parts,
+};
 function cat(p) {
-  const pt = current === 'pt';
-  const base = pt ? `A categoria ${p.pos}` : `Category ${p.pos}`;
+  const base = PARTS[current].cat(p.pos);
   return p.name ? `${base} (${q(p.name)})` : base;
 }
 function col(c) { return colorName(c); }
 function where(p) {
-  const pt = current === 'pt';
-  if (p.where === 'preset') return pt ? 'No preset' : 'In the preset';
+  if (p.where === 'preset') return PARTS[current].preset;
   if (p.where === 'label') {
-    return pt ? `Na categoria ${p.pos}${p.name ? ` (${q(p.name)})` : ''}, rótulo ${col(p.c)}`
-      : `In category ${p.pos}${p.name ? ` (${q(p.name)})` : ''}, ${col(p.c)} label`;
+    if (PARTS[current].label) return PARTS[current].label(cat(p), col(p.c));
+    const n = `${p.pos}${p.name ? ` (${q(p.name)})` : ''}`;
+    return current === 'pt' ? `Na categoria ${n}, rótulo ${col(p.c)}` : `In category ${n}, ${col(p.c)} label`;
   }
   return cat(p);
 }
 function fld(p) {
-  const pt = current === 'pt';
   const name = NAMES[current].field[p.field] || p.field;
-  if (p.where === 'type' && p.field === 'name') return pt ? 'o nome da categoria' : 'the category name';
-  if (p.where === 'label' && p.field === 'label') return pt ? 'o nome do rótulo' : 'the label name';
+  if (p.where === 'type' && p.field === 'name') return PARTS[current].typeName;
+  if (p.where === 'label' && p.field === 'label') return PARTS[current].labelName;
   return name;
 }
 function inLang(p) {
