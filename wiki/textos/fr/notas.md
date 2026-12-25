@@ -8,6 +8,8 @@ Dans le panneau ou sur la fiche, touchez le bouton du crayon. Écrivez, puis tou
 
 ![La fenêtre de la note](escrever-nota)
 
+> Vous avez touché à côté sans le vouloir ? Le plugin demande avant de fermer, et ce que vous avez écrit est toujours là. **Annuler** ferme sans enregistrer.
+
 ## La relire
 
 Touchez le surlignage : la note s’ouvre à côté du texte. Si elle est longue, **Lire toute la note** affiche la suite.

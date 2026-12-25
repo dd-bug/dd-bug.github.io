@@ -8,6 +8,8 @@ Nel pannello o nella scheda, tocca il pulsante della matita. Scrivi e tocca **Sa
 
 ![La finestra della nota](escrever-nota)
 
+> Hai toccato fuori per sbaglio? Il plugin chiede prima di chiudere, e quello che hai scritto è ancora lì. **Annulla** chiude senza salvare.
+
 ## Rileggerla
 
 Tocca l’evidenziazione: la nota si apre accanto al testo. Se è lunga, **Leggi tutta la nota** mostra il resto.

@@ -8,6 +8,8 @@ In the panel or on the card, tap the pencil button. Write and tap **Save**.
 
 ![The note window](escrever-nota)
 
+> Tapped outside by accident? The plugin asks before closing, and what you wrote is still there. **Cancel** closes without saving.
+
 ## Read it again
 
 Tap the highlight: the note opens next to the text. If it’s long, **Read whole note** shows the rest.

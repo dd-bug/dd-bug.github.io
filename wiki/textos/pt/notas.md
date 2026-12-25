@@ -8,6 +8,8 @@ No painel ou na ficha, toque no botão do lápis. Escreva e toque em **Salvar**.
 
 ![A janela da nota](escrever-nota)
 
+> Tocou fora sem querer? O plugin pergunta antes de sair, e o que você escreveu continua lá. Já **Cancelar** fecha sem salvar.
+
 ## Reler
 
 Toque no destaque: a nota abre ao lado do texto. Se ela for longa, **Ver nota inteira** mostra o resto.

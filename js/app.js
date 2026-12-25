@@ -32,7 +32,7 @@ const $lang = () => header.querySelector('.lang');
 
 function renderHeader() {
   // O mesmo seletor da wiki. A escolha vale para o site inteiro (veja wiki/js/wiki.js).
-  const langSel = h('select.lang', { 'aria-label': t('pageLang'), onchange: () => { setUiLang(langSel.value); setPref('ui', langSel.value); setPref('wiki', langSel.value); route(); $lang().focus(); } },
+  const langSel = h('select.lang', { autocomplete: 'off', 'aria-label': t('pageLang'), onchange: () => { setUiLang(langSel.value); setPref('ui', langSel.value); route(); $lang().focus(); } },
     Object.entries(UI_LANGS).map(([l, name]) => h('option', { value: l, lang: l, selected: l === uiLang() }, name)));
   const dark = document.documentElement.dataset.theme === 'dark';
   fill(header,
@@ -99,12 +99,16 @@ darkMq.addEventListener('change', () => {
   if (!getPref('theme', null)) { setTheme(darkMq.matches ? 'dark' : 'light'); renderHeader(); }
 });
 
-// Idioma: o escolhido aqui ou na wiki; senão, o primeiro do navegador que a página tem; senão, inglês.
+// Idioma: um só para o site inteiro, escolhido aqui ou na wiki (`wiki` é de antes, quando eram dois); senão, o primeiro do navegador que a página tem; senão, inglês.
 const firstLang = [getPref('ui', null), getPref('wiki', null), ...(navigator.languages || [navigator.language || 'en']).map((l) => l.slice(0, 2).toLowerCase()), 'en']
   .find((l) => l && UI_LANGS[l]);
 setUiLang(firstLang);
 state.gray = getPref('gray', false);
 fill(document.body, header, main, signature);
 window.addEventListener('hashchange', route);
+// A pessoa trocou o idioma na wiki e voltou, ou trocou em outra aba: esta página acompanha.
+const followLang = () => { const l = getPref('ui', null); if (UI_LANGS[l] && l !== uiLang()) { setUiLang(l); route(); } };
+window.addEventListener('pageshow', followLang);
+window.addEventListener('storage', followLang);
 route();
 readyPacks().then((list) => { if (list.length) { hasPacks = true; renderHeader(); } });

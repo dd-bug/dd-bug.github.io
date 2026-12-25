@@ -6,9 +6,11 @@ const PREFS = 'konnotation.prefs.v1'; // o mesmo do criador: tema e idioma acomp
 const prefs = () => { try { return JSON.parse(localStorage.getItem(PREFS) || '{}') || {}; } catch { return {}; } };
 const remember = (k, v) => { try { localStorage.setItem(PREFS, JSON.stringify({ ...prefs(), [k]: v })); } catch { /* sem guardar */ } };
 
+// Um idioma só para o site inteiro: `ui`, o mesmo que o criador guarda.
+const savedLang = () => { const { ui, wiki } = prefs(); return [ui, wiki].find((l) => LANGS[l]); }; // `wiki` é de antes, quando eram dois
+
 function firstLang() {
-  const { wiki, ui } = prefs();
-  for (const saved of [wiki, ui]) if (LANGS[saved]) return saved;
+  if (savedLang()) return savedLang();
   for (const l of navigator.languages || [navigator.language || 'en']) {
     const code = l.slice(0, 2).toLowerCase();
     if (LANGS[code]) return code;
@@ -37,7 +39,7 @@ document.body.insertAdjacentHTML('beforeend', `
     <nav class="modes"></nav>
     <span class="spacer"></span>
     <button type="button" class="iconbtn theme"></button>
-    <select class="lang">${Object.entries(LANGS).map(([k, v]) => `<option value="${k}" lang="${k}">${v}</option>`).join('')}</select>
+    <select class="lang" autocomplete="off">${Object.entries(LANGS).map(([k, v]) => `<option value="${k}" lang="${k}">${v}</option>`).join('')}</select>
   </header>
   <div class="frame"><div class="topics"><button type="button" class="open" aria-controls="temas">${MENU}<span></span><b></b>${DOWN}</button><nav class="side" id="temas"></nav></div><main tabindex="-1"></main></div>
   <dialog class="big"><button type="button" class="closebig"></button><img alt=""></dialog>`);
@@ -81,8 +83,11 @@ async function load(l, id) {
 
 async function show() {
   const [, l, id] = location.hash.split('/');
-  if (LANGS[l]) lang = l;
   page = id || 'inicio';
+  // Endereço em outro idioma (um link, ou o botão de voltar): vale o que a pessoa já escolheu no site.
+  lang = savedLang() || (LANGS[l] ? l : lang);
+  if (prefs().ui !== lang) remember('ui', lang);
+  if (l && l !== lang) history.replaceState(null, '', `#/${lang}/${page}`);
   const mine = ++turn, ui = UI[lang], p = PAGES.find((x) => x.id === page && !x.soon);
   setMenu(false);
   drawFrame();
@@ -116,7 +121,7 @@ openBtn.onclick = () => setMenu(!document.body.classList.contains('menu'));
 side.onclick = (e) => { if (e.target.closest('a')) setMenu(false); };
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.body.classList.contains('menu')) { setMenu(false); openBtn.focus(); } });
 document.addEventListener('click', (e) => { if (!e.target.closest('.topics')) setMenu(false); });
-pick.onchange = () => { remember('wiki', pick.value); remember('ui', pick.value); /* vale para o site inteiro */ location.hash = `#/${pick.value}/${page}`; };
+pick.onchange = () => { remember('ui', pick.value); show(); };
 themeBtn.onclick = () => {
   const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
   document.documentElement.dataset.theme = next;
@@ -141,4 +146,7 @@ main.onclick = (e) => {
 };
 big.onclick = () => big.close();
 window.addEventListener('hashchange', show);
+// O idioma mudou em outra aba do site: esta acompanha.
+window.addEventListener('storage', (e) => { if (e.key === PREFS && savedLang() && savedLang() !== lang) show(); });
+window.addEventListener('pageshow', (e) => { if (e.persisted) show(); }); // o botão de voltar do navegador
 show();

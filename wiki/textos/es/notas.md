@@ -8,6 +8,8 @@ En el panel o en la ficha, toca el botón del lápiz. Escribe y toca **Guardar**
 
 ![La ventana de la nota](escrever-nota)
 
+> ¿Tocaste fuera sin querer? El plugin pregunta antes de salir, y lo que escribiste sigue ahí. **Cancelar** cierra sin guardar.
+
 ## Volver a leerla
 
 Toca el destacado: la nota se abre junto al texto. Si es larga, **Leer la nota completa** muestra el resto.
