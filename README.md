@@ -15,7 +15,15 @@ Endereço: **https://dd-bug.github.io/**
 - Edita o preset, as categorias (até 4) e os rótulos (até 10 por categoria, um por cor).
 - O preset tem um nome só, igual em todos os idiomas (plugin 0.9.53). Ao salvar, o mesmo nome vai
   para todos os idiomas do preset. Um preset antigo com nomes diferentes fica como veio até a pessoa mudar o nome.
-- Nome em branco (de preset, categoria ou rótulo) vai com o nome de exemplo: o estilo do KOReader (categoria), a cor (rótulo) ou "Meu preset".
+- Nome em branco (de preset, categoria ou rótulo) vai com o nome de exemplo: o nome curto do disfarce (categoria),
+  a cor (rótulo) ou "Meu preset". O da categoria muda junto quando o disfarce muda. Categoria e rótulo vão com o par
+  da lista nos dois idiomas, por exemplo `{ "en": "Wavy", "pt": "Ondulado" }` e `{ "en": "red", "pt": "vermelho" }`:
+  assim o plugin sabe que pode acompanhar o disfarce e o tema de cores. Só conta o par exato: se faltar um idioma,
+  entrar um terceiro ou mudar uma letra, é nome escolhido pela pessoa, que fica como ela escreveu. Por isso a página não
+  oferece tradução para esses nomes. O par antigo `{ "en": "Highlight", "pt": "Marca-texto" }` também conta como de fábrica.
+- Rótulo desativado (`"enabled": false`): fica fora do painel e da prévia, mas o arquivo guarda o nome e o texto, e a
+  página mantém o campo ao abrir e salvar. Ele conta no limite de 10 rótulos por categoria (um por cor), e o nome continua
+  obrigatório. A página ainda não tem botão para desativar; no plugin, é segurar a cor em *Categorias e rótulos*.
 - Traduções para outros idiomas são uma etapa extra, opcional.
 - Autoria (plugin 0.9.33): `author` é o apelido de quem criou, `feat` a lista de quem adaptou
   ("por dd-bug feat. fulana"). Ao abrir um preset que já tem `author`, ele fica travado e a pessoa
@@ -56,6 +64,14 @@ A aba **Figurinhas** (`#/figurinhas`) monta um pacote de figurinhas, ou edita um
    instalar, basta copiar o `.zip` para `koreader/konnotation/figurinhas/` e abrir a janela de
    figurinhas: o KOReader descompacta e apaga o `.zip`, sem reiniciar.
 
+## Biblioteca de figurinhas
+
+A aba **Biblioteca** (`#/biblioteca`) tem os pacotes prontos para baixar: capa, nome, descrição, tags (que filtram a lista),
+autoria, licença e o `.zip`. Na entrada das **Figurinhas**, um convite leva até ela. A descrição e as tags ficam só no site.
+Os arquivos ficam em `figurinhas/` (veja o `README.md` de lá). Sem pacotes, a aba e o convite não aparecem.
+
+### Ao editar um pacote
+
 Ao editar um pacote, a página avisa antes de mudar o nome da pasta ou de uma figurinha, e antes de
 baixar um pacote em que falta alguma figurinha que estava nele: as notas procuram por esses nomes.
 
@@ -87,7 +103,8 @@ Toda vez que algo novo entrar no `main`, a página se atualiza sozinha em poucos
 | `js/views/` | As telas: início, editor e prévia; `stickers.js` e os `sticker*.js` são as figurinhas |
 | `js/stickers/` | Figurinhas: regras do plugin (`pack.js`), imagens (`image.js`), `.zip` (`zip.js`), estado e textos |
 | `presets/` | Os quatro presets que vêm com o plugin |
-| `tests/` | Testes: `node tests/presets.test.mjs` e `node tests/stickers.test.mjs` |
+| `figurinhas/` | A biblioteca: os pacotes prontos, a descrição de cada um, a lista e as miniaturas |
+| `tests/` | Testes: `node tests/presets.test.mjs`, `node tests/stickers.test.mjs` e `node tests/packs.test.mjs` |
 
 Para testar no computador, rode `python3 -m http.server` nesta pasta e abra `http://localhost:8000`.
 

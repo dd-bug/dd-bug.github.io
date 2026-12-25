@@ -1,0 +1,44 @@
+Sticker library: licenses / Biblioteca de figurinhas: licenças
+
+The stickers were adapted (white fill, white outline or words). They belong to the people who made them,
+and each pack keeps the license of its source.
+As figurinhas foram adaptadas (fundo branco, contorno branco ou palavras). Elas são de quem as criou,
+e cada pacote segue a licença de onde veio.
+
+Creative Commons
+- OpenMoji, CC BY-SA 4.0, https://openmoji.org
+- Mega Doodles Pack, Maria Letta, CC BY-SA 4.0, https://github.com/MariaLetta/mega-doodles-pack
+- Game-icons.net, Lorc, Delapouite and contributors, CC BY 3.0, https://game-icons.net
+- Doodle Icons, Khushmeen Sidhu, CC0 1.0, https://khushmeen.com/icons.html
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by/3.0/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Fonts used in the words / Letras das palavras: SIL Open Font License 1.1, https://openfontlicense.org
+- Caveat Brush, Dela Gothic One, Reggae One
+
+MIT License
+- Fluent Emoji, https://github.com/microsoft/fluentui-emoji
+  Copyright (c) Microsoft Corporation.
+- with icons (Evergrow), https://github.com/withevergrow/withicons
+  Copyright (c) 2026 with icons contributors
+- Oreo Doodle Icons, https://github.com/oreo-design/doodle-icons
+  Copyright (c) 2026 Nicole Tang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

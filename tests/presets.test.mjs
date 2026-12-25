@@ -5,8 +5,9 @@ import { validate, errorsOnly } from '../js/validate.js';
 import { message } from '../js/i18n.js';
 import {
   toJSON, setText, presetName, setPresetName, blankPreset, creditOf, setAuthorship, featList, addType, addLabel, removeLabel, labelsByColor, cleanPreset, withDefaults, moveLang, removeLang,
+  typeName, typeNameIsDefault,
 } from '../js/model.js';
-import { LANGS, MASKS, langIndexFor, ICON_CHOICES, validMarginIcon } from '../js/schema.js';
+import { LANGS, MASKS, langIndexFor, ICON_CHOICES, validMarginIcon, typePair, labelPair } from '../js/schema.js';
 
 const dir = new URL('../presets/', import.meta.url);
 let passed = 0;
@@ -84,12 +85,13 @@ test('nomes em branco vão com o nome de exemplo (também em categoria desligada
   setText(p.types[0], 'name', 'pt', 'citação', { required: true });
   const out = withDefaults(p, 'pt');
   assert.deepEqual(out.name, { pt: 'Meu preset' });
-  assert.deepEqual(out.types.map((t) => t.name.pt), ['citação', 'Sublinhado', 'Riscado', 'Invertido']);
-  assert.deepEqual(out.types[0].labels.slice(0, 3).map((l) => l.label.pt), ['vermelho', 'laranja', 'roxo']);
+  assert.deepEqual(out.types.map((t) => t.name), [{ pt: 'citação' }, { en: 'Underline', pt: 'Sublinhado' }, { en: 'Strikeout', pt: 'Riscado' }, { en: 'Invert', pt: 'Invertido' }]);
+  assert.deepEqual(out.types[0].labels[0].label, { en: 'red', pt: 'vermelho' });
+  assert.deepEqual(out.types[0].labels[2].label, { en: 'purple', pt: 'roxo' });
   assert.deepEqual(validate(out, 'pt'), [], 'o arquivo salvo passa na conferência');
-  assert.deepEqual(validate(withDefaults(blankPreset('pt'), 'pt'), 'pt'), [], '"Marca-texto" (11 letras) vale');
-  const en = withDefaults(blankPreset('es'), 'es');
-  assert.equal(en.types[0].name.es, 'Highlight'); assert.equal(en.types[0].labels[2].label.es, 'purple');
+  const es = withDefaults(blankPreset('es'), 'es');
+  assert.deepEqual(es.types[0].name, { en: 'Highlight', pt: 'Realce' }, 'em outro idioma vai o mesmo par');
+  assert.deepEqual(es.types[0].labels[2].label, { en: 'purple', pt: 'roxo' });
   assert.ok(p.types[1].name && !p.types[1].name.pt, 'o rascunho continua em branco');
 });
 test('o preset tem um nome só: o idioma sem nome recebe o mesmo', () => {
@@ -254,6 +256,74 @@ test('0.9.56: o ícone bookmark sai (margem vira "nenhum", ícone do preset some
   assert.equal('icon' in p, false); assert.deepEqual(p.types[2].margin, { kind: 'none' });
   assert.ok(!toJSON(p).includes('bookmark'));
   assert.deepEqual(validate(p, 'pt'), []);
+});
+
+test('nome de exemplo da categoria: o nome curto do disfarce, e acompanha o disfarce', () => {
+  const p = blankPreset('pt');
+  p.types[0].mask = 'wavy';
+  assert.deepEqual(withDefaults(p, 'pt').types[0].name, { en: 'Wavy', pt: 'Ondulado' });
+  assert.equal(typeName(p.types[0], 'pt'), 'Ondulado'); assert.equal(typeName(p.types[0], 'en'), 'Wavy');
+  // salvo com o par de "wavy" e depois trocado o disfarce: o nome vai junto
+  p.types[0].name = { en: 'Wavy', pt: 'Ondulado' }; p.types[0].mask = 'stripes2';
+  assert.ok(typeNameIsDefault(p.types[0]));
+  assert.deepEqual(withDefaults(p, 'en').types[0].name, { en: 'Veil', pt: 'Véu' });
+  // nome escrito pela pessoa fica
+  p.types[0].name = { pt: 'Ondulado', es: 'Ondulado' };
+  assert.ok(!typeNameIsDefault(p.types[0]));
+  assert.deepEqual(withDefaults(p, 'pt').types[0].name, { pt: 'Ondulado', es: 'Ondulado' });
+  // todos os nomes curtos cabem no limite e passam na conferência
+  for (const m of MASKS) {
+    const q = blankPreset('pt'); q.types[0].mask = m;
+    const out = withDefaults(q, 'pt');
+    assert.deepEqual(out.types[0].name, typePair(m), m);
+    assert.deepEqual(errorsOnly(validate(out, 'pt')), [], m);
+  }
+});
+test('nome de exemplo do rótulo: o par da cor; nome escrito fica', () => {
+  const p = blankPreset('en');
+  const [a, b] = p.types[0].labels;
+  a.label = { en: 'red', pt: 'vermelho' }; b.label = { en: 'ouch' };
+  const out = withDefaults(p, 'en');
+  assert.deepEqual(out.types[0].labels[0].label, { en: 'red', pt: 'vermelho' });
+  assert.deepEqual(out.types[0].labels[1].label, { en: 'ouch' });
+  assert.deepEqual(out.types[0].labels[2].label, { en: 'purple', pt: 'roxo' }, 'em branco: o par da cor');
+});
+test('par de fábrica só se for exato: faltar um idioma, entrar outro ou mudar uma letra é nome escolhido', () => {
+  const t = blankPreset('pt').types[0]; t.mask = 'wavy';
+  for (const [name, def] of [
+    [{}, true], [{ en: 'Wavy', pt: 'Ondulado' }, true], [{ en: 'Highlight', pt: 'Marca-texto' }, true],
+    [{ en: 'Highlight', pt: 'Realce' }, true],
+    [{ en: 'Wavy' }, false], [{ pt: 'Ondulado' }, false], [{ en: 'Wavy', pt: 'Ondulado', es: 'Ondulado' }, false],
+    [{ en: 'wavy', pt: 'Ondulado' }, false], ['Wavy', false], [{ en: 'Highlight', pt: 'Ondulado' }, false],
+  ]) {
+    t.name = name;
+    assert.equal(typeNameIsDefault(t), def, JSON.stringify(name));
+  }
+  // o par antigo do marca-texto acompanha o disfarce
+  t.name = { en: 'Highlight', pt: 'Marca-texto' };
+  assert.deepEqual(withDefaults({ ...blankPreset('pt'), types: [t] }, 'pt').types[0].name, { en: 'Wavy', pt: 'Ondulado' });
+  // nome escolhido não muda com o disfarce
+  t.name = { en: 'Wavy' }; t.mask = 'grid';
+  assert.deepEqual(withDefaults({ ...blankPreset('pt'), types: [t] }, 'pt').types[0].name, { en: 'Wavy', pt: 'Grade' }, 'só o idioma que faltava recebe o de exemplo');
+});
+test('rótulo desativado: o arquivo guarda o campo, o nome e o texto', () => {
+  const p = clone(base);
+  const l = p.types[0].labels[1];
+  l.enabled = false;
+  const raw = toJSON(p);
+  const back = JSON.parse(raw);
+  cleanPreset(back);
+  assert.equal(toJSON(withDefaults(back, 'pt')), raw, 'salva igual');
+  assert.deepEqual(validate(back, 'pt'), []);
+  // conta no limite de 10 e na regra de uma cor por rótulo
+  const q = clone(base); q.types[0].labels.push({ ...clone(q.types[0].labels[0]), enabled: false });
+  assert.ok(errorsOnly(validate(q, 'pt')).length > 0, 'cor repetida, mesmo desativado');
+  // o nome continua obrigatório
+  const r = clone(base); r.types[0].labels[1].enabled = false; delete r.types[0].labels[1].label;
+  assert.deepEqual(withDefaults(r, 'pt').types[0].labels[1].label, labelPair(r.types[0].labels[1].color));
+  // um valor que não é sim/não vira aviso
+  const w = clone(base); w.types[0].labels[1].enabled = 'no';
+  assert.ok(validate(w, 'pt').some((x) => x.level !== 'error'));
 });
 
 console.log(`\n${passed} testes passaram.`);

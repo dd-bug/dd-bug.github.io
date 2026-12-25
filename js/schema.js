@@ -158,8 +158,44 @@ const PH = {
 };
 const ph = (lang) => PH[lang] || PH.en;
 export const phPresetName = (lang) => ph(lang).preset;
-export const phTypeName = (slot, lang) => ph(lang).styles[slot - 1] || '';
 export const phLabelName = (color, lang) => ph(lang).colors[color] || color;
+
+// O nome de exemplo de cada categoria é o nome curto do disfarce dela (inglês, português),
+// igual ao do plugin. Ele acompanha o disfarce: se o disfarce muda, o nome muda junto.
+// (Na escolha do disfarce continua o nome completo: veja maskName, em i18n.js.)
+export const MASK_SHORT = {
+  highlighter: ['Highlight', 'Realce'],
+  sidebar: ['Side bar', 'Barra'],
+  underline: ['Underline', 'Sublinhado'],
+  thin: ['Thin line', 'Linha fina'],
+  thick: ['Bold line', 'Grifo'],
+  double: ['Parallel', 'Paralelas'],
+  wavy: ['Wavy', 'Ondulado'],
+  zigzag: ['Zigzag', 'Ziguezague'],
+  dashed: ['Dashed', 'Tracejado'],
+  dotted: ['Dotted', 'Pontilhado'],
+  strike: ['Strikeout', 'Riscado'],
+  outline: ['Outline', 'Contorno'],
+  frame: ['Frame', 'Moldura'],
+  stripes: ['Stripes', 'Listras'],
+  stripes2: ['Veil', 'Véu'],
+  dots: ['Dots', 'Pontinhos'],
+  waves: ['Waves', 'Ondas'],
+  diagonal: ['Diagonal', 'Diagonal'],
+  grid: ['Grid', 'Grade'],
+  crosshatch: ['Crosshatch', 'Trama'],
+  invert: ['Invert', 'Invertido'],
+  none: ['None', 'Nenhum'],
+};
+// Nome de exemplo da categoria, pelo disfarce. Nos outros idiomas vai o inglês.
+export const phTypeName = (mask, lang) => (MASK_SHORT[mask] || [''])[lang === 'pt' ? 1 : 0];
+// O par que vai para o arquivo quando a pessoa não muda o nome.
+export const typePair = (mask) => ({ en: phTypeName(mask, 'en'), pt: phTypeName(mask, 'pt') });
+export const labelPair = (color) => ({ en: phLabelName(color, 'en'), pt: phLabelName(color, 'pt') });
+// Os nomes de exemplo antigos (pela posição). O par antigo do marca-texto
+// ({ en: "Highlight", pt: "Marca-texto" }) também conta como nome de fábrica.
+export const OLD_TYPE_NAMES = [...PH.pt.styles, ...PH.en.styles];
+export const OLD_TYPE_PAIRS = [{ en: 'Highlight', pt: 'Marca-texto' }];
 
 // A amostra dos disfarces: sempre a mesma cor (roxo), pra não variar com os rótulos.
 export const SAMPLE_HEX = '#C59CFF';

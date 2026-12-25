@@ -1,5 +1,5 @@
 // Começo da página: idioma, rotas e telas.
-// Rotas pelo endereço (#/ e #/editar). Mais tarde: #/biblioteca, #/comparar, links de compartilhar.
+// Rotas pelo endereço (veja ROUTES). Mais tarde: #/comparar, links de compartilhar.
 
 import { h, icon, fill } from './ui.js';
 import { logo } from './icons.js';
@@ -16,12 +16,17 @@ import { state, openDraft, persist } from './state.js';
 import { renderStart } from './views/start.js';
 import { renderEditor } from './views/editor.js';
 import { renderStickers } from './views/stickers.js';
+import { renderLibrary, readyPacks } from './views/library.js';
+import { st } from './stickers/strings.js';
 
-const ROUTES = { start: '#/', edit: '#/editar', stickers: '#/figurinhas' };
+const ROUTES = { start: '#/', edit: '#/editar', stickers: '#/figurinhas', library: '#/biblioteca' };
 const inStickers = () => location.hash === ROUTES.stickers;
+const inLibrary = () => location.hash === ROUTES.library;
+let hasPacks = false; // a aba da biblioteca só aparece quando há pacotes
 
 const header = h('header.top');
 const main = h('div.main');
+const signature = h('footer.assinatura', null, h('b', null, 'dd-bug'), '.github.io');
 
 function renderHeader() {
   // No celular estreito aparece só a sigla (PT/EN); o nome inteiro fica para o leitor de tela.
@@ -32,17 +37,20 @@ function renderHeader() {
   const dark = document.documentElement.dataset.theme === 'dark';
   fill(header,
     h('a.brand', { href: ROUTES.start }, brandMark(), h('b', null, 'KOnnotation Suite')),
-    // As duas entradas: presets e figurinhas.
+    // Os lugares do site: presets, figurinhas, a biblioteca de figurinhas e a wiki. O mesmo menu está em wiki/js/wiki.js.
     h('nav.modes', { 'aria-label': t('modesLabel') },
-      h(`a${inStickers() ? '' : '.on'}`, { href: ROUTES.start, 'aria-current': inStickers() ? null : 'page' }, icon('swatch'), h('span', null, t('modePresets'))),
-      h(`a${inStickers() ? '.on' : ''}`, { href: ROUTES.stickers, 'aria-current': inStickers() ? 'page' : null }, icon('sticker'), h('span', null, t('modeStickers')))),
+      h(`a${inStickers() || inLibrary() ? '' : '.on'}`, { href: ROUTES.start, 'data-lugar': 'presets', 'aria-current': inStickers() || inLibrary() ? null : 'page' }, icon('swatch'), h('span', null, t('modePresets'))),
+      h(`a${inStickers() ? '.on' : ''}`, { href: ROUTES.stickers, 'data-lugar': 'figurinhas', 'aria-current': inStickers() ? 'page' : null }, icon('sticker'), h('span', null, t('modeStickers'))),
+      hasPacks || inLibrary() ? h(`a${inLibrary() ? '.on' : ''}`, { href: ROUTES.library, 'data-lugar': 'biblioteca', 'aria-current': inLibrary() ? 'page' : null }, icon('books'), h('span', null, st('libTab'))) : null,
+      // A wiki é outra página do mesmo site, em /wiki/.
+      h('a', { href: `wiki/#/${uiLang()}/inicio`, 'data-lugar': 'wiki' }, icon('book-open'), h('span', null, 'Wiki'))),
     h('span.spacer'),
     h('button.themebtn', {
       type: 'button', title: t(dark ? 'themeLight' : 'themeDark'), 'aria-label': t(dark ? 'themeLight' : 'themeDark'),
       onclick: () => { setTheme(dark ? 'light' : 'dark', true); renderHeader(); },
     }, icon(dark ? 'sun' : 'moon')),
     h('div.langs', { role: 'group', 'aria-label': t('pageLang') }, langBtn('pt', 'Português'), langBtn('en', 'English')));
-  document.title = `KOnnotation Suite · ${t(inStickers() ? 'modeStickers' : 'modePresets')}`;
+  document.title = `KOnnotation Suite · ${inLibrary() ? st('libTitle') : t(inStickers() ? 'modeStickers' : 'modePresets')}`;
 }
 
 function go(name) {
@@ -51,6 +59,8 @@ function go(name) {
 }
 
 function route() {
+  // A cor do lugar: título, menu e marcas (veja data-lugar no app.css).
+  document.body.dataset.lugar = inLibrary() ? 'biblioteca' : inStickers() ? 'figurinhas' : 'presets';
   renderHeader();
   window.scrollTo({ top: 0 });
   if (inStickers()) {
@@ -58,6 +68,11 @@ function route() {
     document.body.dataset.view = 'stickers';
     document.body.classList.remove('wizard');
     renderStickers(main);
+  } else if (inLibrary()) {
+    if (state.preset) persist(true);
+    document.body.dataset.view = 'library';
+    document.body.classList.remove('wizard');
+    renderLibrary(main, ROUTES.stickers);
   } else if (location.hash === ROUTES.edit) {
     // Página recarregada no editor: reabre o rascunho mais recente.
     if (!state.preset) {
@@ -87,6 +102,7 @@ darkMq.addEventListener('change', () => {
 const browserLang = (navigator.language || 'en').slice(0, 2).toLowerCase() === 'pt' ? 'pt' : 'en';
 setUiLang(getPref('ui', browserLang));
 state.gray = getPref('gray', false);
-fill(document.body, header, main);
+fill(document.body, header, main, signature);
 window.addEventListener('hashchange', route);
 route();
+readyPacks().then((list) => { if (list.length) { hasPacks = true; renderHeader(); } });

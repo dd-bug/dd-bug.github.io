@@ -37,7 +37,7 @@ export function renderStart(root, go) {
   const open = (preset, origin) => { openPreset(preset, origin); go('edit'); };
 
   // --- em branco
-  const blank = h('div.card', null,
+  const blank = h('div.card.comecar', null,
     h('div.big', null, icon('file-plus')),
     h('h3', null, t('blankTitle')),
     h('p', null, t('blankText')),
@@ -45,7 +45,7 @@ export function renderStart(root, go) {
 
   // --- prontos
   const list = h('div.list', null, h('div.muted', null, '…'));
-  const ready = h('div.card', null,
+  const ready = h('div.card.escolher', null,
     h('div.big', null, icon('books')),
     h('h3', null, t('builtinTitle')),
     h('p', null, t('builtinText')),
@@ -75,7 +75,7 @@ export function renderStart(root, go) {
   drop.addEventListener('dragover', (e) => { e.preventDefault(); drop.classList.add('over'); });
   drop.addEventListener('dragleave', () => drop.classList.remove('over'));
   drop.addEventListener('drop', (e) => { e.preventDefault(); drop.classList.remove('over'); readFile(e.dataTransfer.files[0]); });
-  const fileCard = h('div.card', null,
+  const fileCard = h('div.card.abrir', null,
     h('div.big', null, icon('folder-open')),
     h('h3', null, t('fileTitle')),
     h('p', null, t('fileText')),

@@ -8,7 +8,7 @@
 
 import {
   FORMAT, LIMITS, MASKS, ICONS, validPresetIcon, COLOR_ORDER, ID_RE, LANG_RE,
-  charCount, byteCount, validMarginIcon, phTypeName,
+  charCount, byteCount, validMarginIcon, OLD_TYPE_NAMES,
 } from './schema.js';
 import { tabOf, typeName } from './model.js';
 
@@ -77,8 +77,8 @@ export function validate(preset, lang = 'en') {
 
     if (t.enabled !== undefined && typeof t.enabled !== 'boolean') warn('enabledType', who, at());
 
-    // O nome de exemplo "Marca-texto" tem 11 letras, mas é o do próprio KOReader: vale.
-    text(t.name, { where: 'type', field: 'name', max: LIMITS.typeName, who, ok: (s, l) => s === phTypeName(t.slot, l) }, at({ field: 'name' }));
+    // O nome de exemplo antigo "Marca-texto" tem 11 letras, mas é o do próprio KOReader: vale.
+    text(t.name, { where: 'type', field: 'name', max: LIMITS.typeName, who, ok: (s) => OLD_TYPE_NAMES.includes(s) }, at({ field: 'name' }));
     text(t.explanation, { where: 'type', field: 'explanation', max: LIMITS.explanation, who }, at({ field: 'explanation' }));
 
     if (t.mask !== undefined && !MASKS.includes(t.mask)) err('mask', { ...who, d: String(t.mask) }, at({ field: 'mask' }));
@@ -93,7 +93,7 @@ export function validate(preset, lang = 'en') {
     const labels = t.labels === undefined ? [] : t.labels;
     if (!Array.isArray(labels)) { err('labelsNotList', who, at()); return; }
     if (labels.length > LIMITS.labels) err('labelsMany', { ...who, n: labels.length, max: LIMITS.labels }, at());
-    if (labels.length === 0 && t.enabled !== false) warn('labelsNone', who, at({ field: 'labels' }));
+    if (!labels.some((l) => isObj(l) && l.enabled !== false) && t.enabled !== false) warn('labelsNone', who, at({ field: 'labels' }));
     const seenColor = new Set();
     labels.forEach((l, j) => {
       if (!isObj(l)) { err('labelNotObject', { ...who, j: j + 1 }, at()); return; }
@@ -104,6 +104,7 @@ export function validate(preset, lang = 'en') {
       const lat = (field) => at({ color: l.color, field });
       text(l.label, { where: 'label', field: 'label', max: LIMITS.label, who: lw }, lat('label'));
       text(l.support, { where: 'label', field: 'support', max: LIMITS.support, who: lw }, lat('support'));
+      if (l.enabled !== undefined && typeof l.enabled !== 'boolean') warn('labelEnabledType', lw, lat());
     });
   });
 

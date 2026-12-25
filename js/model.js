@@ -4,7 +4,7 @@
 // tirados ao abrir: veja cleanPreset.
 
 import {
-  COLORS, COLOR_ORDER, FORMAT, SLOTS, nativeMask, phPresetName, phTypeName, phLabelName,
+  COLORS, COLOR_ORDER, FORMAT, SLOTS, nativeMask, phPresetName, phTypeName, phLabelName, MASK_SHORT, typePair, labelPair, OLD_TYPE_PAIRS,
 } from './schema.js';
 
 // ---------- textos por idioma ----------
@@ -158,11 +158,22 @@ export function setPresetName(p, lang, text) {
   p.name = {};
   if (text) for (const l of langs) p.name[l] = text;
 }
-export const typeName = (t, lang) => textIn(t.name, lang) || phTypeName(t.slot, lang);
-export const labelName = (l, lang) => textIn(l.label, lang) || phLabelName(l.color, lang);
 
-// Cópia para salvar: todo nome em branco no idioma em que a pessoa escreve recebe o de exemplo.
-// (Traduções ficam como estão.)
+// Nome que a pessoa não mudou: em branco, ou o par de fábrica exato (inglês e português, nada mais),
+// de qualquer disfarce para a categoria, ou da cor dele para o rótulo. É assim que o plugin reconhece:
+// se faltar um idioma, entrar um terceiro ou mudar uma letra, é nome escolhido pela pessoa.
+const isBlank = (value) => langsOf(value).length === 0;
+const fitsPair = (value, pair) => isBlank(value) || (!!value && typeof value === 'object'
+  && langsOf(value).length === 2 && value.en === pair.en && value.pt === pair.pt);
+export const typeNameIsDefault = (t) => [...Object.keys(MASK_SHORT).map(typePair), ...OLD_TYPE_PAIRS].some((pair) => fitsPair(t.name, pair));
+export const labelNameIsDefault = (l) => fitsPair(l.label, labelPair(l.color));
+
+export const typeName = (t, lang) => (typeNameIsDefault(t) ? '' : textIn(t.name, lang)) || phTypeName(maskOf(t), lang);
+export const labelName = (l, lang) => (labelNameIsDefault(l) ? '' : textIn(l.label, lang)) || phLabelName(l.color, lang);
+
+// Cópia para salvar. Nome que a pessoa não mudou vai como o par da lista, nos dois idiomas
+// (o da categoria, pelo disfarce de agora): assim o plugin sabe que pode acompanhar o disfarce e
+// o tema de cores. Nome escrito pela pessoa fica como está; em branco no idioma dela, recebe o de exemplo.
 export function withDefaults(preset, lang) {
   const p = JSON.parse(JSON.stringify(preset));
   const fill = (o, f, ph) => { if (!textIn(o[f], lang)) setText(o, f, lang, ph, { required: true }); };
@@ -171,9 +182,12 @@ export function withDefaults(preset, lang) {
   for (const l of new Set([...allLangs(p), lang])) if (!textIn(p.name, l)) setText(p, 'name', l, name, { required: true });
   for (const t of Array.isArray(p.types) ? p.types : []) {
     if (!t || typeof t !== 'object') continue;
-    fill(t, 'name', phTypeName(t.slot, lang));
+    if (typeNameIsDefault(t)) t.name = typePair(maskOf(t));
+    else fill(t, 'name', phTypeName(maskOf(t), lang));
     for (const l of Array.isArray(t.labels) ? t.labels : []) {
-      if (l && typeof l === 'object') fill(l, 'label', phLabelName(l.color, lang));
+      if (!l || typeof l !== 'object') continue;
+      if (labelNameIsDefault(l)) l.label = labelPair(l.color);
+      else fill(l, 'label', phLabelName(l.color, lang));
     }
   }
   return p;
@@ -274,6 +288,9 @@ export function changeSlot(t, slot) {
 export function labelFor(t, color) {
   return (Array.isArray(t.labels) ? t.labels : []).find((l) => l && l.color === color) || null;
 }
+
+// Rótulo desativado ("enabled": false): fica fora do painel, mas o arquivo guarda o nome e o texto.
+export const labelOn = (l) => !!l && l.enabled !== false;
 
 export function labelsByColor(t) {
   return (Array.isArray(t.labels) ? t.labels : [])

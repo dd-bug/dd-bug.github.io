@@ -4,6 +4,7 @@ import { h, icon, button, fill, openDialog } from '../ui.js';
 import { stickerLook } from './stickerlook.js';
 import { authorBox } from './stickerauthor.js';
 import { stickerDone } from './stickerdone.js';
+import { libraryInvite } from './library.js';
 import { st } from '../stickers/strings.js';
 import { LIMITS, IMAGE_EXT, pretty, suggestName } from '../stickers/pack.js';
 import { sticker, addImages, openZip, clearPack, removeItem, optsOf, isReady, prepareAll, nameIssue, textIn, setText, coverOf, moveItem, sortItems, isAlpha, packIdIssue } from '../stickers/state.js';
@@ -110,14 +111,15 @@ export function renderStickers(root) {
     fill(root, h('main.start.stickers', null,
       h('h1', null, st('title')),
       h('p.lead', null, st('lead')),
+      libraryInvite('#/biblioteca'),
       notes,
       h('div.cards.two', null,
-        h('div.card', null,
+        h('div.card.comecar', null,
           h('div.big', null, icon('images')),
           h('h3', null, st('newTitle')),
           h('p', null, st('newText')),
           dropZone({ accept: ACCEPT_IMAGES, multiple: true, ic: 'images', title: st('newDrop'), onFiles: take })),
-        h('div.card', null,
+        h('div.card.abrir', null,
           h('div.big', null, icon('file-archive')),
           h('h3', null, st('zipTitle')),
           h('p', null, st('zipText')),

@@ -5,7 +5,7 @@ import { t } from '../i18n.js';
 import { COLOR_HEX } from '../schema.js';
 import { drawn, esc } from '../masks.js';
 import { marginIcon } from '../icons.js';
-import { typesByTab, isEnabled, maskOf, labelsByColor, textShown, typeName, labelName } from '../model.js';
+import { typesByTab, isEnabled, maskOf, labelsByColor, labelOn, textShown, typeName, labelName } from '../model.js';
 
 const INK = '#1f1f1f';
 
@@ -38,7 +38,7 @@ export function renderPreview({ preset, lang, selType, selColor, gray, onTab, on
   const box = h(`div.ereader${gray ? '.gray' : ''}`);
   if (!type) { box.append(h('p.muted', null, t('noTabs'))); return box; }
 
-  const labels = labelsByColor(type);
+  const labels = labelsByColor(type).filter(labelOn); // o desativado não aparece no painel
   const sel = labels.find((l) => l.color === selColor) || labels[0] || null;
   const hex = sel ? COLOR_HEX[sel.color] : '#FCE762';
 

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KOnnotation Suite · Wiki</title>
+  <meta name="description" content="How to use KOnnotation Suite, an active reading suite for KOReader.">
+  <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    // Tema antes de desenhar a página: o escolhido (o mesmo do criador), ou o do aparelho.
+    (function () {
+      var pick = null;
+      try { pick = (JSON.parse(localStorage.getItem('konnotation.prefs.v1') || '{}')).theme || null; } catch (e) {}
+      var dark = pick ? pick === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
+  <link rel="stylesheet" href="css/wiki.css">
+  <script type="module" src="js/wiki.js"></script>
+</head>
+<body>
+  <noscript>This page needs JavaScript. · Esta página precisa de JavaScript.</noscript>
+</body>
+</html>

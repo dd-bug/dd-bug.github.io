@@ -6,13 +6,13 @@ import { h, icon, button, toast, openDialog, fill } from '../ui.js';
 import { t, colorName, maskName, iconName, langName, message } from '../i18n.js';
 import {
   COLORS, COLOR_HEX, MASKS, ICON_CHOICES, PRESET_ICONS, NEW_MASKS, LIMITS, SLOTS, ID_RE, LANGS, SAMPLE_HEX, charCount, nativeMask,
-  phPresetName, phTypeName, phLabelName,
+  phPresetName, phTypeName, phLabelName, typePair, labelPair,
 } from '../schema.js';
 import { validate, errorsOnly } from '../validate.js';
 import {
   textIn, textShown, setText, slugify, toJSON, typesByTab, isEnabled, maskOf,
   freeSlots, addType, removeType, moveTab, changeSlot, labelFor, addLabel, removeLabel,
-  allLangs, presetName, setPresetName, creditOf, featList, setAuthorship, typeName, labelName, withDefaults, moveLang, removeLang, textSlots,
+  allLangs, presetName, setPresetName, typeNameIsDefault, labelNameIsDefault, creditOf, featList, setAuthorship, typeName, labelName, withDefaults, moveLang, removeLang, textSlots,
 } from '../model.js';
 import { drawn, esc } from '../masks.js';
 import { marginIcon, presetIcon } from '../icons.js';
@@ -125,11 +125,12 @@ function renderNotes() {
 
 // Campo de texto num idioma. get(): objeto dono do campo (ou null); create(): cria o dono.
 // ph: nome de exemplo. Se o campo ficar em branco em todos os idiomas, é ele que vai para o arquivo.
-function textField({ label, help, get, create, field, required, max, area, focus, ph, oneName }) {
+function textField({ label, help, get, create, field, required, max, area, focus, ph, oneName, isDefault }) {
   const lim = max || LIMITS.text;
   const obj = get();
   // oneName: o nome do preset, um só para todos os idiomas
-  const value = obj ? (oneName ? textShown(obj[field], state.lang) : textIn(obj[field], state.lang)) : '';
+  // isDefault: nome que a pessoa não mudou (o par da lista): o campo fica em branco, com o de exemplo
+  const value = !obj || (isDefault && isDefault(obj)) ? '' : oneName ? textShown(obj[field], state.lang) : textIn(obj[field], state.lang);
   const fallback = obj ? textShown(obj[field], state.lang) : '';
   // nomes: em branco aparece (e vai) o de exemplo; outros textos: mostra o que o plugin mostraria
   const attrs = { 'data-focus': focus, placeholder: ph || (!value && fallback ? t('emptyFallback', { text: fallback }) : '') };
@@ -149,7 +150,10 @@ function textField({ label, help, get, create, field, required, max, area, focus
     const o = get() || (create && create());
     if (!o) return;
     if (oneName) setPresetName(o, state.lang, input.value);
-    else setText(o, field, state.lang, input.value, { required });
+    else {
+      if (isDefault && isDefault(o)) o[field] = {}; // escreveu um nome: deixa de ser o de exemplo
+      setText(o, field, state.lang, input.value, { required });
+    }
     upd();
     changed();
   });
@@ -348,7 +352,7 @@ function renderTypesSec() {
   const idx = order.indexOf(tp);
   fill(body, 
     row(t('typeOn'), h('label.toggle', null, on, onHelp)),
-    textField({ label: t('typeName'), get: () => tp, field: 'name', required: true, max: LIMITS.typeName, focus: 'type:name', ph: phTypeName(tp.slot, state.lang) }),
+    textField({ label: t('typeName'), help: t('typeNamePhHelp', { ph: phTypeName(maskOf(tp), state.lang) }), get: () => tp, field: 'name', required: true, max: LIMITS.typeName, focus: 'type:name', ph: phTypeName(maskOf(tp), state.lang), isDefault: typeNameIsDefault }),
     textField({ label: t('typeText'), help: t('typeTextHelp'), get: () => tp, field: 'explanation', area: true, max: LIMITS.explanation, focus: 'type:explanation' }),
     row(t('mask'), h('div', null, drawBtn, maskOf(tp) === 'none' ? h('p.warnnote', null, icon('info'), ' ', t('maskNoneNote')) : null,
       NEW_MASKS.includes(maskOf(tp)) ? h('div.under', null, h('span.help', null, t('maskNewNote'))) : null)),
@@ -443,9 +447,10 @@ function renderPills() {
   fill(S.pills, ...COLORS.map(({ key, hex }) => {
     const l = labelFor(tp, key);
     const name = l ? labelName(l, state.lang) : '';
-    return h(`button.epill${key === state.selColor ? '.on' : ''}${l ? '' : '.empty'}`, {
+    const off = l && l.enabled === false;
+    return h(`button.epill${key === state.selColor ? '.on' : ''}${l ? '' : '.empty'}${off ? '.off' : ''}`, {
       type: 'button', style: l ? { background: hex } : { '--c': hex },
-      title: colorName(key),
+      title: off ? `${colorName(key)} · ${t('labelOffShort')}` : colorName(key),
       onclick: () => { state.selColor = key; renderLabelsSec(); refresh(); },
     }, l ? name : h('span', null, h('i.dot', { style: { background: hex } }), '+ ', colorName(key)));
   }));
@@ -476,9 +481,10 @@ function renderLabelsSec() {
   const box = h('div.labelbox', null,
     h('div.lbhead', null, h('i.dot.big', { style: { background: COLOR_HEX[color] } }), h('b', null, colorName(color)), h('span.spacer'),
       l ? button(t('removeLabel'), { icon: 'trash', kind: 'ghost sm', onclick: () => { removeLabel(tp, l); changed(); renderLabelsSec(); refresh(); } }) : null),
+    l && l.enabled === false ? h('p.help', null, icon('eye-slash'), ' ', t('labelOff')) : null,
     l ? null : h('p.help', null, t('emptyColor'), ' ',
       button(t('addLabel'), { icon: 'plus', kind: 'ghost sm', onclick: () => { create(); changed(); renderLabelsSec(); refresh(); } })),
-    textField({ label: t('labelName'), get, create, field: 'label', required: true, max: LIMITS.label, focus: 'label:label', ph: phLabelName(color, state.lang) }),
+    textField({ label: t('labelName'), get, create, field: 'label', required: true, max: LIMITS.label, focus: 'label:label', ph: phLabelName(color, state.lang) , isDefault: labelNameIsDefault }),
     textField({ label: t('labelText'), help: t('labelTextHelp'), get, create, field: 'support', area: true, max: LIMITS.support, focus: 'label:support' }));
 
   fill(S.labels, heading('secLabels', 'tag'), S.chips, h('p.help', null, t('labelsHelp')), S.pills, box);
@@ -527,9 +533,12 @@ function renderTransSec() {
     const { owner, field, type, label } = slot;
     if (!type && field === 'name') continue; // o nome do preset é um só: não tem tradução
     const isName = field === 'name' || field === 'label';
-    const orig = textIn(owner[field], state.lang)
-      || (field === 'name' && !type ? phPresetName(state.lang) : field === 'name' ? phTypeName(type.slot, state.lang) : field === 'label' ? phLabelName(label.color, state.lang) : '');
-    const cur = textIn(owner[field], tl);
+    // nome que a pessoa não mudou: o par da lista já tem inglês e português; aqui ele aparece em branco
+    const auto = (field === 'name' && type && typeNameIsDefault(owner)) || (field === 'label' && labelNameIsDefault(owner));
+    if (auto) continue;
+    const orig = (auto ? '' : textIn(owner[field], state.lang))
+      || (field === 'name' && !type ? phPresetName(state.lang) : field === 'name' ? phTypeName(maskOf(type), state.lang) : field === 'label' ? phLabelName(label.color, state.lang) : '');
+    const cur = auto ? '' : textIn(owner[field], tl);
     if (!isName && !orig && !cur) continue; // texto opcional que nem existe no original
     if (type !== lastType) {
       list.append(h('h3.trhead', null, type ? typeTitle(type) : t('trPreset')));
@@ -547,6 +556,10 @@ function renderTransSec() {
     const count = h('span.count', null, `${charCount(cur)} / ${max}`);
     input.addEventListener('input', () => {
       capInput(input, max);
+      // traduziu um nome de exemplo: ele vira nome escrito, com o par de agora nos outros idiomas
+      if (auto && input.value && (field === 'name' ? typeNameIsDefault(owner) : labelNameIsDefault(owner))) {
+        owner[field] = field === 'name' ? typePair(maskOf(owner)) : labelPair(owner.color);
+      }
       setText(owner, field, tl, input.value, { required: isName });
       count.textContent = `${charCount(input.value)} / ${max}`;
       changed();

@@ -1,0 +1,3958 @@
+[
+ {
+  "id": "all-the-feels",
+  "name": "All the Feels",
+  "author": "OpenMoji",
+  "license": "CC BY-SA 4.0 (adapted: white outline)",
+  "link": "https://openmoji.org",
+  "bytes": 3239408,
+  "sha256": "757568ffb58f9cb5f0980b0e7b5851c8faf47e2eaafff29d2e93a781bfe8df0d",
+  "stickers": [
+   {
+    "img": "in-love.webp",
+    "name": {
+     "en": "in love",
+     "pt": "apaixonado"
+    }
+   },
+   {
+    "img": "loved.webp",
+    "name": {
+     "en": "loved",
+     "pt": "cheio de amor"
+    }
+   },
+   {
+    "img": "blowing-a-kiss.webp",
+    "name": {
+     "en": "blowing a kiss",
+     "pt": "mandando beijo"
+    }
+   },
+   {
+    "img": "happy.webp",
+    "name": {
+     "en": "happy",
+     "pt": "feliz"
+    }
+   },
+   {
+    "img": "laughing.webp",
+    "name": {
+     "en": "laughing",
+     "pt": "rindo"
+    }
+   },
+   {
+    "img": "tears-of-joy.webp",
+    "name": {
+     "en": "tears of joy",
+     "pt": "chorando de rir"
+    }
+   },
+   {
+    "img": "giggle.webp",
+    "name": {
+     "en": "giggle",
+     "pt": "risadinha"
+    }
+   },
+   {
+    "img": "relieved.webp",
+    "name": {
+     "en": "relieved",
+     "pt": "aliviado"
+    }
+   },
+   {
+    "img": "phew.webp",
+    "name": {
+     "en": "phew",
+     "pt": "ufa"
+    }
+   },
+   {
+    "img": "moved.webp",
+    "name": {
+     "en": "moved",
+     "pt": "emocionado"
+    }
+   },
+   {
+    "img": "pleading.webp",
+    "name": {
+     "en": "pleading",
+     "pt": "olhos pidões"
+    }
+   },
+   {
+    "img": "sad.webp",
+    "name": {
+     "en": "sad",
+     "pt": "triste"
+    }
+   },
+   {
+    "img": "sobbing.webp",
+    "name": {
+     "en": "sobbing",
+     "pt": "chorando muito"
+    }
+   },
+   {
+    "img": "disappointed.webp",
+    "name": {
+     "en": "disappointed",
+     "pt": "decepcionado"
+    }
+   },
+   {
+    "img": "shocked.webp",
+    "name": {
+     "en": "shocked",
+     "pt": "chocado"
+    }
+   },
+   {
+    "img": "surprised.webp",
+    "name": {
+     "en": "surprised",
+     "pt": "surpreso"
+    }
+   },
+   {
+    "img": "blushing.webp",
+    "name": {
+     "en": "blushing",
+     "pt": "sem graça"
+    }
+   },
+   {
+    "img": "mind-blown.webp",
+    "name": {
+     "en": "mind blown",
+     "pt": "cabeça explodindo"
+    }
+   },
+   {
+    "img": "spinning.webp",
+    "name": {
+     "en": "spinning",
+     "pt": "tonto"
+    }
+   },
+   {
+    "img": "shaken.webp",
+    "name": {
+     "en": "shaken",
+     "pt": "abalado"
+    }
+   },
+   {
+    "img": "thinking.webp",
+    "name": {
+     "en": "thinking",
+     "pt": "pensando"
+    }
+   },
+   {
+    "img": "suspicious.webp",
+    "name": {
+     "en": "suspicious",
+     "pt": "desconfiado"
+    }
+   },
+   {
+    "img": "investigating.webp",
+    "name": {
+     "en": "investigating",
+     "pt": "investigando"
+    }
+   },
+   {
+    "img": "peeking.webp",
+    "name": {
+     "en": "peeking",
+     "pt": "espiando"
+    }
+   },
+   {
+    "img": "smirk.webp",
+    "name": {
+     "en": "smirk",
+     "pt": "sorriso de lado"
+    }
+   },
+   {
+    "img": "eye-roll.webp",
+    "name": {
+     "en": "eye roll",
+     "pt": "revirando os olhos"
+    }
+   },
+   {
+    "img": "bored.webp",
+    "name": {
+     "en": "bored",
+     "pt": "sem paciência"
+    }
+   },
+   {
+    "img": "awkward.webp",
+    "name": {
+     "en": "awkward",
+     "pt": "que situação"
+    }
+   },
+   {
+    "img": "annoyed.webp",
+    "name": {
+     "en": "annoyed",
+     "pt": "bufando"
+    }
+   },
+   {
+    "img": "angry.webp",
+    "name": {
+     "en": "angry",
+     "pt": "bravo"
+    }
+   },
+   {
+    "img": "melting.webp",
+    "name": {
+     "en": "melting",
+     "pt": "derretendo"
+    }
+   },
+   {
+    "img": "secret.webp",
+    "name": {
+     "en": "secret",
+     "pt": "boca fechada"
+    }
+   },
+   {
+    "img": "hush.webp",
+    "name": {
+     "en": "hush",
+     "pt": "silêncio"
+    }
+   },
+   {
+    "img": "cool.webp",
+    "name": {
+     "en": "cool",
+     "pt": "estiloso"
+    }
+   },
+   {
+    "img": "smart.webp",
+    "name": {
+     "en": "smart",
+     "pt": "inteligente"
+    }
+   },
+   {
+    "img": "celebrating.webp",
+    "name": {
+     "en": "celebrating",
+     "pt": "festejando"
+    }
+   },
+   {
+    "img": "mischief.webp",
+    "name": {
+     "en": "mischief",
+     "pt": "aprontando"
+    }
+   },
+   {
+    "img": "broken-heart.webp",
+    "name": {
+     "en": "broken heart",
+     "pt": "coração partido"
+    }
+   },
+   {
+    "img": "watching.webp",
+    "name": {
+     "en": "watching",
+     "pt": "de olho"
+    }
+   },
+   {
+    "img": "sleepy.webp",
+    "name": {
+     "en": "sleepy",
+     "pt": "com sono"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Carinhas coloridas para cada emoção da leitura, do riso ao choro.",
+   "en": "Colorful faces for every feeling a book gives you, from laughing to crying."
+  },
+  "tags": {
+   "pt": [
+    "emoções",
+    "colorido"
+   ],
+   "en": [
+    "feelings",
+    "color"
+   ]
+  }
+ },
+ {
+  "id": "bookworm-life",
+  "name": "Bookworm Life",
+  "author": "Microsoft, Game-icons.net, Maria Letta",
+  "license": "MIT (Microsoft Fluent Emoji), CC BY 3.0 (Game-icons.net: Lorc, Delapouite & contributors), CC BY-SA 4.0 (balloons: Maria Letta). Font: Caveat Brush, OFL 1.1 (adapted)",
+  "link": "https://github.com/microsoft/fluentui-emoji",
+  "bytes": 2157580,
+  "sha256": "6e2baa20718deb36008d3e426d99272c92c539ebc8ce8a469522cc3b0d0a37e8",
+  "stickers": [
+   {
+    "img": "reader.webp",
+    "name": {
+     "en": "reader",
+     "pt": "lendo"
+    }
+   },
+   {
+    "img": "five-stars.webp",
+    "name": {
+     "en": "five stars",
+     "pt": "cinco estrelas"
+    }
+   },
+   {
+    "img": "four-stars.webp",
+    "name": {
+     "en": "four stars",
+     "pt": "quatro estrelas"
+    }
+   },
+   {
+    "img": "three-stars.webp",
+    "name": {
+     "en": "three stars",
+     "pt": "três estrelas"
+    }
+   },
+   {
+    "img": "two-stars.webp",
+    "name": {
+     "en": "two stars",
+     "pt": "duas estrelas"
+    }
+   },
+   {
+    "img": "one-star.webp",
+    "name": {
+     "en": "one star",
+     "pt": "uma estrela"
+    }
+   },
+   {
+    "img": "favorite.webp",
+    "name": {
+     "en": "favorite",
+     "pt": "favorito"
+    }
+   },
+   {
+    "img": "book-pile.webp",
+    "name": {
+     "en": "book pile",
+     "pt": "pilha de livros"
+    }
+   },
+   {
+    "img": "bookshelf.webp",
+    "name": {
+     "en": "bookshelf",
+     "pt": "estante"
+    }
+   },
+   {
+    "img": "magical-read.webp",
+    "name": {
+     "en": "magical read",
+     "pt": "leitura mágica"
+    }
+   },
+   {
+    "img": "armchair.webp",
+    "name": {
+     "en": "armchair",
+     "pt": "poltrona"
+    }
+   },
+   {
+    "img": "reading-lamp.webp",
+    "name": {
+     "en": "reading lamp",
+     "pt": "abajur"
+    }
+   },
+   {
+    "img": "coffee.webp",
+    "name": {
+     "en": "coffee",
+     "pt": "café"
+    }
+   },
+   {
+    "img": "up-late.webp",
+    "name": {
+     "en": "up late",
+     "pt": "virando a noite"
+    }
+   },
+   {
+    "img": "fell-asleep-reading.webp",
+    "name": {
+     "en": "fell asleep reading",
+     "pt": "dormi lendo"
+    }
+   },
+   {
+    "img": "flashlight.webp",
+    "name": {
+     "en": "flashlight",
+     "pt": "lanterna"
+    }
+   },
+   {
+    "img": "late-again.webp",
+    "name": {
+     "en": "late again",
+     "pt": "perdi a hora"
+    }
+   },
+   {
+    "img": "phone-off.webp",
+    "name": {
+     "en": "phone off",
+     "pt": "celular desligado"
+    }
+   },
+   {
+    "img": "audiobook.webp",
+    "name": {
+     "en": "audiobook",
+     "pt": "audiolivro"
+    }
+   },
+   {
+    "img": "low-battery.webp",
+    "name": {
+     "en": "low battery",
+     "pt": "sem bateria"
+    }
+   },
+   {
+    "img": "book-haul.webp",
+    "name": {
+     "en": "book haul",
+     "pt": "comprei livros"
+    }
+   },
+   {
+    "img": "new-arrival.webp",
+    "name": {
+     "en": "new arrival",
+     "pt": "chegou livro"
+    }
+   },
+   {
+    "img": "there-goes-my-money.webp",
+    "name": {
+     "en": "there goes my money",
+     "pt": "lá se vai o dinheiro"
+    }
+   },
+   {
+    "img": "mind-blown.webp",
+    "name": {
+     "en": "mind blown",
+     "pt": "cabeça explodindo"
+    }
+   },
+   {
+    "img": "reading-buddy.webp",
+    "name": {
+     "en": "reading buddy",
+     "pt": "companhia de leitura"
+    }
+   },
+   {
+    "img": "goal-reached.webp",
+    "name": {
+     "en": "goal reached",
+     "pt": "meta cumprida"
+    }
+   },
+   {
+    "img": "one-more-page.webp",
+    "name": {
+     "en": "one more page",
+     "pt": "só mais uma página"
+    }
+   },
+   {
+    "img": "3-am.webp",
+    "name": {
+     "en": "3 am",
+     "pt": "três da manhã!"
+    }
+   },
+   {
+    "img": "book-hangover.webp",
+    "name": {
+     "en": "book hangover",
+     "pt": "ressaca literária"
+    }
+   },
+   {
+    "img": "dnf.webp",
+    "name": {
+     "en": "dnf",
+     "pt": "abandonei"
+    }
+   },
+   {
+    "img": "tbr.webp",
+    "name": {
+     "en": "tbr",
+     "pt": "quero ler"
+    }
+   },
+   {
+    "img": "to-be-reread.webp",
+    "name": {
+     "en": "to be reread",
+     "pt": "vou reler"
+    }
+   },
+   {
+    "img": "new-favorite.webp",
+    "name": {
+     "en": "new favorite",
+     "pt": "novo favorito!"
+    }
+   },
+   {
+    "img": "unputdownable.webp",
+    "name": {
+     "en": "unputdownable",
+     "pt": "não consigo parar"
+    }
+   },
+   {
+    "img": "do-not-disturb.webp",
+    "name": {
+     "en": "do not disturb",
+     "pt": "silêncio, estou lendo"
+    }
+   },
+   {
+    "img": "no-spoilers.webp",
+    "name": {
+     "en": "no spoilers",
+     "pt": "sem spoilers!"
+    }
+   },
+   {
+    "img": "the-book-was-better.webp",
+    "name": {
+     "en": "the book was better",
+     "pt": "o livro é melhor"
+    }
+   },
+   {
+    "img": "i-need-the-sequel.webp",
+    "name": {
+     "en": "i need the sequel",
+     "pt": "quero a continuação!"
+    }
+   },
+   {
+    "img": "that-ending.webp",
+    "name": {
+     "en": "that ending",
+     "pt": "que final!"
+    }
+   },
+   {
+    "img": "too-good.webp",
+    "name": {
+     "en": "too good",
+     "pt": "bom demais!"
+    }
+   }
+  ],
+  "description": {
+   "pt": "A vida de quem lê: pilhas de livros, estrelas para dar nota e balões em inglês, como “TBR” e “One more page”.",
+   "en": "A reader's life: piles of books, star ratings and balloons like “TBR” and “One more page”."
+  },
+  "tags": {
+   "pt": [
+    "livros",
+    "balões",
+    "preto e branco"
+   ],
+   "en": [
+    "books",
+    "balloons",
+    "black and white"
+   ]
+  }
+ },
+ {
+  "id": "bubble-talk-english",
+  "name": "Bubble Talk: English",
+  "author": "Maria Letta",
+  "license": "CC BY-SA 4.0 (balloons, adapted with words). Font: Caveat Brush, OFL 1.1",
+  "link": "https://github.com/MariaLetta/mega-doodles-pack",
+  "bytes": 1339299,
+  "sha256": "5cbd18e1cc63be5de59f1349b23ad3b7ba2d1d6f0855fe4a626b959515b5f373",
+  "stickers": [
+   {
+    "img": "omg.webp",
+    "name": {
+     "en": "OMG!",
+     "pt": "OMG!"
+    }
+   },
+   {
+    "img": "wow.webp",
+    "name": {
+     "en": "Wow!",
+     "pt": "Wow!"
+    }
+   },
+   {
+    "img": "what.webp",
+    "name": {
+     "en": "What?!",
+     "pt": "What?!"
+    }
+   },
+   {
+    "img": "no.webp",
+    "name": {
+     "en": "Nooo!",
+     "pt": "Nooo!"
+    }
+   },
+   {
+    "img": "yes.webp",
+    "name": {
+     "en": "Yes!",
+     "pt": "Yes!"
+    }
+   },
+   {
+    "img": "i-knew-it.webp",
+    "name": {
+     "en": "I knew it!",
+     "pt": "I knew it!"
+    }
+   },
+   {
+    "img": "no-way.webp",
+    "name": {
+     "en": "No way!",
+     "pt": "No way!"
+    }
+   },
+   {
+    "img": "haha.webp",
+    "name": {
+     "en": "Haha",
+     "pt": "Haha"
+    }
+   },
+   {
+    "img": "oops.webp",
+    "name": {
+     "en": "Oops...",
+     "pt": "Oops..."
+    }
+   },
+   {
+    "img": "hmm.webp",
+    "name": {
+     "en": "Hmm...",
+     "pt": "Hmm..."
+    }
+   },
+   {
+    "img": "really.webp",
+    "name": {
+     "en": "Really?",
+     "pt": "Really?"
+    }
+   },
+   {
+    "img": "suspicious.webp",
+    "name": {
+     "en": "Sus...",
+     "pt": "Sus..."
+    }
+   },
+   {
+    "img": "love-it.webp",
+    "name": {
+     "en": "Love it!",
+     "pt": "Love it!"
+    }
+   },
+   {
+    "img": "so-cute.webp",
+    "name": {
+     "en": "So cute!",
+     "pt": "So cute!"
+    }
+   },
+   {
+    "img": "just-kiss.webp",
+    "name": {
+     "en": "Just kiss!",
+     "pt": "Just kiss!"
+    }
+   },
+   {
+    "img": "i-cried.webp",
+    "name": {
+     "en": "I cried",
+     "pt": "I cried"
+    }
+   },
+   {
+    "img": "finally.webp",
+    "name": {
+     "en": "Finally!",
+     "pt": "Finally!"
+    }
+   },
+   {
+    "img": "run.webp",
+    "name": {
+     "en": "Run!",
+     "pt": "Run!"
+    }
+   },
+   {
+    "img": "plot-twist.webp",
+    "name": {
+     "en": "Plot twist!",
+     "pt": "Plot twist!"
+    }
+   },
+   {
+    "img": "one-more-chapter.webp",
+    "name": {
+     "en": "One more chapter",
+     "pt": "One more chapter"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Balões de fala com reações curtas em inglês, como “OMG!” e “Plot twist!”.",
+   "en": "Speech balloons with quick reactions, like “OMG!” and “Plot twist!”."
+  },
+  "tags": {
+   "pt": [
+    "balões",
+    "emoções",
+    "preto e branco"
+   ],
+   "en": [
+    "balloons",
+    "feelings",
+    "black and white"
+   ]
+  }
+ },
+ {
+  "id": "bubble-talk-portuguese",
+  "name": "Bubble Talk: Portuguese",
+  "author": "Maria Letta",
+  "license": "CC BY-SA 4.0 (balloons, adapted with words). Font: Caveat Brush, OFL 1.1",
+  "link": "https://github.com/MariaLetta/mega-doodles-pack",
+  "bytes": 1345724,
+  "sha256": "796ca5a4dde533b1961fdfac30b07d67c2bfcbcfa4ed0555ee0efc4d9b5a6c18",
+  "stickers": [
+   {
+    "img": "eita.webp",
+    "name": {
+     "en": "Eita!",
+     "pt": "Eita!"
+    }
+   },
+   {
+    "img": "uau.webp",
+    "name": {
+     "en": "Uau!",
+     "pt": "Uau!"
+    }
+   },
+   {
+    "img": "que.webp",
+    "name": {
+     "en": "Quê?!",
+     "pt": "Quê?!"
+    }
+   },
+   {
+    "img": "nao.webp",
+    "name": {
+     "en": "Não!!",
+     "pt": "Não!!"
+    }
+   },
+   {
+    "img": "sim.webp",
+    "name": {
+     "en": "Sim!",
+     "pt": "Sim!"
+    }
+   },
+   {
+    "img": "eu-sabia.webp",
+    "name": {
+     "en": "Eu sabia!",
+     "pt": "Eu sabia!"
+    }
+   },
+   {
+    "img": "mentira.webp",
+    "name": {
+     "en": "Mentira!",
+     "pt": "Mentira!"
+    }
+   },
+   {
+    "img": "kkkk.webp",
+    "name": {
+     "en": "Kkkk",
+     "pt": "Kkkk"
+    }
+   },
+   {
+    "img": "ops.webp",
+    "name": {
+     "en": "Ops...",
+     "pt": "Ops..."
+    }
+   },
+   {
+    "img": "hmm.webp",
+    "name": {
+     "en": "Hmm...",
+     "pt": "Hmm..."
+    }
+   },
+   {
+    "img": "sera.webp",
+    "name": {
+     "en": "Será?",
+     "pt": "Será?"
+    }
+   },
+   {
+    "img": "suspeito.webp",
+    "name": {
+     "en": "Suspeito",
+     "pt": "Suspeito"
+    }
+   },
+   {
+    "img": "amei.webp",
+    "name": {
+     "en": "Amei!",
+     "pt": "Amei!"
+    }
+   },
+   {
+    "img": "que-fofo.webp",
+    "name": {
+     "en": "Que fofo!",
+     "pt": "Que fofo!"
+    }
+   },
+   {
+    "img": "beija-logo.webp",
+    "name": {
+     "en": "Beija logo!",
+     "pt": "Beija logo!"
+    }
+   },
+   {
+    "img": "chorei.webp",
+    "name": {
+     "en": "Chorei",
+     "pt": "Chorei"
+    }
+   },
+   {
+    "img": "finalmente.webp",
+    "name": {
+     "en": "Finalmente!",
+     "pt": "Finalmente!"
+    }
+   },
+   {
+    "img": "corre.webp",
+    "name": {
+     "en": "Corre!",
+     "pt": "Corre!"
+    }
+   },
+   {
+    "img": "reviravolta.webp",
+    "name": {
+     "en": "Que virada!",
+     "pt": "Que virada!"
+    }
+   },
+   {
+    "img": "so-mais-um.webp",
+    "name": {
+     "en": "Só mais um capítulo",
+     "pt": "Só mais um capítulo"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Balões de fala com reações bem brasileiras, como “Eita!” e “Só mais um capítulo”.",
+   "en": "Speech balloons with quick reactions in Brazilian Portuguese, like “Eita!” and “Kkkk”."
+  },
+  "tags": {
+   "pt": [
+    "balões",
+    "emoções",
+    "preto e branco"
+   ],
+   "en": [
+    "balloons",
+    "feelings",
+    "black and white"
+   ]
+  }
+ },
+ {
+  "id": "cozy-reading-nook",
+  "name": "Cozy Reading Nook",
+  "author": "Microsoft (Fluent Emoji)",
+  "license": "MIT (adapted: white fill and outline)",
+  "link": "https://github.com/microsoft/fluentui-emoji",
+  "bytes": 1791030,
+  "sha256": "7539a9cf2e97227910570d472b8f58fe7c646d4ebb30bc3207de811b56db1fa0",
+  "stickers": [
+   {
+    "img": "hot-tea.webp",
+    "name": {
+     "en": "hot tea",
+     "pt": "chá quentinho"
+    }
+   },
+   {
+    "img": "teapot.webp",
+    "name": {
+     "en": "teapot",
+     "pt": "bule de chá"
+    }
+   },
+   {
+    "img": "coffee.webp",
+    "name": {
+     "en": "coffee",
+     "pt": "café"
+    }
+   },
+   {
+    "img": "open-book.webp",
+    "name": {
+     "en": "open book",
+     "pt": "livro aberto"
+    }
+   },
+   {
+    "img": "books.webp",
+    "name": {
+     "en": "books",
+     "pt": "livros"
+    }
+   },
+   {
+    "img": "bookmark.webp",
+    "name": {
+     "en": "bookmark",
+     "pt": "marcador"
+    }
+   },
+   {
+    "img": "glasses.webp",
+    "name": {
+     "en": "glasses",
+     "pt": "óculos de leitura"
+    }
+   },
+   {
+    "img": "candle.webp",
+    "name": {
+     "en": "candle",
+     "pt": "vela"
+    }
+   },
+   {
+    "img": "armchair.webp",
+    "name": {
+     "en": "armchair",
+     "pt": "cantinho de leitura"
+    }
+   },
+   {
+    "img": "bed.webp",
+    "name": {
+     "en": "bed",
+     "pt": "cama"
+    }
+   },
+   {
+    "img": "sleepy.webp",
+    "name": {
+     "en": "sleepy",
+     "pt": "que sono"
+    }
+   },
+   {
+    "img": "teddy-bear.webp",
+    "name": {
+     "en": "teddy bear",
+     "pt": "ursinho"
+    }
+   },
+   {
+    "img": "hug.webp",
+    "name": {
+     "en": "hug",
+     "pt": "abraço"
+    }
+   },
+   {
+    "img": "socks.webp",
+    "name": {
+     "en": "socks",
+     "pt": "meias"
+    }
+   },
+   {
+    "img": "scarf.webp",
+    "name": {
+     "en": "scarf",
+     "pt": "cachecol"
+    }
+   },
+   {
+    "img": "yarn.webp",
+    "name": {
+     "en": "yarn",
+     "pt": "novelo de lã"
+    }
+   },
+   {
+    "img": "home.webp",
+    "name": {
+     "en": "home",
+     "pt": "casa"
+    }
+   },
+   {
+    "img": "window.webp",
+    "name": {
+     "en": "window",
+     "pt": "janela"
+    }
+   },
+   {
+    "img": "rain.webp",
+    "name": {
+     "en": "rain",
+     "pt": "chuva"
+    }
+   },
+   {
+    "img": "umbrella.webp",
+    "name": {
+     "en": "umbrella",
+     "pt": "guarda-chuva"
+    }
+   },
+   {
+    "img": "snowflake.webp",
+    "name": {
+     "en": "snowflake",
+     "pt": "floco de neve"
+    }
+   },
+   {
+    "img": "snowman.webp",
+    "name": {
+     "en": "snowman",
+     "pt": "boneco de neve"
+    }
+   },
+   {
+    "img": "bath.webp",
+    "name": {
+     "en": "bath",
+     "pt": "banho de banheira"
+    }
+   },
+   {
+    "img": "camping.webp",
+    "name": {
+     "en": "camping",
+     "pt": "acampamento"
+    }
+   },
+   {
+    "img": "music.webp",
+    "name": {
+     "en": "music",
+     "pt": "música"
+    }
+   },
+   {
+    "img": "headphones.webp",
+    "name": {
+     "en": "headphones",
+     "pt": "fones de ouvido"
+    }
+   },
+   {
+    "img": "cookie.webp",
+    "name": {
+     "en": "cookie",
+     "pt": "biscoito"
+    }
+   },
+   {
+    "img": "croissant.webp",
+    "name": {
+     "en": "croissant",
+     "pt": "croissant"
+    }
+   },
+   {
+    "img": "cupcake.webp",
+    "name": {
+     "en": "cupcake",
+     "pt": "bolinho"
+    }
+   },
+   {
+    "img": "cake.webp",
+    "name": {
+     "en": "cake",
+     "pt": "fatia de bolo"
+    }
+   },
+   {
+    "img": "chocolate.webp",
+    "name": {
+     "en": "chocolate",
+     "pt": "chocolate"
+    }
+   },
+   {
+    "img": "honey.webp",
+    "name": {
+     "en": "honey",
+     "pt": "pote de mel"
+    }
+   },
+   {
+    "img": "plant.webp",
+    "name": {
+     "en": "plant",
+     "pt": "plantinha"
+    }
+   },
+   {
+    "img": "sunflower.webp",
+    "name": {
+     "en": "sunflower",
+     "pt": "girassol"
+    }
+   },
+   {
+    "img": "tulip.webp",
+    "name": {
+     "en": "tulip",
+     "pt": "tulipa"
+    }
+   },
+   {
+    "img": "autumn-leaf.webp",
+    "name": {
+     "en": "autumn leaf",
+     "pt": "folha de outono"
+    }
+   },
+   {
+    "img": "mushroom.webp",
+    "name": {
+     "en": "mushroom",
+     "pt": "cogumelo"
+    }
+   },
+   {
+    "img": "butterfly.webp",
+    "name": {
+     "en": "butterfly",
+     "pt": "borboleta"
+    }
+   },
+   {
+    "img": "sun.webp",
+    "name": {
+     "en": "sun",
+     "pt": "sol"
+    }
+   },
+   {
+    "img": "moon.webp",
+    "name": {
+     "en": "moon",
+     "pt": "lua cheia"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Chá quente, meias quentinhas, chuva na janela: tudo para uma tarde aconchegante com um livro.",
+   "en": "Hot tea, warm socks and rain outside: everything for a cozy afternoon with a book."
+  },
+  "tags": {
+   "pt": [
+    "aconchego",
+    "fofo",
+    "preto e branco"
+   ],
+   "en": [
+    "cozy",
+    "cute",
+    "black and white"
+   ]
+  }
+ },
+ {
+  "id": "dragons-and-spells",
+  "name": "Dragons & Spells",
+  "author": "Game-icons.net",
+  "license": "CC BY 3.0, Lorc, Delapouite & contributors (adapted: white fill and outline)",
+  "link": "https://game-icons.net",
+  "bytes": 1849460,
+  "sha256": "cf096f3b30898da299917544d627db20d39b6263fe908b3e3f16ce63a617e5f4",
+  "stickers": [
+   {
+    "img": "dragon.webp",
+    "name": {
+     "en": "dragon",
+     "pt": "dragão"
+    }
+   },
+   {
+    "img": "spiked-dragon.webp",
+    "name": {
+     "en": "spiked dragon",
+     "pt": "dragão com espinhos"
+    }
+   },
+   {
+    "img": "treasure-chest.webp",
+    "name": {
+     "en": "treasure chest",
+     "pt": "baú do tesouro"
+    }
+   },
+   {
+    "img": "two-dragons.webp",
+    "name": {
+     "en": "two dragons",
+     "pt": "dois dragões"
+    }
+   },
+   {
+    "img": "sea-dragon.webp",
+    "name": {
+     "en": "sea dragon",
+     "pt": "dragão do mar"
+    }
+   },
+   {
+    "img": "wolf.webp",
+    "name": {
+     "en": "wolf",
+     "pt": "lobo"
+    }
+   },
+   {
+    "img": "howling-wolf.webp",
+    "name": {
+     "en": "howling wolf",
+     "pt": "lobo uivando"
+    }
+   },
+   {
+    "img": "werewolf.webp",
+    "name": {
+     "en": "werewolf",
+     "pt": "lobisomem"
+    }
+   },
+   {
+    "img": "raven.webp",
+    "name": {
+     "en": "raven",
+     "pt": "corvo"
+    }
+   },
+   {
+    "img": "owl.webp",
+    "name": {
+     "en": "owl",
+     "pt": "coruja"
+    }
+   },
+   {
+    "img": "fox.webp",
+    "name": {
+     "en": "fox",
+     "pt": "raposa"
+    }
+   },
+   {
+    "img": "cat.webp",
+    "name": {
+     "en": "cat",
+     "pt": "gato"
+    }
+   },
+   {
+    "img": "unicorn.webp",
+    "name": {
+     "en": "unicorn",
+     "pt": "unicórnio"
+    }
+   },
+   {
+    "img": "griffin.webp",
+    "name": {
+     "en": "griffin",
+     "pt": "grifo"
+    }
+   },
+   {
+    "img": "fairy.webp",
+    "name": {
+     "en": "fairy",
+     "pt": "fada"
+    }
+   },
+   {
+    "img": "mermaid.webp",
+    "name": {
+     "en": "mermaid",
+     "pt": "sereia"
+    }
+   },
+   {
+    "img": "witch.webp",
+    "name": {
+     "en": "witch",
+     "pt": "bruxa"
+    }
+   },
+   {
+    "img": "wizard.webp",
+    "name": {
+     "en": "wizard",
+     "pt": "mago"
+    }
+   },
+   {
+    "img": "hooded-figure.webp",
+    "name": {
+     "en": "hooded figure",
+     "pt": "encapuzado"
+    }
+   },
+   {
+    "img": "crown.webp",
+    "name": {
+     "en": "crown",
+     "pt": "coroa"
+    }
+   },
+   {
+    "img": "castle.webp",
+    "name": {
+     "en": "castle",
+     "pt": "castelo"
+    }
+   },
+   {
+    "img": "elven-castle.webp",
+    "name": {
+     "en": "elven castle",
+     "pt": "castelo élfico"
+    }
+   },
+   {
+    "img": "crossed-swords.webp",
+    "name": {
+     "en": "crossed swords",
+     "pt": "espadas cruzadas"
+    }
+   },
+   {
+    "img": "sword-in-stone.webp",
+    "name": {
+     "en": "sword in stone",
+     "pt": "espada na pedra"
+    }
+   },
+   {
+    "img": "shield.webp",
+    "name": {
+     "en": "shield",
+     "pt": "escudo"
+    }
+   },
+   {
+    "img": "spell-book.webp",
+    "name": {
+     "en": "spell book",
+     "pt": "livro de feitiços"
+    }
+   },
+   {
+    "img": "magic-potion.webp",
+    "name": {
+     "en": "magic potion",
+     "pt": "poção mágica"
+    }
+   },
+   {
+    "img": "crystal-ball.webp",
+    "name": {
+     "en": "crystal ball",
+     "pt": "bola de cristal"
+    }
+   },
+   {
+    "img": "fairy-wand.webp",
+    "name": {
+     "en": "fairy wand",
+     "pt": "varinha"
+    }
+   },
+   {
+    "img": "moon.webp",
+    "name": {
+     "en": "moon",
+     "pt": "lua"
+    }
+   },
+   {
+    "img": "treasure-map.webp",
+    "name": {
+     "en": "treasure map",
+     "pt": "mapa do tesouro"
+    }
+   },
+   {
+    "img": "key.webp",
+    "name": {
+     "en": "key",
+     "pt": "chave"
+    }
+   },
+   {
+    "img": "rose.webp",
+    "name": {
+     "en": "rose",
+     "pt": "rosa"
+    }
+   },
+   {
+    "img": "winged-heart.webp",
+    "name": {
+     "en": "winged heart",
+     "pt": "coração com asas"
+    }
+   },
+   {
+    "img": "broken-heart.webp",
+    "name": {
+     "en": "broken heart",
+     "pt": "coração partido"
+    }
+   },
+   {
+    "img": "quill.webp",
+    "name": {
+     "en": "quill",
+     "pt": "pena e tinteiro"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Dragões, castelos, poções e varinhas para as suas leituras de fantasia.",
+   "en": "Dragons, castles, potions and wands for your fantasy reads."
+  },
+  "tags": {
+   "pt": [
+    "fantasia",
+    "preto e branco"
+   ],
+   "en": [
+    "fantasy",
+    "black and white"
+   ]
+  }
+ },
+ {
+  "id": "kawaii-cuties",
+  "name": "Kawaii Cuties",
+  "author": "Evergrow",
+  "license": "MIT (adapted: white outline)",
+  "link": "https://github.com/withevergrow/withicons",
+  "bytes": 2648155,
+  "sha256": "cdff362c8ca056d02e990b70a6721885f0b729bd3bdbe331066ea73572ed0e63",
+  "stickers": [
+   {
+    "img": "cat.webp",
+    "name": {
+     "en": "cat",
+     "pt": "gatinho"
+    }
+   },
+   {
+    "img": "black-cat.webp",
+    "name": {
+     "en": "black cat",
+     "pt": "gato arrepiado"
+    }
+   },
+   {
+    "img": "dog.webp",
+    "name": {
+     "en": "dog",
+     "pt": "cachorro"
+    }
+   },
+   {
+    "img": "fox.webp",
+    "name": {
+     "en": "fox",
+     "pt": "raposa"
+    }
+   },
+   {
+    "img": "bee.webp",
+    "name": {
+     "en": "bee",
+     "pt": "abelha"
+    }
+   },
+   {
+    "img": "owl.webp",
+    "name": {
+     "en": "owl",
+     "pt": "coruja"
+    }
+   },
+   {
+    "img": "bunny.webp",
+    "name": {
+     "en": "bunny",
+     "pt": "coelho"
+    }
+   },
+   {
+    "img": "penguin.webp",
+    "name": {
+     "en": "penguin",
+     "pt": "pinguim"
+    }
+   },
+   {
+    "img": "unicorn.webp",
+    "name": {
+     "en": "unicorn",
+     "pt": "unicórnio"
+    }
+   },
+   {
+    "img": "dino.webp",
+    "name": {
+     "en": "dino",
+     "pt": "dinossauro"
+    }
+   },
+   {
+    "img": "dragon.webp",
+    "name": {
+     "en": "dragon",
+     "pt": "dragão"
+    }
+   },
+   {
+    "img": "bat.webp",
+    "name": {
+     "en": "bat",
+     "pt": "morcego"
+    }
+   },
+   {
+    "img": "ghost.webp",
+    "name": {
+     "en": "ghost",
+     "pt": "fantasma"
+    }
+   },
+   {
+    "img": "monster.webp",
+    "name": {
+     "en": "monster",
+     "pt": "monstrinho"
+    }
+   },
+   {
+    "img": "bear.webp",
+    "name": {
+     "en": "bear",
+     "pt": "ursinho"
+    }
+   },
+   {
+    "img": "snail.webp",
+    "name": {
+     "en": "snail",
+     "pt": "caracol"
+    }
+   },
+   {
+    "img": "whale.webp",
+    "name": {
+     "en": "whale",
+     "pt": "baleia"
+    }
+   },
+   {
+    "img": "heart.webp",
+    "name": {
+     "en": "heart",
+     "pt": "coração"
+    }
+   },
+   {
+    "img": "hearts.webp",
+    "name": {
+     "en": "hearts",
+     "pt": "dois corações"
+    }
+   },
+   {
+    "img": "broken-heart.webp",
+    "name": {
+     "en": "broken heart",
+     "pt": "coração partido"
+    }
+   },
+   {
+    "img": "love-letter.webp",
+    "name": {
+     "en": "love letter",
+     "pt": "carta de amor"
+    }
+   },
+   {
+    "img": "rose.webp",
+    "name": {
+     "en": "rose",
+     "pt": "rosa"
+    }
+   },
+   {
+    "img": "cupid.webp",
+    "name": {
+     "en": "cupid",
+     "pt": "flecha do cupido"
+    }
+   },
+   {
+    "img": "smile.webp",
+    "name": {
+     "en": "smile",
+     "pt": "sorriso"
+    }
+   },
+   {
+    "img": "laugh.webp",
+    "name": {
+     "en": "laugh",
+     "pt": "gargalhada"
+    }
+   },
+   {
+    "img": "frog.webp",
+    "name": {
+     "en": "frog",
+     "pt": "sapinho"
+    }
+   },
+   {
+    "img": "mushroom.webp",
+    "name": {
+     "en": "mushroom",
+     "pt": "cogumelo"
+    }
+   },
+   {
+    "img": "worried.webp",
+    "name": {
+     "en": "worried",
+     "pt": "preocupado"
+    }
+   },
+   {
+    "img": "angry.webp",
+    "name": {
+     "en": "angry",
+     "pt": "bravo"
+    }
+   },
+   {
+    "img": "book.webp",
+    "name": {
+     "en": "book",
+     "pt": "livro do coração"
+    }
+   },
+   {
+    "img": "open-book.webp",
+    "name": {
+     "en": "open book",
+     "pt": "livro aberto"
+    }
+   },
+   {
+    "img": "tea.webp",
+    "name": {
+     "en": "tea",
+     "pt": "bule de chá"
+    }
+   },
+   {
+    "img": "cocoa.webp",
+    "name": {
+     "en": "cocoa",
+     "pt": "chocolate quente"
+    }
+   },
+   {
+    "img": "cookie.webp",
+    "name": {
+     "en": "cookie",
+     "pt": "biscoito"
+    }
+   },
+   {
+    "img": "popcorn.webp",
+    "name": {
+     "en": "popcorn",
+     "pt": "pipoca"
+    }
+   },
+   {
+    "img": "idea.webp",
+    "name": {
+     "en": "idea",
+     "pt": "ideia"
+    }
+   },
+   {
+    "img": "clue.webp",
+    "name": {
+     "en": "clue",
+     "pt": "pista"
+    }
+   },
+   {
+    "img": "sparkles.webp",
+    "name": {
+     "en": "sparkles",
+     "pt": "brilho"
+    }
+   },
+   {
+    "img": "moon.webp",
+    "name": {
+     "en": "moon",
+     "pt": "lua"
+    }
+   },
+   {
+    "img": "star.webp",
+    "name": {
+     "en": "star",
+     "pt": "estrela"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Bichinhos e objetos de bochecha rosada, em cores suaves.",
+   "en": "Rosy-cheeked animals and little things in soft colors."
+  },
+  "tags": {
+   "pt": [
+    "fofo",
+    "animais",
+    "colorido"
+   ],
+   "en": [
+    "cute",
+    "animals",
+    "color"
+   ]
+  }
+ },
+ {
+  "id": "manga-moments",
+  "name": "Manga Moments",
+  "author": "Game-icons.net, Microsoft",
+  "license": "CC BY 3.0 (Game-icons.net: Lorc, Delapouite & contributors), MIT (Microsoft Fluent Emoji). Fonts: Dela Gothic One, Reggae One, OFL 1.1 (adapted: white fill and outline)",
+  "link": "https://game-icons.net",
+  "bytes": 1638284,
+  "sha256": "ed0bd6fd446d2a73ec4332c1b9eec24ebb8fde8574d85693c8c22f4156d2c28b",
+  "stickers": [
+   {
+    "img": "doki-doki.webp",
+    "name": {
+     "en": "doki doki: heart pounding",
+     "pt": "doki doki: coração batendo"
+    }
+   },
+   {
+    "img": "kira-kira.webp",
+    "name": {
+     "en": "kira kira: sparkling",
+     "pt": "kira kira: brilhando"
+    }
+   },
+   {
+    "img": "gogogo.webp",
+    "name": {
+     "en": "gogogo: tension rising",
+     "pt": "gogogo: clima tenso"
+    }
+   },
+   {
+    "img": "doon.webp",
+    "name": {
+     "en": "doon: big impact",
+     "pt": "doon: impacto"
+    }
+   },
+   {
+    "img": "gaan.webp",
+    "name": {
+     "en": "gaan: shock",
+     "pt": "gaan: choque"
+    }
+   },
+   {
+    "img": "waku-waku.webp",
+    "name": {
+     "en": "waku waku: excitement",
+     "pt": "waku waku: empolgação"
+    }
+   },
+   {
+    "img": "niya-niya.webp",
+    "name": {
+     "en": "niya niya: smirking",
+     "pt": "niya niya: sorrisinho"
+    }
+   },
+   {
+    "img": "shiin.webp",
+    "name": {
+     "en": "shiin: dead silence",
+     "pt": "shiin: silêncio total"
+    }
+   },
+   {
+    "img": "nani.webp",
+    "name": {
+     "en": "nani: what?!",
+     "pt": "nani: o quê?!"
+    }
+   },
+   {
+    "img": "eh.webp",
+    "name": {
+     "en": "eh: huh?!",
+     "pt": "eh: hein?!"
+    }
+   },
+   {
+    "img": "sugoi.webp",
+    "name": {
+     "en": "sugoi: amazing",
+     "pt": "sugoi: incrível"
+    }
+   },
+   {
+    "img": "kawaii.webp",
+    "name": {
+     "en": "kawaii: so cute",
+     "pt": "kawaii: que fofo"
+    }
+   },
+   {
+    "img": "yatta.webp",
+    "name": {
+     "en": "yatta: we did it",
+     "pt": "yatta: consegui"
+    }
+   },
+   {
+    "img": "dame.webp",
+    "name": {
+     "en": "dame: no way",
+     "pt": "dame: não pode"
+    }
+   },
+   {
+    "img": "daisuki.webp",
+    "name": {
+     "en": "daisuki: love it",
+     "pt": "daisuki: amo muito"
+    }
+   },
+   {
+    "img": "tsuzuku.webp",
+    "name": {
+     "en": "tsuzuku: to be continued",
+     "pt": "tsuzuku: continua"
+    }
+   },
+   {
+    "img": "happy.webp",
+    "name": {
+     "en": "happy",
+     "pt": "feliz"
+    }
+   },
+   {
+    "img": "crying.webp",
+    "name": {
+     "en": "crying",
+     "pt": "chorando"
+    }
+   },
+   {
+    "img": "overwhelmed.webp",
+    "name": {
+     "en": "overwhelmed",
+     "pt": "não aguento"
+    }
+   },
+   {
+    "img": "stunned.webp",
+    "name": {
+     "en": "stunned",
+     "pt": "sem reação"
+    }
+   },
+   {
+    "img": "anger-mark.webp",
+    "name": {
+     "en": "anger mark",
+     "pt": "marca de raiva"
+    }
+   },
+   {
+    "img": "sweat-drops.webp",
+    "name": {
+     "en": "sweat drops",
+     "pt": "gotas de nervoso"
+    }
+   },
+   {
+    "img": "impact.webp",
+    "name": {
+     "en": "impact",
+     "pt": "pancada"
+    }
+   },
+   {
+    "img": "starry-eyes.webp",
+    "name": {
+     "en": "starry eyes",
+     "pt": "olhos de estrela"
+    }
+   },
+   {
+    "img": "sakura.webp",
+    "name": {
+     "en": "sakura",
+     "pt": "flor de cerejeira"
+    }
+   },
+   {
+    "img": "ramen.webp",
+    "name": {
+     "en": "ramen",
+     "pt": "lámen"
+    }
+   },
+   {
+    "img": "onigiri.webp",
+    "name": {
+     "en": "onigiri",
+     "pt": "onigiri"
+    }
+   },
+   {
+    "img": "dango.webp",
+    "name": {
+     "en": "dango",
+     "pt": "dango"
+    }
+   },
+   {
+    "img": "sushi.webp",
+    "name": {
+     "en": "sushi",
+     "pt": "sushi"
+    }
+   },
+   {
+    "img": "mount-fuji.webp",
+    "name": {
+     "en": "mount fuji",
+     "pt": "monte Fuji"
+    }
+   },
+   {
+    "img": "shrine-gate.webp",
+    "name": {
+     "en": "shrine gate",
+     "pt": "portal do templo"
+    }
+   },
+   {
+    "img": "paper-lantern.webp",
+    "name": {
+     "en": "paper lantern",
+     "pt": "lanterna de papel"
+    }
+   },
+   {
+    "img": "ninja.webp",
+    "name": {
+     "en": "ninja",
+     "pt": "ninja"
+    }
+   },
+   {
+    "img": "shuriken.webp",
+    "name": {
+     "en": "shuriken",
+     "pt": "shuriken"
+    }
+   },
+   {
+    "img": "katana.webp",
+    "name": {
+     "en": "katana",
+     "pt": "katana"
+    }
+   },
+   {
+    "img": "samurai.webp",
+    "name": {
+     "en": "samurai",
+     "pt": "samurai"
+    }
+   },
+   {
+    "img": "oni.webp",
+    "name": {
+     "en": "oni",
+     "pt": "oni"
+    }
+   },
+   {
+    "img": "mecha.webp",
+    "name": {
+     "en": "mecha",
+     "pt": "robô gigante"
+    }
+   },
+   {
+    "img": "power-up.webp",
+    "name": {
+     "en": "power up",
+     "pt": "golpe especial"
+    }
+   },
+   {
+    "img": "gamer.webp",
+    "name": {
+     "en": "gamer",
+     "pt": "gamer"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Efeitos de mangá em japonês, carinhas como ^_^ e um toque de Japão.",
+   "en": "Manga sound effects in Japanese, faces like ^_^ and a touch of Japan."
+  },
+  "tags": {
+   "pt": [
+    "mangá",
+    "emoções",
+    "preto e branco"
+   ],
+   "en": [
+    "manga",
+    "feelings",
+    "black and white"
+   ]
+  }
+ },
+ {
+  "id": "margin-notes",
+  "name": "Margin Notes",
+  "author": "Nicole Tang",
+  "license": "MIT (Oreo Doodle Icons, adapted: white fill and outline). Font: Caveat Brush, OFL 1.1",
+  "link": "https://github.com/oreo-design/doodle-icons",
+  "bytes": 1667778,
+  "sha256": "3bff50c026b20c22b4e90e65119d1659bef3394f19f3e05183b638a0d33e04bf",
+  "stickers": [
+   {
+    "img": "key-idea.webp",
+    "name": {
+     "en": "key idea",
+     "pt": "ideia principal"
+    }
+   },
+   {
+    "img": "important.webp",
+    "name": {
+     "en": "important",
+     "pt": "importante!"
+    }
+   },
+   {
+    "img": "reread.webp",
+    "name": {
+     "en": "reread",
+     "pt": "reler"
+    }
+   },
+   {
+    "img": "quote-this.webp",
+    "name": {
+     "en": "quote this",
+     "pt": "citar isto"
+    }
+   },
+   {
+    "img": "theme.webp",
+    "name": {
+     "en": "theme",
+     "pt": "tema"
+    }
+   },
+   {
+    "img": "symbolism.webp",
+    "name": {
+     "en": "symbolism",
+     "pt": "símbolo"
+    }
+   },
+   {
+    "img": "foreshadowing.webp",
+    "name": {
+     "en": "foreshadowing",
+     "pt": "dica do que vem aí"
+    }
+   },
+   {
+    "img": "turning-point.webp",
+    "name": {
+     "en": "turning point",
+     "pt": "ponto de virada"
+    }
+   },
+   {
+    "img": "callback.webp",
+    "name": {
+     "en": "callback",
+     "pt": "retoma algo de antes"
+    }
+   },
+   {
+    "img": "motive.webp",
+    "name": {
+     "en": "motive",
+     "pt": "motivo?"
+    }
+   },
+   {
+    "img": "why.webp",
+    "name": {
+     "en": "why",
+     "pt": "por quê?"
+    }
+   },
+   {
+    "img": "true.webp",
+    "name": {
+     "en": "true",
+     "pt": "verdade!"
+    }
+   },
+   {
+    "img": "i-agree.webp",
+    "name": {
+     "en": "i agree",
+     "pt": "concordo"
+    }
+   },
+   {
+    "img": "i-disagree.webp",
+    "name": {
+     "en": "i disagree",
+     "pt": "discordo"
+    }
+   },
+   {
+    "img": "look-up.webp",
+    "name": {
+     "en": "look up",
+     "pt": "pesquisar"
+    }
+   },
+   {
+    "img": "new-word.webp",
+    "name": {
+     "en": "new word",
+     "pt": "palavra nova"
+    }
+   },
+   {
+    "img": "example.webp",
+    "name": {
+     "en": "example",
+     "pt": "exemplo"
+    }
+   },
+   {
+    "img": "summary.webp",
+    "name": {
+     "en": "summary",
+     "pt": "resumo"
+    }
+   },
+   {
+    "img": "beautiful.webp",
+    "name": {
+     "en": "beautiful",
+     "pt": "que lindo"
+    }
+   },
+   {
+    "img": "discuss.webp",
+    "name": {
+     "en": "discuss",
+     "pt": "para conversar"
+    }
+   },
+   {
+    "img": "arrow-left.webp",
+    "name": {
+     "en": "arrow left",
+     "pt": "seta para a esquerda"
+    }
+   },
+   {
+    "img": "arrow-right.webp",
+    "name": {
+     "en": "arrow right",
+     "pt": "seta para a direita"
+    }
+   },
+   {
+    "img": "arrow-up.webp",
+    "name": {
+     "en": "arrow up",
+     "pt": "seta para cima"
+    }
+   },
+   {
+    "img": "arrow-down.webp",
+    "name": {
+     "en": "arrow down",
+     "pt": "seta para baixo"
+    }
+   },
+   {
+    "img": "circle.webp",
+    "name": {
+     "en": "circle",
+     "pt": "círculo"
+    }
+   },
+   {
+    "img": "open-brace.webp",
+    "name": {
+     "en": "open brace",
+     "pt": "abre chave"
+    }
+   },
+   {
+    "img": "close-brace.webp",
+    "name": {
+     "en": "close brace",
+     "pt": "fecha chave"
+    }
+   },
+   {
+    "img": "quote-marks.webp",
+    "name": {
+     "en": "quote marks",
+     "pt": "aspas"
+    }
+   },
+   {
+    "img": "check.webp",
+    "name": {
+     "en": "check",
+     "pt": "certo"
+    }
+   },
+   {
+    "img": "cross.webp",
+    "name": {
+     "en": "cross",
+     "pt": "xis"
+    }
+   },
+   {
+    "img": "star.webp",
+    "name": {
+     "en": "star",
+     "pt": "estrela"
+    }
+   },
+   {
+    "img": "heads-up.webp",
+    "name": {
+     "en": "heads up",
+     "pt": "atenção"
+    }
+   },
+   {
+    "img": "question.webp",
+    "name": {
+     "en": "question",
+     "pt": "dúvida"
+    }
+   },
+   {
+    "img": "idea.webp",
+    "name": {
+     "en": "idea",
+     "pt": "ideia"
+    }
+   },
+   {
+    "img": "eye.webp",
+    "name": {
+     "en": "eye",
+     "pt": "repare"
+    }
+   },
+   {
+    "img": "search.webp",
+    "name": {
+     "en": "search",
+     "pt": "investigar"
+    }
+   },
+   {
+    "img": "bookmark.webp",
+    "name": {
+     "en": "bookmark",
+     "pt": "marcador"
+    }
+   },
+   {
+    "img": "pin.webp",
+    "name": {
+     "en": "pin",
+     "pt": "alfinete"
+    }
+   },
+   {
+    "img": "flag.webp",
+    "name": {
+     "en": "flag",
+     "pt": "bandeirinha"
+    }
+   },
+   {
+    "img": "link.webp",
+    "name": {
+     "en": "link",
+     "pt": "tem ligação"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Setas, chaves e lembretes escritos à mão, em inglês, para estudar e analisar o livro.",
+   "en": "Arrows, brackets and handwritten reminders for studying and close reading."
+  },
+  "tags": {
+   "pt": [
+    "estudo",
+    "preto e branco"
+   ],
+   "en": [
+    "study",
+    "black and white"
+   ]
+  }
+ },
+ {
+  "id": "paws-and-claws",
+  "name": "Paws & Claws",
+  "author": "OpenMoji",
+  "license": "CC BY-SA 4.0 (adapted: white outline)",
+  "link": "https://openmoji.org",
+  "bytes": 2936627,
+  "sha256": "6e9527fdbf67104dd60b102f2639e4a2c8ba5a88ec44acce3770a56a5d4c3b79",
+  "stickers": [
+   {
+    "img": "wolf.webp",
+    "name": {
+     "en": "wolf",
+     "pt": "lobo"
+    }
+   },
+   {
+    "img": "bee.webp",
+    "name": {
+     "en": "bee",
+     "pt": "abelha"
+    }
+   },
+   {
+    "img": "dragon.webp",
+    "name": {
+     "en": "dragon",
+     "pt": "dragão"
+    }
+   },
+   {
+    "img": "dragon-face.webp",
+    "name": {
+     "en": "dragon face",
+     "pt": "cara de dragão"
+    }
+   },
+   {
+    "img": "dog-face.webp",
+    "name": {
+     "en": "dog face",
+     "pt": "cara de cachorro"
+    }
+   },
+   {
+    "img": "dog.webp",
+    "name": {
+     "en": "dog",
+     "pt": "cachorro"
+    }
+   },
+   {
+    "img": "poodle.webp",
+    "name": {
+     "en": "poodle",
+     "pt": "poodle"
+    }
+   },
+   {
+    "img": "paws.webp",
+    "name": {
+     "en": "paws",
+     "pt": "patinhas"
+    }
+   },
+   {
+    "img": "cat-face.webp",
+    "name": {
+     "en": "cat face",
+     "pt": "cara de gato"
+    }
+   },
+   {
+    "img": "cat.webp",
+    "name": {
+     "en": "cat",
+     "pt": "gato"
+    }
+   },
+   {
+    "img": "black-cat.webp",
+    "name": {
+     "en": "black cat",
+     "pt": "gato preto"
+    }
+   },
+   {
+    "img": "cat-happy.webp",
+    "name": {
+     "en": "cat happy",
+     "pt": "gato feliz"
+    }
+   },
+   {
+    "img": "cat-laughing.webp",
+    "name": {
+     "en": "cat laughing",
+     "pt": "gato chorando de rir"
+    }
+   },
+   {
+    "img": "cat-in-love.webp",
+    "name": {
+     "en": "cat in love",
+     "pt": "gato apaixonado"
+    }
+   },
+   {
+    "img": "cat-kiss.webp",
+    "name": {
+     "en": "cat kiss",
+     "pt": "gato mandando beijo"
+    }
+   },
+   {
+    "img": "cat-smirk.webp",
+    "name": {
+     "en": "cat smirk",
+     "pt": "gato irônico"
+    }
+   },
+   {
+    "img": "cat-shocked.webp",
+    "name": {
+     "en": "cat shocked",
+     "pt": "gato chocado"
+    }
+   },
+   {
+    "img": "cat-crying.webp",
+    "name": {
+     "en": "cat crying",
+     "pt": "gato chorando"
+    }
+   },
+   {
+    "img": "cat-grumpy.webp",
+    "name": {
+     "en": "cat grumpy",
+     "pt": "gato emburrado"
+    }
+   },
+   {
+    "img": "fox.webp",
+    "name": {
+     "en": "fox",
+     "pt": "raposa"
+    }
+   },
+   {
+    "img": "owl.webp",
+    "name": {
+     "en": "owl",
+     "pt": "coruja"
+    }
+   },
+   {
+    "img": "raven.webp",
+    "name": {
+     "en": "raven",
+     "pt": "corvo"
+    }
+   },
+   {
+    "img": "bat.webp",
+    "name": {
+     "en": "bat",
+     "pt": "morcego"
+    }
+   },
+   {
+    "img": "unicorn.webp",
+    "name": {
+     "en": "unicorn",
+     "pt": "unicórnio"
+    }
+   },
+   {
+    "img": "horse.webp",
+    "name": {
+     "en": "horse",
+     "pt": "cavalo"
+    }
+   },
+   {
+    "img": "bear.webp",
+    "name": {
+     "en": "bear",
+     "pt": "urso"
+    }
+   },
+   {
+    "img": "panda.webp",
+    "name": {
+     "en": "panda",
+     "pt": "panda"
+    }
+   },
+   {
+    "img": "tiger.webp",
+    "name": {
+     "en": "tiger",
+     "pt": "tigre"
+    }
+   },
+   {
+    "img": "rabbit.webp",
+    "name": {
+     "en": "rabbit",
+     "pt": "coelho"
+    }
+   },
+   {
+    "img": "mouse.webp",
+    "name": {
+     "en": "mouse",
+     "pt": "ratinho"
+    }
+   },
+   {
+    "img": "otter.webp",
+    "name": {
+     "en": "otter",
+     "pt": "lontra"
+    }
+   },
+   {
+    "img": "sloth.webp",
+    "name": {
+     "en": "sloth",
+     "pt": "preguiça"
+    }
+   },
+   {
+    "img": "penguin.webp",
+    "name": {
+     "en": "penguin",
+     "pt": "pinguim"
+    }
+   },
+   {
+    "img": "frog.webp",
+    "name": {
+     "en": "frog",
+     "pt": "sapo"
+    }
+   },
+   {
+    "img": "turtle.webp",
+    "name": {
+     "en": "turtle",
+     "pt": "tartaruga"
+    }
+   },
+   {
+    "img": "snail.webp",
+    "name": {
+     "en": "snail",
+     "pt": "caracol"
+    }
+   },
+   {
+    "img": "see-no-evil.webp",
+    "name": {
+     "en": "see no evil",
+     "pt": "macaco não vê"
+    }
+   },
+   {
+    "img": "hear-no-evil.webp",
+    "name": {
+     "en": "hear no evil",
+     "pt": "macaco não ouve"
+    }
+   },
+   {
+    "img": "speak-no-evil.webp",
+    "name": {
+     "en": "speak no evil",
+     "pt": "macaco não fala"
+    }
+   },
+   {
+    "img": "ghost.webp",
+    "name": {
+     "en": "ghost",
+     "pt": "fantasma"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Gatos cheios de expressão e muitos outros bichos, da coruja ao bicho-preguiça.",
+   "en": "Cats with a lot to say and many other animals, from owls to sloths."
+  },
+  "tags": {
+   "pt": [
+    "animais",
+    "emoções",
+    "colorido"
+   ],
+   "en": [
+    "animals",
+    "feelings",
+    "color"
+   ]
+  }
+ },
+ {
+  "id": "pen-scribbles",
+  "name": "Pen Scribbles",
+  "author": "Khushmeen Sidhu",
+  "license": "CC0 1.0 (adapted: white fill and outline)",
+  "link": "https://github.com/theJian/doodle-icons",
+  "bytes": 1874993,
+  "sha256": "233cc82767882840a249a5ca4af3f8fbe21d7902266d741f18510162ab645c5b",
+  "stickers": [
+   {
+    "img": "heart-eyes.webp",
+    "name": {
+     "en": "heart eyes",
+     "pt": "apaixonado"
+    }
+   },
+   {
+    "img": "laugh.webp",
+    "name": {
+     "en": "laugh",
+     "pt": "risada"
+    }
+   },
+   {
+    "img": "laughing-hard.webp",
+    "name": {
+     "en": "laughing hard",
+     "pt": "rindo muito"
+    }
+   },
+   {
+    "img": "smile.webp",
+    "name": {
+     "en": "smile",
+     "pt": "sorriso"
+    }
+   },
+   {
+    "img": "wink.webp",
+    "name": {
+     "en": "wink",
+     "pt": "piscadinha"
+    }
+   },
+   {
+    "img": "cool.webp",
+    "name": {
+     "en": "cool",
+     "pt": "estiloso"
+    }
+   },
+   {
+    "img": "surprised.webp",
+    "name": {
+     "en": "surprised",
+     "pt": "surpreso"
+    }
+   },
+   {
+    "img": "shocked.webp",
+    "name": {
+     "en": "shocked",
+     "pt": "chocado"
+    }
+   },
+   {
+    "img": "confused.webp",
+    "name": {
+     "en": "confused",
+     "pt": "confuso"
+    }
+   },
+   {
+    "img": "worried.webp",
+    "name": {
+     "en": "worried",
+     "pt": "preocupado"
+    }
+   },
+   {
+    "img": "sad.webp",
+    "name": {
+     "en": "sad",
+     "pt": "triste"
+    }
+   },
+   {
+    "img": "crying.webp",
+    "name": {
+     "en": "crying",
+     "pt": "chorando"
+    }
+   },
+   {
+    "img": "heart.webp",
+    "name": {
+     "en": "heart",
+     "pt": "coração"
+    }
+   },
+   {
+    "img": "heartbeat.webp",
+    "name": {
+     "en": "heartbeat",
+     "pt": "coração batendo"
+    }
+   },
+   {
+    "img": "star.webp",
+    "name": {
+     "en": "star",
+     "pt": "estrela"
+    }
+   },
+   {
+    "img": "fire.webp",
+    "name": {
+     "en": "fire",
+     "pt": "fogo"
+    }
+   },
+   {
+    "img": "lightning.webp",
+    "name": {
+     "en": "lightning",
+     "pt": "raio"
+    }
+   },
+   {
+    "img": "idea.webp",
+    "name": {
+     "en": "idea",
+     "pt": "ideia"
+    }
+   },
+   {
+    "img": "question.webp",
+    "name": {
+     "en": "question",
+     "pt": "pergunta"
+    }
+   },
+   {
+    "img": "attention.webp",
+    "name": {
+     "en": "attention",
+     "pt": "atenção"
+    }
+   },
+   {
+    "img": "clue.webp",
+    "name": {
+     "en": "clue",
+     "pt": "pista"
+    }
+   },
+   {
+    "img": "puzzle.webp",
+    "name": {
+     "en": "puzzle",
+     "pt": "quebra-cabeça"
+    }
+   },
+   {
+    "img": "magic.webp",
+    "name": {
+     "en": "magic",
+     "pt": "magia"
+    }
+   },
+   {
+    "img": "crown.webp",
+    "name": {
+     "en": "crown",
+     "pt": "coroa"
+    }
+   },
+   {
+    "img": "key.webp",
+    "name": {
+     "en": "key",
+     "pt": "chave"
+    }
+   },
+   {
+    "img": "thumbs-up.webp",
+    "name": {
+     "en": "thumbs up",
+     "pt": "gostei"
+    }
+   },
+   {
+    "img": "thumbs-down.webp",
+    "name": {
+     "en": "thumbs down",
+     "pt": "não gostei"
+    }
+   },
+   {
+    "img": "clap.webp",
+    "name": {
+     "en": "clap",
+     "pt": "palmas"
+    }
+   },
+   {
+    "img": "music.webp",
+    "name": {
+     "en": "music",
+     "pt": "música"
+    }
+   },
+   {
+    "img": "letter.webp",
+    "name": {
+     "en": "letter",
+     "pt": "carta"
+    }
+   },
+   {
+    "img": "coffee.webp",
+    "name": {
+     "en": "coffee",
+     "pt": "café"
+    }
+   },
+   {
+    "img": "cookie.webp",
+    "name": {
+     "en": "cookie",
+     "pt": "biscoito"
+    }
+   },
+   {
+    "img": "night.webp",
+    "name": {
+     "en": "night",
+     "pt": "noite"
+    }
+   },
+   {
+    "img": "storm.webp",
+    "name": {
+     "en": "storm",
+     "pt": "tempestade"
+    }
+   },
+   {
+    "img": "arrow.webp",
+    "name": {
+     "en": "arrow",
+     "pt": "seta"
+    }
+   },
+   {
+    "img": "trophy.webp",
+    "name": {
+     "en": "trophy",
+     "pt": "troféu"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Rabiscos simples de caneta: carinhas, corações, estrelas e sinais para a margem.",
+   "en": "Simple pen scribbles: faces, hearts, stars and signs for the margin."
+  },
+  "tags": {
+   "pt": [
+    "rabiscos",
+    "emoções",
+    "preto e branco"
+   ],
+   "en": [
+    "doodles",
+    "feelings",
+    "black and white"
+   ]
+  }
+ },
+ {
+  "id": "silly-doodles",
+  "name": "Silly Doodles",
+  "author": "Maria Letta",
+  "license": "CC BY-SA 4.0 (adapted: white outline)",
+  "link": "https://github.com/MariaLetta/mega-doodles-pack",
+  "bytes": 3569462,
+  "sha256": "6bffe28aac26a45b79f6c4647233a8901fd1161ec4ff4e74b3aa42a566dfa29d",
+  "stickers": [
+   {
+    "img": "reader-cat.webp",
+    "name": {
+     "en": "reader cat",
+     "pt": "gato leitor"
+    }
+   },
+   {
+    "img": "belly-laugh.webp",
+    "name": {
+     "en": "belly laugh",
+     "pt": "gato de boia"
+    }
+   },
+   {
+    "img": "sleepy-cat.webp",
+    "name": {
+     "en": "sleepy cat",
+     "pt": "gato dormindo"
+    }
+   },
+   {
+    "img": "stretching-cat.webp",
+    "name": {
+     "en": "stretching cat",
+     "pt": "gato se esticando"
+    }
+   },
+   {
+    "img": "upside-down-cat.webp",
+    "name": {
+     "en": "upside down cat",
+     "pt": "gato de ponta-cabeça"
+    }
+   },
+   {
+    "img": "puppy.webp",
+    "name": {
+     "en": "puppy",
+     "pt": "cachorrinho"
+    }
+   },
+   {
+    "img": "good-dog.webp",
+    "name": {
+     "en": "good dog",
+     "pt": "cachorro"
+    }
+   },
+   {
+    "img": "happy-fox.webp",
+    "name": {
+     "en": "happy fox",
+     "pt": "raposa feliz"
+    }
+   },
+   {
+    "img": "calm-fox.webp",
+    "name": {
+     "en": "calm fox",
+     "pt": "raposa calma"
+    }
+   },
+   {
+    "img": "surprised-chick.webp",
+    "name": {
+     "en": "surprised chick",
+     "pt": "pintinho surpreso"
+    }
+   },
+   {
+    "img": "grinning-bear.webp",
+    "name": {
+     "en": "grinning bear",
+     "pt": "urso sorrindo"
+    }
+   },
+   {
+    "img": "yelling-bear.webp",
+    "name": {
+     "en": "yelling bear",
+     "pt": "urso gritando"
+    }
+   },
+   {
+    "img": "cozy-bear.webp",
+    "name": {
+     "en": "cozy bear",
+     "pt": "urso tranquilo"
+    }
+   },
+   {
+    "img": "shy.webp",
+    "name": {
+     "en": "shy",
+     "pt": "com vergonha"
+    }
+   },
+   {
+    "img": "little-dragon.webp",
+    "name": {
+     "en": "little dragon",
+     "pt": "dragãozinho"
+    }
+   },
+   {
+    "img": "dino.webp",
+    "name": {
+     "en": "dino",
+     "pt": "dinossauro"
+    }
+   },
+   {
+    "img": "raccoon.webp",
+    "name": {
+     "en": "raccoon",
+     "pt": "guaxinim"
+    }
+   },
+   {
+    "img": "hedgehog.webp",
+    "name": {
+     "en": "hedgehog",
+     "pt": "ouriço"
+    }
+   },
+   {
+    "img": "frog.webp",
+    "name": {
+     "en": "frog",
+     "pt": "sapo"
+    }
+   },
+   {
+    "img": "narwhal.webp",
+    "name": {
+     "en": "narwhal",
+     "pt": "narval"
+    }
+   },
+   {
+    "img": "shocked-ghost.webp",
+    "name": {
+     "en": "shocked ghost",
+     "pt": "fantasma chocado"
+    }
+   },
+   {
+    "img": "friendly-ghost.webp",
+    "name": {
+     "en": "friendly ghost",
+     "pt": "fantasma amigo"
+    }
+   },
+   {
+    "img": "yelling-monster.webp",
+    "name": {
+     "en": "yelling monster",
+     "pt": "monstrinho gritando"
+    }
+   },
+   {
+    "img": "silly-monster.webp",
+    "name": {
+     "en": "silly monster",
+     "pt": "monstrinho de língua para fora"
+    }
+   },
+   {
+    "img": "yeti.webp",
+    "name": {
+     "en": "yeti",
+     "pt": "yeti"
+    }
+   },
+   {
+    "img": "laughing.webp",
+    "name": {
+     "en": "laughing",
+     "pt": "rindo"
+    }
+   },
+   {
+    "img": "flying-smile.webp",
+    "name": {
+     "en": "flying smile",
+     "pt": "sorriso voando"
+    }
+   },
+   {
+    "img": "smiling-cloud.webp",
+    "name": {
+     "en": "smiling cloud",
+     "pt": "nuvem sorrindo"
+    }
+   },
+   {
+    "img": "storm.webp",
+    "name": {
+     "en": "storm",
+     "pt": "tempestade"
+    }
+   },
+   {
+    "img": "sunny.webp",
+    "name": {
+     "en": "sunny",
+     "pt": "sol"
+    }
+   },
+   {
+    "img": "heart.webp",
+    "name": {
+     "en": "heart",
+     "pt": "coração"
+    }
+   },
+   {
+    "img": "star.webp",
+    "name": {
+     "en": "star",
+     "pt": "estrela cadente"
+    }
+   },
+   {
+    "img": "fire.webp",
+    "name": {
+     "en": "fire",
+     "pt": "fogueira"
+    }
+   },
+   {
+    "img": "coffee.webp",
+    "name": {
+     "en": "coffee",
+     "pt": "café"
+    }
+   },
+   {
+    "img": "tea.webp",
+    "name": {
+     "en": "tea",
+     "pt": "chá"
+    }
+   },
+   {
+    "img": "book.webp",
+    "name": {
+     "en": "book",
+     "pt": "livro"
+    }
+   },
+   {
+    "img": "mushroom.webp",
+    "name": {
+     "en": "mushroom",
+     "pt": "cogumelo"
+    }
+   },
+   {
+    "img": "skull.webp",
+    "name": {
+     "en": "skull",
+     "pt": "caveira"
+    }
+   },
+   {
+    "img": "big-laugh.webp",
+    "name": {
+     "en": "big laugh",
+     "pt": "boca aberta"
+    }
+   },
+   {
+    "img": "tongue-out.webp",
+    "name": {
+     "en": "tongue out",
+     "pt": "língua para fora"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Bichos e monstrinhos engraçados, feitos à mão e cheios de cor.",
+   "en": "Funny hand-drawn animals and little monsters, full of color."
+  },
+  "tags": {
+   "pt": [
+    "engraçado",
+    "animais",
+    "rabiscos",
+    "colorido"
+   ],
+   "en": [
+    "funny",
+    "animals",
+    "doodles",
+    "color"
+   ]
+  }
+ },
+ {
+  "id": "swoon",
+  "name": "Swoon",
+  "author": "OpenMoji, Maria Letta",
+  "license": "CC BY-SA 4.0 (adapted: white outline, balloons with words). Font: Caveat Brush, OFL 1.1",
+  "link": "https://openmoji.org",
+  "bytes": 2659580,
+  "sha256": "9068d78a6552265068ef518b028e1f40e6a79bbf49774201a997392054e16309",
+  "stickers": [
+   {
+    "img": "heart-on-fire.webp",
+    "name": {
+     "en": "heart on fire",
+     "pt": "coração em chamas"
+    }
+   },
+   {
+    "img": "struck-by-love.webp",
+    "name": {
+     "en": "struck by love",
+     "pt": "flechada"
+    }
+   },
+   {
+    "img": "beating-heart.webp",
+    "name": {
+     "en": "beating heart",
+     "pt": "coração batendo"
+    }
+   },
+   {
+    "img": "falling-in-love.webp",
+    "name": {
+     "en": "falling in love",
+     "pt": "se apaixonando"
+    }
+   },
+   {
+    "img": "sparkling-heart.webp",
+    "name": {
+     "en": "sparkling heart",
+     "pt": "coração brilhando"
+    }
+   },
+   {
+    "img": "circling-hearts.webp",
+    "name": {
+     "en": "circling hearts",
+     "pt": "corações girando"
+    }
+   },
+   {
+    "img": "two-hearts.webp",
+    "name": {
+     "en": "two hearts",
+     "pt": "dois corações"
+    }
+   },
+   {
+    "img": "mending-heart.webp",
+    "name": {
+     "en": "mending heart",
+     "pt": "coração se curando"
+    }
+   },
+   {
+    "img": "broken-heart.webp",
+    "name": {
+     "en": "broken heart",
+     "pt": "coração partido"
+    }
+   },
+   {
+    "img": "heart-hands.webp",
+    "name": {
+     "en": "heart hands",
+     "pt": "coração com as mãos"
+    }
+   },
+   {
+    "img": "kiss.webp",
+    "name": {
+     "en": "kiss",
+     "pt": "beijo"
+    }
+   },
+   {
+    "img": "love-letter.webp",
+    "name": {
+     "en": "love letter",
+     "pt": "carta de amor"
+    }
+   },
+   {
+    "img": "gift-of-love.webp",
+    "name": {
+     "en": "gift of love",
+     "pt": "coração de presente"
+    }
+   },
+   {
+    "img": "butterfly.webp",
+    "name": {
+     "en": "butterfly",
+     "pt": "borboleta"
+    }
+   },
+   {
+    "img": "bouquet.webp",
+    "name": {
+     "en": "bouquet",
+     "pt": "buquê"
+    }
+   },
+   {
+    "img": "rose.webp",
+    "name": {
+     "en": "rose",
+     "pt": "rosa"
+    }
+   },
+   {
+    "img": "wilted-rose.webp",
+    "name": {
+     "en": "wilted rose",
+     "pt": "rosa murcha"
+    }
+   },
+   {
+    "img": "ring.webp",
+    "name": {
+     "en": "ring",
+     "pt": "aliança"
+    }
+   },
+   {
+    "img": "wedding.webp",
+    "name": {
+     "en": "wedding",
+     "pt": "casamento"
+    }
+   },
+   {
+    "img": "toast.webp",
+    "name": {
+     "en": "toast",
+     "pt": "brinde"
+    }
+   },
+   {
+    "img": "chocolate.webp",
+    "name": {
+     "en": "chocolate",
+     "pt": "chocolate"
+    }
+   },
+   {
+    "img": "spicy.webp",
+    "name": {
+     "en": "spicy",
+     "pt": "picante"
+    }
+   },
+   {
+    "img": "slow-burn.webp",
+    "name": {
+     "en": "slow burn",
+     "pt": "romance que demora a acontecer"
+    }
+   },
+   {
+    "img": "enemies-to-lovers.webp",
+    "name": {
+     "en": "enemies to lovers",
+     "pt": "de inimigos a amantes"
+    }
+   },
+   {
+    "img": "friends-to-lovers.webp",
+    "name": {
+     "en": "friends to lovers",
+     "pt": "de amigos a amantes"
+    }
+   },
+   {
+    "img": "fake-dating.webp",
+    "name": {
+     "en": "fake dating",
+     "pt": "namoro de mentira"
+    }
+   },
+   {
+    "img": "only-one-bed.webp",
+    "name": {
+     "en": "only one bed",
+     "pt": "só tem uma cama!"
+    }
+   },
+   {
+    "img": "second-chance.webp",
+    "name": {
+     "en": "second chance",
+     "pt": "segunda chance"
+    }
+   },
+   {
+    "img": "forbidden-love.webp",
+    "name": {
+     "en": "forbidden love",
+     "pt": "amor proibido"
+    }
+   },
+   {
+    "img": "grumpy-sunshine.webp",
+    "name": {
+     "en": "grumpy sunshine",
+     "pt": "um rabugento, outro radiante"
+    }
+   },
+   {
+    "img": "soulmates.webp",
+    "name": {
+     "en": "soulmates",
+     "pt": "almas gêmeas"
+    }
+   },
+   {
+    "img": "swoon.webp",
+    "name": {
+     "en": "swoon",
+     "pt": "suspiros!"
+    }
+   },
+   {
+    "img": "my-heart.webp",
+    "name": {
+     "en": "my heart",
+     "pt": "meu coração!"
+    }
+   },
+   {
+    "img": "butterflies.webp",
+    "name": {
+     "en": "butterflies",
+     "pt": "frio na barriga"
+    }
+   },
+   {
+    "img": "i-ship-it.webp",
+    "name": {
+     "en": "i ship it",
+     "pt": "eu shippo!"
+    }
+   },
+   {
+    "img": "kiss-already.webp",
+    "name": {
+     "en": "kiss already",
+     "pt": "beija de uma vez!"
+    }
+   },
+   {
+    "img": "book-crush.webp",
+    "name": {
+     "en": "book crush",
+     "pt": "crush literário"
+    }
+   },
+   {
+    "img": "green-flag.webp",
+    "name": {
+     "en": "green flag",
+     "pt": "bom sinal!"
+    }
+   },
+   {
+    "img": "red-flag.webp",
+    "name": {
+     "en": "red flag",
+     "pt": "mau sinal!"
+    }
+   },
+   {
+    "img": "happily-ever-after.webp",
+    "name": {
+     "en": "happily ever after",
+     "pt": "felizes para sempre"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Corações, flores e balões em inglês para os romances, de “Slow burn” a “Only one bed!”.",
+   "en": "Hearts, flowers and balloons for romance, from “Slow burn” to “Only one bed!”."
+  },
+  "tags": {
+   "pt": [
+    "romance",
+    "balões",
+    "colorido"
+   ],
+   "en": [
+    "romance",
+    "balloons",
+    "color"
+   ]
+  }
+ },
+ {
+  "id": "whodunit",
+  "name": "Whodunit",
+  "author": "Game-icons.net",
+  "license": "CC BY 3.0, Lorc, Delapouite & contributors (adapted: white fill and outline)",
+  "link": "https://game-icons.net",
+  "bytes": 1967935,
+  "sha256": "92dfc5380503162e2afaff2b3188953faa964f45e02e6a2d9257f83d8c347cb8",
+  "stickers": [
+   {
+    "img": "detective.webp",
+    "name": {
+     "en": "detective",
+     "pt": "detetive"
+    }
+   },
+   {
+    "img": "spy.webp",
+    "name": {
+     "en": "spy",
+     "pt": "espião"
+    }
+   },
+   {
+    "img": "clue.webp",
+    "name": {
+     "en": "clue",
+     "pt": "pista"
+    }
+   },
+   {
+    "img": "fingerprint.webp",
+    "name": {
+     "en": "fingerprint",
+     "pt": "impressão digital"
+    }
+   },
+   {
+    "img": "footprint.webp",
+    "name": {
+     "en": "footprint",
+     "pt": "pegada"
+    }
+   },
+   {
+    "img": "suspicious.webp",
+    "name": {
+     "en": "suspicious",
+     "pt": "quem será?"
+    }
+   },
+   {
+    "img": "question.webp",
+    "name": {
+     "en": "question",
+     "pt": "pergunta"
+    }
+   },
+   {
+    "img": "plot-twist.webp",
+    "name": {
+     "en": "plot twist",
+     "pt": "reviravolta"
+    }
+   },
+   {
+    "img": "thinking.webp",
+    "name": {
+     "en": "thinking",
+     "pt": "pensando"
+    }
+   },
+   {
+    "img": "watching.webp",
+    "name": {
+     "en": "watching",
+     "pt": "de olho"
+    }
+   },
+   {
+    "img": "binoculars.webp",
+    "name": {
+     "en": "binoculars",
+     "pt": "binóculo"
+    }
+   },
+   {
+    "img": "spyglass.webp",
+    "name": {
+     "en": "spyglass",
+     "pt": "luneta"
+    }
+   },
+   {
+    "img": "puzzle-piece.webp",
+    "name": {
+     "en": "puzzle piece",
+     "pt": "peça que faltava"
+    }
+   },
+   {
+    "img": "puzzle.webp",
+    "name": {
+     "en": "puzzle",
+     "pt": "quebra-cabeça"
+    }
+   },
+   {
+    "img": "maze.webp",
+    "name": {
+     "en": "maze",
+     "pt": "labirinto"
+    }
+   },
+   {
+    "img": "old-key.webp",
+    "name": {
+     "en": "old key",
+     "pt": "chave antiga"
+    }
+   },
+   {
+    "img": "keys.webp",
+    "name": {
+     "en": "keys",
+     "pt": "molho de chaves"
+    }
+   },
+   {
+    "img": "door.webp",
+    "name": {
+     "en": "door",
+     "pt": "porta fechada"
+    }
+   },
+   {
+    "img": "secret-door.webp",
+    "name": {
+     "en": "secret door",
+     "pt": "porta secreta"
+    }
+   },
+   {
+    "img": "way-out.webp",
+    "name": {
+     "en": "way out",
+     "pt": "saída"
+    }
+   },
+   {
+    "img": "locked-chest.webp",
+    "name": {
+     "en": "locked chest",
+     "pt": "baú trancado"
+    }
+   },
+   {
+    "img": "secret-book.webp",
+    "name": {
+     "en": "secret book",
+     "pt": "livro secreto"
+    }
+   },
+   {
+    "img": "notebook.webp",
+    "name": {
+     "en": "notebook",
+     "pt": "caderno de pistas"
+    }
+   },
+   {
+    "img": "newspaper.webp",
+    "name": {
+     "en": "newspaper",
+     "pt": "jornal"
+    }
+   },
+   {
+    "img": "letter.webp",
+    "name": {
+     "en": "letter",
+     "pt": "carta"
+    }
+   },
+   {
+    "img": "sealed.webp",
+    "name": {
+     "en": "sealed",
+     "pt": "carta lacrada"
+    }
+   },
+   {
+    "img": "old-scroll.webp",
+    "name": {
+     "en": "old scroll",
+     "pt": "pergaminho"
+    }
+   },
+   {
+    "img": "candle.webp",
+    "name": {
+     "en": "candle",
+     "pt": "vela"
+    }
+   },
+   {
+    "img": "lantern.webp",
+    "name": {
+     "en": "lantern",
+     "pt": "lampião"
+    }
+   },
+   {
+    "img": "pocket-watch.webp",
+    "name": {
+     "en": "pocket watch",
+     "pt": "relógio de bolso"
+    }
+   },
+   {
+    "img": "hourglass.webp",
+    "name": {
+     "en": "hourglass",
+     "pt": "ampulheta"
+    }
+   },
+   {
+    "img": "hat.webp",
+    "name": {
+     "en": "hat",
+     "pt": "chapéu"
+    }
+   },
+   {
+    "img": "mask.webp",
+    "name": {
+     "en": "mask",
+     "pt": "máscara"
+    }
+   },
+   {
+    "img": "two-faces.webp",
+    "name": {
+     "en": "two faces",
+     "pt": "duas caras"
+    }
+   },
+   {
+    "img": "poison.webp",
+    "name": {
+     "en": "poison",
+     "pt": "veneno"
+    }
+   },
+   {
+    "img": "handcuffs.webp",
+    "name": {
+     "en": "handcuffs",
+     "pt": "algemas"
+    }
+   },
+   {
+    "img": "photo.webp",
+    "name": {
+     "en": "photo",
+     "pt": "foto"
+    }
+   },
+   {
+    "img": "train.webp",
+    "name": {
+     "en": "train",
+     "pt": "trem a vapor"
+    }
+   },
+   {
+    "img": "black-cat.webp",
+    "name": {
+     "en": "black cat",
+     "pt": "gato preto"
+    }
+   },
+   {
+    "img": "justice.webp",
+    "name": {
+     "en": "justice",
+     "pt": "justiça"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Pistas, chaves, disfarces e lupas para investigar junto com o detetive.",
+   "en": "Clues, keys, masks and magnifying glasses to help you solve the case."
+  },
+  "tags": {
+   "pt": [
+    "mistério",
+    "preto e branco"
+   ],
+   "en": [
+    "mystery",
+    "black and white"
+   ]
+  }
+ }
+]

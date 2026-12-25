@@ -1,0 +1,134 @@
+// A wiki: escolhe o idioma, monta o menu e mostra a página. O endereço é #/<idioma>/<página>.
+import { LANGS, GROUPS, PAGES, UI, NOTICE } from './menu.js';
+import { render } from './texto.js';
+
+const PREFS = 'konnotation.prefs.v1'; // o mesmo do criador: tema e idioma acompanham a pessoa
+const prefs = () => { try { return JSON.parse(localStorage.getItem(PREFS) || '{}') || {}; } catch { return {}; } };
+const remember = (k, v) => { try { localStorage.setItem(PREFS, JSON.stringify({ ...prefs(), [k]: v })); } catch { /* sem guardar */ } };
+
+function firstLang() {
+  const saved = prefs().wiki;
+  if (LANGS[saved]) return saved;
+  for (const l of navigator.languages || [navigator.language || 'en']) {
+    const code = l.slice(0, 2).toLowerCase();
+    if (LANGS[code]) return code;
+  }
+  return 'en';
+}
+
+const LOGO = 'M253.66,106.34a8,8,0,0,0-11.32,0L192,156.69,107.31,72l50.35-50.34a8,8,0,1,0-11.32-11.32L96,60.69A16,16,0,0,0,93.18,79.5L72,100.69a16,16,0,0,0,0,22.62L76.69,128,18.34,186.34a8,8,0,0,0,3.13,13.25l72,24A7.88,7.88,0,0,0,96,224a8,8,0,0,0,5.66-2.34L136,187.31l4.69,4.69a16,16,0,0,0,22.62,0l21.18-21.18A16,16,0,0,0,203.31,168l50.35-50.34A8,8,0,0,0,253.66,106.34ZM152,180.69,83.31,112,104,91.31,172.69,160Z';
+const line = (d) => `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+// Lucide: moon, sun, menu.
+const MOON = line('<path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>');
+const SUN = line('<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>');
+// Os lugares do site: o mesmo menu do criador (criador/js/app.js). Lucide: swatch-book, sticker, library, book-open.
+const PLACES = [
+  ['presets', '../#/', line('<path d="M11 17a4 4 0 0 1-8 0V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2Z"/><path d="M16.7 13H19a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H7"/><path d="M7 17h.01"/><path d="m11 8 2.3-2.3a2.4 2.4 0 0 1 3.404.004L18.6 7.6a2.4 2.4 0 0 1 .026 3.434L9.9 19.8"/>')],
+  ['figurinhas', '../#/figurinhas', line('<path d="M21 9a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z"/><path d="M15 3v5a1 1 0 0 0 1 1h5"/><path d="M8 13h.01"/><path d="M16 13h.01"/><path d="M10 16s.8 1 2 1c1.3 0 2-1 2-1"/>')],
+  ['biblioteca', '../#/biblioteca', line('<path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/>')],
+  ['wiki', '', line('<path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/>')],
+];
+const MENU = line('<path d="M4 12h16"/><path d="M4 6h16"/><path d="M4 18h16"/>');
+
+document.body.insertAdjacentHTML('beforeend', `
+  <header class="top">
+    <button type="button" class="iconbtn open">${MENU}</button>
+    <a class="brand"><svg class="logo" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="${LOGO}"/></svg><b>KOnnotation Suite</b></a>
+    <nav class="modes"></nav>
+    <span class="spacer"></span>
+    <button type="button" class="iconbtn theme"></button>
+    <select class="lang">${Object.entries(LANGS).map(([k, v]) => `<option value="${k}" lang="${k}">${v}</option>`).join('')}</select>
+  </header>
+  <div class="frame"><nav class="side"></nav><main tabindex="-1"></main></div>
+  <dialog class="big"><button type="button" class="closebig"></button><img alt=""></dialog>`);
+const $ = (s) => document.querySelector(s);
+const side = $('.side'), main = $('main'), pick = $('.lang'), big = $('.big'), openBtn = $('.open'), themeBtn = $('.theme');
+
+let lang = firstLang(), page = 'inicio', turn = 0;
+
+function drawTheme() {
+  const dark = document.documentElement.dataset.theme === 'dark';
+  themeBtn.innerHTML = dark ? SUN : MOON;
+  themeBtn.title = dark ? UI[lang].light : UI[lang].dark;
+  themeBtn.setAttribute('aria-label', themeBtn.title);
+}
+
+function drawFrame() {
+  const ui = UI[lang];
+  document.documentElement.lang = lang;
+  pick.value = lang;
+  pick.setAttribute('aria-label', ui.language);
+  openBtn.setAttribute('aria-label', ui.menu);
+  side.setAttribute('aria-label', ui.menu);
+  $('.brand').href = `#/${lang}/inicio`;
+  $('.modes').setAttribute('aria-label', ui.places);
+  $('.modes').innerHTML = PLACES.map(([id, href, ic]) => id === 'wiki'
+    ? `<a class="on" data-lugar="wiki" aria-current="true" href="#/${lang}/inicio">${ic}<span>Wiki</span></a>`
+    : `<a data-lugar="${id}" href="${href}">${ic}<span>${ui[id]}</span></a>`).join('');
+  $('.closebig').textContent = ui.close;
+  drawTheme();
+  side.innerHTML = GROUPS.map((g) => `<h2>${g.name[lang]}</h2><ul>${g.pages.map((p) => p.soon
+    ? `<li><span class="soon">${p.name[lang]} <small>${ui.soon}</small></span></li>`
+    : `<li><a href="#/${lang}/${p.id}"${p.id === page ? ' aria-current="page"' : ''}>${p.name[lang]}</a></li>`).join('')}</ul>`).join('');
+}
+
+async function load(l, id) {
+  const r = await fetch(`textos/${l}/${id}.md`);
+  return r.ok ? r.text() : null;
+}
+
+async function show() {
+  const [, l, id] = location.hash.split('/');
+  if (LANGS[l]) lang = l;
+  page = id || 'inicio';
+  const mine = ++turn, ui = UI[lang], p = PAGES.find((x) => x.id === page && !x.soon);
+  setMenu(false);
+  drawFrame();
+  document.title = `${p ? p.name[lang] : 'Wiki'} · KOnnotation Suite`;
+  let md = null, shown = lang;
+  if (p) {
+    md = await load(lang, page).catch(() => null);
+    if (md === null) { shown = 'en'; md = await load('en', page).catch(() => null); }
+  }
+  if (mine !== turn) return; // a pessoa já foi para outra página
+  if (md === null) { main.innerHTML = `<section><div class="words"><h1>${ui.gone}</h1><p><a href="#/${lang}/inicio">${PAGES[0].name[lang]}</a></p></div></section>`; return; }
+  const ready = PAGES.filter((x) => !x.soon), i = ready.indexOf(p);
+  const step = (x, cls, word) => x ? `<a class="${cls}" href="#/${lang}/${x.id}"><small>${word}</small>${x.name[lang]}</a>` : '<span></span>';
+  main.innerHTML = (NOTICE ? `<p class="tip soonnote">${NOTICE[lang]}</p>` : '') + (shown !== lang ? `<p class="tip">${ui.missing}</p>` : '') + render(md, shown, ui)
+    + `<div class="steps">${step(ready[i - 1], 'prev', ui.prev)}${step(ready[i + 1], 'next', ui.next)}</div><p class="assinatura"><b>dd-bug</b>.github.io</p>`;
+  window.scrollTo(0, 0);
+}
+
+function setMenu(on) {
+  document.body.classList.toggle('menu', on);
+  openBtn.setAttribute('aria-expanded', String(on));
+}
+
+openBtn.onclick = () => setMenu(!document.body.classList.contains('menu'));
+side.onclick = (e) => { if (e.target.closest('a')) setMenu(false); };
+pick.onchange = () => { remember('wiki', pick.value); location.hash = `#/${pick.value}/${page}`; };
+themeBtn.onclick = () => {
+  const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next;
+  remember('theme', next);
+  drawTheme();
+};
+main.onclick = (e) => {
+  const play = e.target.closest('.play');
+  if (play) { // a simulação só anda quando a pessoa pede, e para no mesmo botão
+    const on = play.getAttribute('aria-pressed') !== 'true', img = play.parentElement.querySelector('img');
+    img.src = on ? img.getAttribute('src').replace('.webp', '-movimento.webp') : img.getAttribute('src').replace('-movimento', '');
+    play.setAttribute('aria-pressed', String(on));
+    play.textContent = on ? UI[lang].stop : UI[lang].play;
+    return;
+  }
+  const z = e.target.closest('.zoom');
+  if (!z) return;
+  const img = z.querySelector('img');
+  big.querySelector('img').src = img.src;
+  big.querySelector('img').alt = img.alt;
+  big.showModal();
+};
+big.onclick = () => big.close();
+window.addEventListener('hashchange', show);
+show();
