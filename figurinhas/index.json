@@ -1255,6 +1255,181 @@
   }
  },
  {
+  "id": "carrot-the-cat",
+  "name": "Carrot the Cat",
+  "author": "David Revoy",
+  "license": "CC BY 4.0 (from \"Pepper&Carrot\"; adapted: cut out, darker lines, white outline)",
+  "link": "https://www.peppercarrot.com",
+  "bytes": 639997,
+  "sha256": "edf6b020b9af2eb917de0af2507b2c79a543ecd607ec2d3187f2c65a4cc34b8e",
+  "stickers": [
+   {
+    "img": "in-love.webp",
+    "name": {
+     "es": "con ojos de amor",
+     "fr": "sous le charme",
+     "it": "con gli occhi a cuore",
+     "en": "in love",
+     "pt": "apaixonado"
+    }
+   },
+   {
+    "img": "surprised.webp",
+    "name": {
+     "es": "sorprendido",
+     "fr": "surpris",
+     "it": "sorpreso",
+     "en": "surprised",
+     "pt": "surpreso"
+    }
+   },
+   {
+    "img": "thinking.webp",
+    "name": {
+     "es": "pensando",
+     "fr": "réfléchit",
+     "it": "pensa",
+     "en": "thinking",
+     "pt": "pensativo"
+    }
+   },
+   {
+    "img": "grumpy.webp",
+    "name": {
+     "es": "enfurruñado",
+     "fr": "grognon",
+     "it": "imbronciato",
+     "en": "grumpy",
+     "pt": "emburrado"
+    }
+   },
+   {
+    "img": "little-angel.webp",
+    "name": {
+     "es": "angelito",
+     "fr": "petit ange",
+     "it": "angioletto",
+     "en": "little angel",
+     "pt": "anjinho"
+    }
+   },
+   {
+    "img": "coffee-break.webp",
+    "name": {
+     "es": "pausa para el café",
+     "fr": "pause café",
+     "it": "pausa caffè",
+     "en": "coffee break",
+     "pt": "hora do café"
+    }
+   },
+   {
+    "img": "excited.webp",
+    "name": {
+     "es": "entusiasmado",
+     "fr": "enthousiaste",
+     "it": "entusiasta",
+     "en": "excited",
+     "pt": "empolgado"
+    }
+   },
+   {
+    "img": "crying.webp",
+    "name": {
+     "es": "llorando",
+     "fr": "pleure",
+     "it": "piange",
+     "en": "crying",
+     "pt": "chorando"
+    }
+   },
+   {
+    "img": "scared.webp",
+    "name": {
+     "es": "asustado",
+     "fr": "effrayé",
+     "it": "spaventato",
+     "en": "scared",
+     "pt": "assustado"
+    }
+   },
+   {
+    "img": "furious.webp",
+    "name": {
+     "es": "furioso",
+     "fr": "furieux",
+     "it": "furioso",
+     "en": "furious",
+     "pt": "furioso"
+    }
+   },
+   {
+    "img": "exhausted.webp",
+    "name": {
+     "es": "agotado",
+     "fr": "épuisé",
+     "it": "esausto",
+     "en": "exhausted",
+     "pt": "exausto"
+    }
+   },
+   {
+    "img": "dizzy.webp",
+    "name": {
+     "es": "mareado",
+     "fr": "étourdi",
+     "it": "stordito",
+     "en": "dizzy",
+     "pt": "tonto"
+    }
+   },
+   {
+    "img": "please.webp",
+    "name": {
+     "es": "por favor",
+     "fr": "s’il vous plaît",
+     "it": "per favore",
+     "en": "please",
+     "pt": "por favor"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Carrot, um gatinho feito a lápis que sente tudo com você: se apaixona, se assusta, chora e para para um café.",
+   "en": "Carrot, a pencil-drawn cat who feels it all with you: falls in love, gets scared, cries and stops for coffee.",
+   "es": "Carrot, un gatito dibujado a lápiz que lo siente todo contigo: se enamora, se asusta, llora y para a tomar un café.",
+   "fr": "Carrot, un petit chat dessiné au crayon qui ressent tout avec vous : il tombe amoureux, prend peur, pleure et s’offre un café.",
+   "it": "Carrot, un gattino disegnato a matita che sente tutto con te: si innamora, si spaventa, piange e si ferma per un caffè."
+  },
+  "tags": {
+   "pt": [
+    "animais",
+    "emoções",
+    "preto e branco"
+   ],
+   "en": [
+    "animals",
+    "feelings",
+    "black and white"
+   ],
+   "es": [
+    "animales",
+    "emociones",
+    "blanco y negro"
+   ],
+   "fr": [
+    "animaux",
+    "émotions",
+    "noir et blanc"
+   ],
+   "it": [
+    "animali",
+    "emozioni",
+    "bianco e nero"
+   ]
+  }
+ },
+ {
   "id": "cozy-reading-nook",
   "name": "Cozy Reading Nook",
   "author": "Microsoft (Fluent Emoji)",

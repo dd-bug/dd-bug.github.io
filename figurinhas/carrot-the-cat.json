@@ -1,0 +1,36 @@
+{
+ "description": {
+  "pt": "Carrot, um gatinho feito a lápis que sente tudo com você: se apaixona, se assusta, chora e para para um café.",
+  "en": "Carrot, a pencil-drawn cat who feels it all with you: falls in love, gets scared, cries and stops for coffee.",
+  "es": "Carrot, un gatito dibujado a lápiz que lo siente todo contigo: se enamora, se asusta, llora y para a tomar un café.",
+  "fr": "Carrot, un petit chat dessiné au crayon qui ressent tout avec vous : il tombe amoureux, prend peur, pleure et s’offre un café.",
+  "it": "Carrot, un gattino disegnato a matita che sente tutto con te: si innamora, si spaventa, piange e si ferma per un caffè."
+ },
+ "tags": {
+  "pt": [
+   "animais",
+   "emoções",
+   "preto e branco"
+  ],
+  "en": [
+   "animals",
+   "feelings",
+   "black and white"
+  ],
+  "es": [
+   "animales",
+   "emociones",
+   "blanco y negro"
+  ],
+  "fr": [
+   "animaux",
+   "émotions",
+   "noir et blanc"
+  ],
+  "it": [
+   "animali",
+   "emozioni",
+   "bianco e nero"
+  ]
+ }
+}

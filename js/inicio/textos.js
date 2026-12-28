@@ -1,7 +1,7 @@
 // Os textos da página inicial, nos cinco idiomas. O que muda a cada versão do plugin fica em novidades.js.
 // **assim** vira marca-texto. `rotulos` são rótulos do KS special (sagaz, carinhosa e essencial), copiados do preset.
 // `lugares` são os nomes dos cartões e também os do menu das outras páginas (na wiki, estão em wiki/js/menu.js: mudou aqui, mudar lá).
-export const PACOTES = 14; // quantos pacotes a biblioteca tem (o teste confere)
+export const PACOTES = 15; // quantos pacotes a biblioteca tem (o teste confere)
 
 export const INICIO = {
   pt: {
