@@ -10,6 +10,8 @@ Creative Commons
 - Mega Doodles Pack, Maria Letta, CC BY-SA 4.0, https://github.com/MariaLetta/mega-doodles-pack
 - Game-icons.net, Lorc, Delapouite and contributors, CC BY 3.0, https://game-icons.net
 - Doodle Icons, Khushmeen Sidhu, CC0 1.0, https://khushmeen.com/icons.html
+- Owlish Emotes, Thomas Mayer (RoamingOwl), CC BY 4.0, https://roamingowl.itch.io/owlish-emotes
+  (Mibo the Owl: resized, white outline / redimensionado, com contorno branco)
 - Pepper&Carrot, David Revoy, CC BY 4.0, https://www.peppercarrot.com
   (Carrot the Cat: cut out from the sketches, darker lines, white outline /
   recortado dos esboços, com traço mais escuro e contorno branco)

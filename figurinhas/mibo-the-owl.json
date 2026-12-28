@@ -1,0 +1,36 @@
+{
+ "description": {
+  "pt": "Mibo, uma corujinha que lê com você e reage a tudo: ri, chora, desconfia e pede um abraço.",
+  "en": "Mibo, a little owl who reads along and reacts to it all: laughs, cries, gets suspicious and asks for a hug.",
+  "es": "Mibo, un pequeño búho que lee contigo y reacciona a todo: ríe, llora, sospecha y pide un abrazo.",
+  "fr": "Mibo, un petit hibou qui lit avec vous et réagit à tout : il rit, pleure, se méfie et demande un câlin.",
+  "it": "Mibo, un piccolo gufo che legge con te e reagisce a tutto: ride, piange, sospetta e chiede un abbraccio."
+ },
+ "tags": {
+  "pt": [
+   "animais",
+   "emoções",
+   "colorido"
+  ],
+  "en": [
+   "animals",
+   "feelings",
+   "color"
+  ],
+  "es": [
+   "animales",
+   "emociones",
+   "a color"
+  ],
+  "fr": [
+   "animaux",
+   "émotions",
+   "en couleur"
+  ],
+  "it": [
+   "animali",
+   "emozioni",
+   "a colori"
+  ]
+ }
+}

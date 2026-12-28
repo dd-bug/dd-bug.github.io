@@ -3605,6 +3605,451 @@
   }
  },
  {
+  "id": "mibo-the-owl",
+  "name": "Mibo the Owl",
+  "author": "Thomas Mayer (RoamingOwl)",
+  "license": "CC BY 4.0 (from \"Owlish Emotes\"; adapted: resized, white outline)",
+  "link": "https://roamingowl.itch.io/owlish-emotes",
+  "bytes": 3322063,
+  "sha256": "a4c3f1beca618df62e1dd93d8e2dae36dad0781b7538c667d1cea55f4700cae1",
+  "stickers": [
+   {
+    "img": "in-love.webp",
+    "name": {
+     "es": "con ojos de amor",
+     "fr": "sous le charme",
+     "it": "con gli occhi a cuore",
+     "en": "in love",
+     "pt": "apaixonado"
+    }
+   },
+   {
+    "img": "hugging-a-heart.webp",
+    "name": {
+     "es": "abrazando un corazón",
+     "fr": "serre un cœur",
+     "it": "abbraccia un cuore",
+     "en": "hugging a heart",
+     "pt": "abraçando o coração"
+    }
+   },
+   {
+    "img": "love-it.webp",
+    "name": {
+     "es": "me encanta",
+     "fr": "j’adore",
+     "it": "lo adoro",
+     "en": "love it",
+     "pt": "amei"
+    }
+   },
+   {
+    "img": "come-here.webp",
+    "name": {
+     "es": "ven aquí",
+     "fr": "viens là",
+     "it": "vieni qui",
+     "en": "come here",
+     "pt": "vem cá"
+    }
+   },
+   {
+    "img": "laughing.webp",
+    "name": {
+     "es": "riendo",
+     "fr": "rit",
+     "it": "ride",
+     "en": "laughing",
+     "pt": "rindo"
+    }
+   },
+   {
+    "img": "happy.webp",
+    "name": {
+     "es": "feliz",
+     "fr": "heureux",
+     "it": "felice",
+     "en": "happy",
+     "pt": "feliz"
+    }
+   },
+   {
+    "img": "content.webp",
+    "name": {
+     "es": "contento",
+     "fr": "content",
+     "it": "contento",
+     "en": "content",
+     "pt": "contente"
+    }
+   },
+   {
+    "img": "cozy.webp",
+    "name": {
+     "es": "calentito",
+     "fr": "bien au chaud",
+     "it": "al calduccio",
+     "en": "cozy",
+     "pt": "quentinho"
+    }
+   },
+   {
+    "img": "amazed.webp",
+    "name": {
+     "es": "maravillado",
+     "fr": "émerveillé",
+     "it": "meravigliato",
+     "en": "amazed",
+     "pt": "maravilhado"
+    }
+   },
+   {
+    "img": "surprised.webp",
+    "name": {
+     "es": "sorprendido",
+     "fr": "surpris",
+     "it": "sorpreso",
+     "en": "surprised",
+     "pt": "surpreso"
+    }
+   },
+   {
+    "img": "shocked.webp",
+    "name": {
+     "es": "impactado",
+     "fr": "choqué",
+     "it": "scioccato",
+     "en": "shocked",
+     "pt": "chocado"
+    }
+   },
+   {
+    "img": "panicking.webp",
+    "name": {
+     "es": "en pánico",
+     "fr": "en panique",
+     "it": "in panico",
+     "en": "panicking",
+     "pt": "em pânico"
+    }
+   },
+   {
+    "img": "embarrassed.webp",
+    "name": {
+     "es": "avergonzado",
+     "fr": "gêné",
+     "it": "imbarazzato",
+     "en": "embarrassed",
+     "pt": "sem graça"
+    }
+   },
+   {
+    "img": "shy.webp",
+    "name": {
+     "es": "con vergüenza",
+     "fr": "timide",
+     "it": "timido",
+     "en": "shy",
+     "pt": "tímido"
+    }
+   },
+   {
+    "img": "innocent.webp",
+    "name": {
+     "es": "inocente",
+     "fr": "innocent",
+     "it": "innocente",
+     "en": "innocent",
+     "pt": "inocente"
+    }
+   },
+   {
+    "img": "angry.webp",
+    "name": {
+     "es": "enfadado",
+     "fr": "en colère",
+     "it": "arrabbiato",
+     "en": "angry",
+     "pt": "bravo"
+    }
+   },
+   {
+    "img": "pouting.webp",
+    "name": {
+     "es": "haciendo pucheros",
+     "fr": "fait la moue",
+     "it": "fa il broncio",
+     "en": "pouting",
+     "pt": "fazendo bico"
+    }
+   },
+   {
+    "img": "bored.webp",
+    "name": {
+     "es": "aburrido",
+     "fr": "lassé",
+     "it": "annoiato",
+     "en": "bored",
+     "pt": "entediado"
+    }
+   },
+   {
+    "img": "facepalm.webp",
+    "name": {
+     "es": "mano en la cara",
+     "fr": "main sur le visage",
+     "it": "mano in faccia",
+     "en": "facepalm",
+     "pt": "mão na cara"
+    }
+   },
+   {
+    "img": "dizzy.webp",
+    "name": {
+     "es": "mareado",
+     "fr": "étourdi",
+     "it": "stordito",
+     "en": "dizzy",
+     "pt": "tonto"
+    }
+   },
+   {
+    "img": "confused.webp",
+    "name": {
+     "es": "confundido",
+     "fr": "perplexe",
+     "it": "confuso",
+     "en": "confused",
+     "pt": "confuso"
+    }
+   },
+   {
+    "img": "puzzled.webp",
+    "name": {
+     "es": "intrigado",
+     "fr": "intrigué",
+     "it": "perplesso",
+     "en": "puzzled",
+     "pt": "intrigado"
+    }
+   },
+   {
+    "img": "teary.webp",
+    "name": {
+     "es": "con una lágrima",
+     "fr": "la larme à l’œil",
+     "it": "con una lacrima",
+     "en": "teary",
+     "pt": "com uma lágrima"
+    }
+   },
+   {
+    "img": "crying.webp",
+    "name": {
+     "es": "llorando",
+     "fr": "pleure",
+     "it": "piange",
+     "en": "crying",
+     "pt": "chorando"
+    }
+   },
+   {
+    "img": "pleading.webp",
+    "name": {
+     "es": "ojos suplicantes",
+     "fr": "yeux suppliants",
+     "it": "occhi supplicanti",
+     "en": "pleading",
+     "pt": "implorando"
+    }
+   },
+   {
+    "img": "sad.webp",
+    "name": {
+     "es": "triste",
+     "fr": "triste",
+     "it": "triste",
+     "en": "sad",
+     "pt": "triste"
+    }
+   },
+   {
+    "img": "need-a-hug.webp",
+    "name": {
+     "es": "quiero un abrazo",
+     "fr": "besoin d’un câlin",
+     "it": "voglio un abbraccio",
+     "en": "need a hug",
+     "pt": "quero um abraço"
+    }
+   },
+   {
+    "img": "side-eye.webp",
+    "name": {
+     "es": "mirando de reojo",
+     "fr": "regard en coin",
+     "it": "sguardo di traverso",
+     "en": "side eye",
+     "pt": "olhando de lado"
+    }
+   },
+   {
+    "img": "smirking.webp",
+    "name": {
+     "es": "sonrisita",
+     "fr": "petit sourire en coin",
+     "it": "sorrisetto",
+     "en": "smirking",
+     "pt": "sorrisinho"
+    }
+   },
+   {
+    "img": "peeking.webp",
+    "name": {
+     "es": "espiando",
+     "fr": "jette un œil",
+     "it": "sbircia",
+     "en": "peeking",
+     "pt": "espiando"
+    }
+   },
+   {
+    "img": "suspicious.webp",
+    "name": {
+     "es": "sospechoso",
+     "fr": "soupçonneux",
+     "it": "sospettoso",
+     "en": "suspicious",
+     "pt": "desconfiado"
+    }
+   },
+   {
+    "img": "reading.webp",
+    "name": {
+     "es": "leyendo",
+     "fr": "lit",
+     "it": "legge",
+     "en": "reading",
+     "pt": "lendo"
+    }
+   },
+   {
+    "img": "taking-notes.webp",
+    "name": {
+     "es": "tomando notas",
+     "fr": "prend des notes",
+     "it": "prende appunti",
+     "en": "taking notes",
+     "pt": "anotando"
+    }
+   },
+   {
+    "img": "sleeping.webp",
+    "name": {
+     "es": "durmiendo",
+     "fr": "dort",
+     "it": "dorme",
+     "en": "sleeping",
+     "pt": "dormindo"
+    }
+   },
+   {
+    "img": "need-coffee.webp",
+    "name": {
+     "es": "necesito café",
+     "fr": "besoin de café",
+     "it": "ho bisogno di caffè",
+     "en": "need coffee",
+     "pt": "preciso de café"
+    }
+   },
+   {
+    "img": "snack-time.webp",
+    "name": {
+     "es": "hora de picar algo",
+     "fr": "l’heure du goûter",
+     "it": "ora della merenda",
+     "en": "snack time",
+     "pt": "hora do lanche"
+    }
+   },
+   {
+    "img": "know-it-all.webp",
+    "name": {
+     "es": "sabelotodo",
+     "fr": "je-sais-tout",
+     "it": "sapientone",
+     "en": "know-it-all",
+     "pt": "sabichão"
+    }
+   },
+   {
+    "img": "lets-go.webp",
+    "name": {
+     "es": "vamos",
+     "fr": "c’est parti",
+     "it": "andiamo",
+     "en": "let’s go",
+     "pt": "bora"
+    }
+   },
+   {
+    "img": "hoot.webp",
+    "name": {
+     "es": "uhu",
+     "fr": "hou hou",
+     "it": "uhu",
+     "en": "hoot",
+     "pt": "uhu"
+    }
+   },
+   {
+    "img": "yes.webp",
+    "name": {
+     "es": "sí",
+     "fr": "oui",
+     "it": "sì",
+     "en": "yes",
+     "pt": "sim"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Mibo, uma corujinha que lê com você e reage a tudo: ri, chora, desconfia e pede um abraço.",
+   "en": "Mibo, a little owl who reads along and reacts to it all: laughs, cries, gets suspicious and asks for a hug.",
+   "es": "Mibo, un pequeño búho que lee contigo y reacciona a todo: ríe, llora, sospecha y pide un abrazo.",
+   "fr": "Mibo, un petit hibou qui lit avec vous et réagit à tout : il rit, pleure, se méfie et demande un câlin.",
+   "it": "Mibo, un piccolo gufo che legge con te e reagisce a tutto: ride, piange, sospetta e chiede un abbraccio."
+  },
+  "tags": {
+   "pt": [
+    "animais",
+    "emoções",
+    "colorido"
+   ],
+   "en": [
+    "animals",
+    "feelings",
+    "color"
+   ],
+   "es": [
+    "animales",
+    "emociones",
+    "a color"
+   ],
+   "fr": [
+    "animaux",
+    "émotions",
+    "en couleur"
+   ],
+   "it": [
+    "animali",
+    "emozioni",
+    "a colori"
+   ]
+  }
+ },
+ {
   "id": "paws-and-claws",
   "name": "Paws & Claws",
   "author": "OpenMoji",
