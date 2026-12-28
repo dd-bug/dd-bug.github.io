@@ -27,6 +27,9 @@ main:focus { outline: none; }
 .modes a:hover { background: var(--soft); }
 .modes a.on { background: var(--lugar); color: var(--on-cor); border-color: var(--ink); font-weight: 700; text-decoration: none; }
 .modes .ic { width: 17px; height: 17px; }
+/* os nomes são compridos: entre o computador e o celular, saem os símbolos e, depois, o menu desce uma linha */
+@media (max-width: 1300px) { .modes .ic { display: none; } .modes a { padding-left: 9px; padding-right: 9px; } }
+@media (max-width: 1180px) { :root { --topo: 104px; } .top { flex-wrap: wrap; align-content: center; row-gap: 6px; } .modes { order: 5; width: 100%; margin: 0; } }
 [data-lugar="presets"] { --lugar: var(--cor-presets); }
 [data-lugar="figurinhas"] { --lugar: var(--cor-figurinhas); }
 [data-lugar="biblioteca"] { --lugar: var(--cor-biblioteca); }
@@ -54,6 +57,7 @@ h1 + p { margin-top: 18px; }
 section { padding: 0 0 34px; }
 section + section { border-top: 1px solid var(--line); padding-top: 34px; }
 .words { max-width: 66ch; }
+.words p, .words li { overflow-wrap: anywhere; }
 .words > :last-child { margin-bottom: 0; }
 .with { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; align-items: start; }
 .words h2 { font-size: 23px; line-height: 1.3; margin: 0 0 10px; display: flex; gap: 12px; align-items: baseline; }
@@ -61,6 +65,13 @@ section + section { border-top: 1px solid var(--line); padding-top: 34px; }
 p, ul, ol { margin: 0 0 14px; }
 li { margin-bottom: 6px; }
 .tip { border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 16px; font-size: 16px; }
+/* o caminho no aparelho: o marca-texto que se toca e as opções, uma depois da outra */
+.tip.care { border: 2.5px solid var(--ink); }
+section { scroll-margin-top: calc(var(--topo) + 10px); }
+.path { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 16px; padding: 4px 0 4px 14px; border-left: 5px solid var(--cor-wiki); font-size: 16px; line-height: 1.5; }
+.path svg { flex: none; width: 22px; height: 22px; margin-top: 2px; }
+.path small { display: block; color: var(--muted); font-size: 14px; line-height: 1.3; }
+.path i { font-style: normal; color: var(--muted); }
 .soonnote { max-width: 66ch; margin-bottom: 26px; border-color: var(--ink); border-left: 7px solid var(--cor-wiki); }
 .tablebox { overflow-x: auto; margin-bottom: 14px; }
 table { border-collapse: collapse; width: 100%; font-size: 16px; }
@@ -112,10 +123,10 @@ figcaption { color: var(--muted); font-size: 14px; line-height: 1.45; margin-top
   .side li { margin: 0; }
   .side a, .soon { padding: 4px 12px; }
 }
+@media (max-width: 700px) { .modes a { flex: 1 1 0; min-width: 0; padding: 4px 3px; font-size: 13.5px; line-height: 1.2; text-align: center; white-space: normal; text-underline-offset: 3px; text-decoration-thickness: 2px; } } /* o nome em duas linhas */
 @media (max-width: 620px) {
   .top { padding: 8px 12px; column-gap: 3px; }
   .modes { gap: 2px; }
-  .modes a { flex: auto; padding-left: 6px; padding-right: 6px; }
   .modes .ic { display: none; }
   .iconbtn { padding: 7px; }
   .brand b { font-size: 14px; }

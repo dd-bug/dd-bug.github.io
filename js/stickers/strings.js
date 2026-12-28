@@ -153,7 +153,7 @@ const STR = {
     lookLines: (p) => p.n === 1 ? '1 linha' : `${p.n} linhas`,
     lookNote: 'Nos Kindles e outros aparelhos sem cor, a figurinha aparece em cinza. Se ela for larga demais para a margem, o plugin diminui.',
     namesTitle: 'Nomes',
-    namesText: 'O nome de cada figurinha vira o nome do arquivo e vai na nota, assim: [figurinha: {pack}/{name}]. É por ele que a figurinha volta quando a nota sincroniza.',
+    namesText: 'O nome de cada figurinha vira o nome do arquivo e vai na nota, assim: [sticker: {pack}/{name}]. É por ele que a figurinha volta quando a nota sincroniza.',
     namesTidy: 'O melhor: minúsculas sem acento, números e hífen, até 40 letras. A página arruma quando você sai do campo.',
     nameLabel: 'Nome de {file}',
     shownAs: 'Na tela: {name}',
@@ -164,7 +164,7 @@ const STR = {
     nameRepeat: 'Nome repetido. No aparelho, só uma das duas aparece.',
     nameIssues: (p) => p.n === 1 ? '1 nome precisa de ajuste.' : `${p.n} nomes precisam de ajuste.`,
     rename: 'Mudar o nome',
-    renameAsk: 'As notas já feitas procuram por "{name}" ([figurinha: {pack}/{name}]). Se mudar, elas não acham mais esta figurinha.\n\nPara mudar só o que aparece na tela, use o nome na tela.\n\nMudar mesmo assim?',
+    renameAsk: 'As notas já feitas procuram por "{name}" ([sticker: {pack}/{name}]). Se mudar, elas não acham mais esta figurinha.\n\nPara mudar só o que aparece na tela, use o nome na tela.\n\nMudar mesmo assim?',
     lockedName: 'Nome que veio no pacote. As notas procuram por ele.',
   },
   en: {

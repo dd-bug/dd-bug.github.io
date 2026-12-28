@@ -16,11 +16,17 @@ As imagens das figurinhas não vão. No lugar, a nota leva uma linha curta com o
 | Você apagou o livro e o BookOrbit trouxe de volta | Figurinhas no lugar, cada destaque na sua cor e o preset daquele livro |
 | Você abriu o livro em outro aparelho | As figurinhas aparecem na margem, ao lado do trecho. Leve para onde quiser |
 
+## Antes de remover o plugin
+
+~ desinstalar, trocar de aparelho, sincronizar
+
+! Mantenha a pasta **koreader/konnotation/**. É nela que fica o lugar exato das figurinhas, que o BookOrbit não leva.
+
+Sem o plugin, a linha da figurinha aparece como texto na nota. Deixe ali: se você apagar, a figurinha vai junto.
+
 ## Bom saber
 
-- Sem o plugin, a linha da figurinha aparece como texto na nota. Deixe ali: se você apagar, a figurinha vai junto.
-- O lugar exato das figurinhas fica na pasta **koreader/konnotation/**. Mantenha essa pasta se for remover o plugin.
-- As figurinhas dos seus pacotes precisam do pacote no outro aparelho.
+- As figurinhas dos seus pacotes precisam do pacote no outro aparelho, com o mesmo nome. Copie a pasta dele também.
 - O BookOrbit não conhece o marrom e devolve amarelo. O plugin faz voltar a ser marrom. Para trocar um marrom por amarelo de verdade, faça no aparelho, e não no site.
 
 > Testado com o código do plugin do BookOrbit, ainda não com um servidor de verdade. Encontrou algo diferente? [Conte aqui](https://github.com/dd-bug/konnotation.koplugin/issues).

@@ -1,34 +1,71 @@
 # Instalar
 
-Son unos minutos: descargar, copiar una carpeta y reiniciar KOReader.
+Son unos minutos: descargar, copiar una carpeta y reiniciar KOReader. Necesitas tener KOReader ya instalado en tu dispositivo.
 
 ## 1. Descarga el plugin
 
+~ zip, versión, bajar
+
 Abre la [versión más reciente](https://github.com/dd-bug/konnotation.koplugin/releases/latest) y descarga el archivo **konnotation.koplugin.zip**.
+
+> Descárgalo desde ese enlace, no con el botón verde **Code** de GitHub. Ese archivo trae otra carpeta, y KOReader no la encuentra.
 
 ## 2. Copia la carpeta
 
-Descomprime el archivo y copia la carpeta **konnotation.koplugin** entera en **koreader/plugins/**, en tu dispositivo.
+~ kindle, kobo, pocketbook, android, carpeta oculta, cable usb
 
-> Algunos programas crean una carpeta de más al descomprimir. Si hay otra **konnotation.koplugin** dentro de la primera, copia solo la de dentro. Si no, KOReader no encuentra el plugin.
+Descomprime el archivo en el ordenador. Conecta el dispositivo con el cable y copia la carpeta **konnotation.koplugin** entera en la carpeta **plugins** de KOReader:
 
-## 3. Reinicia y abre un libro
+| Dispositivo | Dónde copiarla |
+|---|---|
+| **Kindle** | koreader/plugins/ |
+| **Kobo** | .adds/koreader/plugins/ |
+| **PocketBook** | applications/koreader/plugins/ |
+| **Android** | koreader/plugins/ |
 
-Reinicia KOReader. En el primer libro que abras aparece la [configuración rápida](primeira-vez).
+> En Kobo, la carpeta **.adds** está oculta. En Windows, activa **Ver › Elementos ocultos**. En Mac, pulsa **Comando + Mayúsculas + punto**.
+
+## 3. Compruébalo antes de quitar el cable
+
+~ no aparece, carpeta dentro de carpeta, duplicada
+
+Abre la carpeta que copiaste. Está bien si ves enseguida los archivos **main.lua** y **_meta.lua**:
+
+- **Bien:** koreader/plugins/konnotation.koplugin/main.lua
+- **Mal:** koreader/plugins/konnotation.koplugin/konnotation.koplugin/main.lua
+
+¿Hay una carpeta dentro de la otra? Algunos programas lo hacen al descomprimir. Copia solo la de dentro.
+
+## 4. Reinicia KOReader
+
+Reinicia, y la [configuración rápida](primeira-vez) aparece enseguida, en tu biblioteca o en el libro abierto.
+
+> Ha funcionado si, con un libro abierto, la pestaña del marcador aparece en el menú de KOReader. ¿No está? Vuelve al paso 3.
 
 ## Actualizar
 
-En el menú del plugin, abre **Ajustes y ayuda › Buscar actualización**. Si hay una versión nueva, ves qué ha cambiado y eliges si quieres instalarla. Después, solo hay que reiniciar KOReader.
+~ versión nueva, actualización, update
 
-Tus presets, destacados y ajustes se quedan como están.
+@ Menú del plugin › Ajustes y ayuda › Buscar actualización
+
+Activa el Wi-Fi, abre **Ajustes y ayuda** y toca **Buscar actualización**. Si hay una versión nueva, ves qué ha cambiado y eliges si quieres instalarla. Después, reinicia KOReader.
+
+Tus presets, destacados y ajustes se quedan como están. Si la actualización se corta a medias, sigues con la versión que tenías.
+
+> No hace falta borrar nada antes de actualizar.
 
 ![El menú Ajustes y ayuda](menu-ajuda)
 
-## Empezar de nuevo o quitar el plugin
+## Quitar
 
-| Para… | Haz esto | Qué pasa |
-|---|---|---|
-| **Empezar de nuevo** | **Ajustes y ayuda › Empezar de nuevo** | Borra tus presets, iconos y paquetes de stickers. Los destacados y las notas se quedan. |
-| **Quitarlo** | Borra la carpeta **koreader/plugins/konnotation.koplugin** | Los destacados y las notas siguen en el libro. Las máscaras, etiquetas e imágenes dejan de verse. |
+~ desinstalar, borrar el plugin, eliminar
 
-> ¿Lo quitas, pero quizá vuelvas? Conserva la carpeta **koreader/konnotation/**. Ahí están tus presets y el lugar de los stickers.
+! Borra solo la carpeta del **plugin**. La carpeta **koreader/konnotation/** se llama parecido, pero guarda tus presets, tus paquetes y el lugar de los stickers.
+
+Borra la carpeta **konnotation.koplugin**, dentro de **koreader/plugins/**, y reinicia KOReader.
+
+- **Lo que sigue en el libro:** los destacados y las notas, que son del propio KOReader.
+- **Lo que deja de verse:** las máscaras, las etiquetas y las imágenes de los stickers.
+- **Si vuelves algún día:** con la carpeta **koreader/konnotation/** en su sitio, todo regresa.
+
+¿Solo quieres empezar de cero, sin quitarlo? Mira [Cámbialo a tu gusto](seguranca).

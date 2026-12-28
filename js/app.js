@@ -17,11 +17,16 @@ import { renderStart } from './views/start.js';
 import { renderEditor } from './views/editor.js';
 import { renderStickers } from './views/stickers.js';
 import { renderLibrary, readyPacks } from './views/library.js';
+import { renderHome, renderNews, home } from './views/home.js';
 import { st } from './stickers/strings.js';
+import { BUSCA, FIND, openSearch } from './busca.js';
 
-const ROUTES = { start: '#/', edit: '#/editar', stickers: '#/figurinhas', library: '#/biblioteca' };
+const ROUTES = { home: '#/', news: '#/novidades', start: '#/presets', edit: '#/editar', stickers: '#/figurinhas', library: '#/biblioteca' };
 const inStickers = () => location.hash === ROUTES.stickers;
-const inLibrary = () => location.hash === ROUTES.library;
+const inLibrary = () => location.hash.split('/')[1] === 'biblioteca'; // #/biblioteca/<pacote> vai até ele
+const inNews = () => location.hash === ROUTES.news;
+const inPresets = () => location.hash === ROUTES.start || location.hash === ROUTES.edit;
+const inHome = () => !inStickers() && !inLibrary() && !inNews() && !inPresets(); // endereço que não existe também cai no início
 let hasPacks = false; // a aba da biblioteca só aparece quando há pacotes
 
 const header = h('header.top');
@@ -30,27 +35,36 @@ const signature = h('footer.assinatura', null, h('b', null, 'dd-bug'), '.github.
 
 const $lang = () => header.querySelector('.lang');
 
+function searchButton() {
+  const b = h('button.lupa', { type: 'button', 'aria-label': BUSCA[uiLang()].campo, onclick: () => openSearch(uiLang()) });
+  b.innerHTML = `${FIND}<span>${BUSCA[uiLang()].nome}</span>`;
+  return b;
+}
+
 function renderHeader() {
   // O mesmo seletor da wiki. A escolha vale para o site inteiro (veja wiki/js/wiki.js).
   const langSel = h('select.lang', { autocomplete: 'off', 'aria-label': t('pageLang'), onchange: () => { setUiLang(langSel.value); setPref('ui', langSel.value); route(); $lang().focus(); } },
     Object.entries(UI_LANGS).map(([l, name]) => h('option', { value: l, lang: l, selected: l === uiLang() }, name)));
   const dark = document.documentElement.dataset.theme === 'dark';
+  const names = home('lugares'); // os mesmos nomes dos cartões do início
   fill(header,
-    h('a.brand', { href: ROUTES.start }, brandMark(), h('b', null, 'KOnnotation Suite')),
+    h('a.brand', { href: ROUTES.home }, brandMark(), h('b', null, 'KOnnotation Suite')),
     // Os lugares do site: presets, figurinhas, a biblioteca de figurinhas e a wiki. O mesmo menu está em wiki/js/wiki.js.
-    h('nav.modes', { 'aria-label': t('modesLabel') },
-      h(`a${inStickers() || inLibrary() ? '' : '.on'}`, { href: ROUTES.start, 'data-lugar': 'presets', 'aria-current': inStickers() || inLibrary() ? null : 'page' }, icon('swatch'), h('span', null, t('modePresets'))),
-      h(`a${inStickers() ? '.on' : ''}`, { href: ROUTES.stickers, 'data-lugar': 'figurinhas', 'aria-current': inStickers() ? 'page' : null }, icon('sticker'), h('span', null, t('modeStickers'))),
-      hasPacks || inLibrary() ? h(`a${inLibrary() ? '.on' : ''}`, { href: ROUTES.library, 'data-lugar': 'biblioteca', 'aria-current': inLibrary() ? 'page' : null }, icon('books'), h('span', null, st('libTab'))) : null,
+    // No início ele não aparece: os quatro cartões fazem o mesmo.
+    inHome() ? null : h('nav.modes', { 'aria-label': t('modesLabel') },
+      h(`a${inPresets() ? '.on' : ''}`, { href: ROUTES.start, 'data-lugar': 'presets', 'aria-current': inPresets() ? 'page' : null }, icon('swatch'), h('span', null, names.presets)),
+      h(`a${inStickers() ? '.on' : ''}`, { href: ROUTES.stickers, 'data-lugar': 'figurinhas', 'aria-current': inStickers() ? 'page' : null }, icon('sticker'), h('span', null, names.figurinhas)),
+      hasPacks || inLibrary() ? h(`a${inLibrary() ? '.on' : ''}`, { href: ROUTES.library, 'data-lugar': 'biblioteca', 'aria-current': inLibrary() ? 'page' : null }, icon('books'), h('span', null, names.biblioteca)) : null,
       // A wiki é outra página do mesmo site, em /wiki/.
-      h('a', { href: `wiki/#/${uiLang()}/inicio`, 'data-lugar': 'wiki' }, icon('book-open'), h('span', null, 'Wiki'))),
+      h('a', { href: `wiki/#/${uiLang()}/inicio`, 'data-lugar': 'wiki' }, icon('book-open'), h('span', null, names.wiki))),
     h('span.spacer'),
+    searchButton(),
     h('button.themebtn', {
       type: 'button', title: t(dark ? 'themeLight' : 'themeDark'), 'aria-label': t(dark ? 'themeLight' : 'themeDark'),
       onclick: () => { setTheme(dark ? 'light' : 'dark', true); renderHeader(); },
     }, icon(dark ? 'sun' : 'moon')),
 langSel);
-  document.title = `KOnnotation Suite · ${inLibrary() ? st('libTitle') : t(inStickers() ? 'modeStickers' : 'modePresets')}`;
+  document.title = `KOnnotation Suite · ${inHome() ? home('titulo').join(' ') : inNews() ? home('mudou') : inLibrary() ? st('libTitle') : t(inStickers() ? 'modeStickers' : 'modePresets')}`;
 }
 
 function go(name) {
@@ -60,7 +74,7 @@ function go(name) {
 
 function route() {
   // A cor do lugar: título, menu e marcas (veja data-lugar no app.css).
-  document.body.dataset.lugar = inLibrary() ? 'biblioteca' : inStickers() ? 'figurinhas' : 'presets';
+  document.body.dataset.lugar = inLibrary() ? 'biblioteca' : inStickers() ? 'figurinhas' : inPresets() ? 'presets' : 'inicio';
   renderHeader();
   window.scrollTo({ top: 0 });
   if (inStickers()) {
@@ -83,9 +97,9 @@ function route() {
     renderEditor(main, go);
   } else {
     if (state.preset) persist(true);
-    document.body.dataset.view = 'start';
+    document.body.dataset.view = inPresets() ? 'start' : inNews() ? 'news' : 'home';
     document.body.classList.remove('wizard');
-    renderStart(main, go);
+    if (inPresets()) renderStart(main, go); else (inNews() ? renderNews : renderHome)(main);
   }
 }
 

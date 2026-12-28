@@ -4,7 +4,9 @@ KOnnotation Suite fonctionne seul. Si vous utilisez l’un de ces deux plugins, 
 
 ## Retrouvez par la raison
 
-Les listes montrent la catégorie, l’étiquette, le masque et le sticker de chaque surlignage. Vous voulez juste les passages drôles ? Cherchez l’étiquette.
+~ chercher, retrouver un surlignage, filtrer, liste des surlignages
+
+Les listes montrent la catégorie, l’étiquette, le masque et le sticker de chaque surlignage. Vous voulez juste les passages drôles ? Cherchez l’étiquette, par exemple **haha**.
 
 ![La liste de ZenOS](zen-lista)
 
@@ -18,7 +20,13 @@ Dans la barre qui apparaît à la sélection, l’icône du surligneur ouvre le 
 
 ## Le menu dans ZenOS
 
-Le plugin a un onglet parmi les icônes de Zen. En Zen mode, il apparaît à côté du Launcher, et vous pouvez le masquer dans **Dictionnaire et plugins › Afficher l’onglet en Zen mode**.
+~ zen mode, launcher, onglet
+
+@ Menu du plugin › Dictionnaire et plugins › Afficher l’onglet en Zen mode
+
+Le plugin a un onglet parmi les icônes de Zen. En Zen mode, il apparaît à côté du Launcher.
+
+Vous voulez le masquer ? Ouvrez **Dictionnaire et plugins** et décochez **Afficher l’onglet en Zen mode**. Le changement se voit à la prochaine ouverture du menu.
 
 ![Le menu du plugin dans ZenOS](zen-menu)
 
@@ -31,8 +39,20 @@ Le plugin a un onglet parmi les icônes de Zen. En Zen mode, il apparaît à cô
 | **Recherche** | Trouve catégories et étiquettes | Trouve catégories et étiquettes |
 | **Filtres** | Avec les noms de vos catégories | Avec les noms de vos catégories |
 
-> Vous préférez les listes d’avant ? Désactivez **Dictionnaire et plugins › Étiquettes dans Annotations Viewer**. Cela vaut pour les deux.
+## Vous préférez les listes d’avant ?
 
-## Les étiquettes n’apparaissent pas ?
+@ Menu du plugin › Dictionnaire et plugins › Étiquettes dans Annotations Viewer
 
-Redémarrez KOReader. Si le problème continue, ouvrez **Réglages et aide › Vérifier Annotations Viewer et Zen** et regardez ce qui est activé.
+Ouvrez **Dictionnaire et plugins** et décochez **Étiquettes dans Annotations Viewer**. Cela vaut pour les deux.
+
+## Les étiquettes n’apparaissent pas ?
+
+~ liste sans étiquette, disparu, gris
+
+@ Menu du plugin › Réglages et aide › Vérifier Annotations Viewer et Zen
+
+1. Redémarrez KOReader. Cela suffit presque toujours.
+2. Ouvrez **Preset de ce livre**. En **Legacy**, les surlignages s’affichent sans catégorie ni étiquette.
+3. Toujours rien ? Ouvrez **Réglages et aide** et touchez **Vérifier Annotations Viewer et Zen**. L’écran dit ce qui est activé et ce qui manque.
+
+> Vous demandez de l’aide ? Une photo de cet écran répond à presque tout.

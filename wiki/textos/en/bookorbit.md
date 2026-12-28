@@ -16,11 +16,17 @@ Sticker images don’t. Instead, the note carries a short line with the sticker�
 | You deleted the book and BookOrbit brought it back | Stickers in place, each highlight in its color, and that book’s preset |
 | You opened the book on another device | Stickers appear in the margin, next to the passage. Move them wherever you like |
 
+## Before removing the plugin
+
+~ uninstall, change device, sync
+
+! Keep the **koreader/konnotation/** folder. It holds the exact place of each sticker, which BookOrbit doesn’t carry.
+
+Without the plugin, the sticker line shows as text in the note. Leave it there: if you delete it, the sticker goes too.
+
 ## Good to know
 
-- Without the plugin, the sticker line shows as text in the note. Leave it there: if you delete it, the sticker goes too.
-- The exact place of each sticker is kept in the **koreader/konnotation/** folder. Keep it if you remove the plugin.
-- Stickers from your own packs need the pack on the other device.
+- Stickers from your own packs need the pack on the other device, with the same name. Copy its folder too.
 - BookOrbit doesn’t know brown and returns yellow. The plugin turns it back to brown. To really change brown to yellow, do it on the device, not on the website.
 
 > Tested with the code of BookOrbit’s plugin, not yet with a real server. Found something different? [Tell me here](https://github.com/dd-bug/konnotation.koplugin/issues).

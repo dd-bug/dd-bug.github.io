@@ -14,11 +14,19 @@ Os destaques são do próprio KOReader. Se um dia você tirar o plugin, eles con
 
 ## Por onde começar
 
-Nesta wiki, cada página mostra um assunto, com as telas no idioma que você escolher lá em cima.
+Você só precisa de três páginas para ler o primeiro livro:
 
-Primeira vez? Veja como [instalar](instalar) e fazer a [configuração rápida](primeira-vez).
+1. [Instalar](instalar): copiar o plugin para o aparelho.
+2. [Configuração rápida](primeira-vez): escolher o seu jeito de marcar.
+3. [Marcar um trecho](marcar): do primeiro toque até voltar para a história.
 
-- [Marcar um trecho](marcar): do primeiro toque até voltar para a história.
-- [Presets](presets): escolha um jeito de ler, ou crie o seu.
-- [Criador de presets e de figurinhas](https://dd-bug.github.io/): monte os seus no computador ou no celular.
-- [Perguntas e problemas](perguntas): as respostas curtas.
+O resto pode esperar. Volte aqui quando quiser mudar algo.
+
+## Quando precisar
+
+- **Não sabe onde fica uma opção?** Veja [O menu, item por item](menu), que começa pelo que você quer fazer.
+- **Não conhece uma palavra?** [As palavras do plugin](nomes) explica cada uma.
+- **Quer mexer, mas sem estragar nada?** [Mexa à vontade](seguranca) mostra o que volta e o que não volta.
+- **Algo deu errado?** Comece por [Perguntas e problemas](perguntas).
+
+> O caminho de cada opção aparece junto do marca-texto, o mesmo símbolo que abre o menu do plugin no aparelho.

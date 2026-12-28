@@ -4,7 +4,9 @@ KOnnotation Suite funciona solo. Si usas uno de estos dos plugins, se une a él,
 
 ## Encuentra por el motivo
 
-Las listas muestran la categoría, la etiqueta, la máscara y el sticker de cada destacado. ¿Solo quieres las partes graciosas? Busca por la etiqueta.
+~ buscar, encontrar destacado, filtrar, lista de destacados
+
+Las listas muestran la categoría, la etiqueta, la máscara y el sticker de cada destacado. ¿Solo quieres las partes graciosas? Busca por la etiqueta, por ejemplo **jajaja**.
 
 ![La lista de ZenOS](zen-lista)
 
@@ -18,7 +20,13 @@ En la barra que aparece al seleccionar, el icono del marcador abre el panel. En 
 
 ## El menú en ZenOS
 
-El plugin tiene una pestaña junto a los iconos de Zen. En Zen mode aparece al lado del Launcher, y puedes ocultarla en **Diccionario y plugins › Mostrar la pestaña en Zen mode**.
+~ zen mode, launcher, pestaña
+
+@ Menú del plugin › Diccionario y plugins › Mostrar la pestaña en Zen mode
+
+El plugin tiene una pestaña junto a los iconos de Zen. En Zen mode aparece al lado del Launcher.
+
+¿Quieres ocultarla? Abre **Diccionario y plugins** y desmarca **Mostrar la pestaña en Zen mode**. El cambio se ve la próxima vez que abras el menú.
 
 ![El menú del plugin en ZenOS](zen-menu)
 
@@ -31,8 +39,20 @@ El plugin tiene una pestaña junto a los iconos de Zen. En Zen mode aparece al l
 | **Búsqueda** | Encuentra categorías y etiquetas | Encuentra categorías y etiquetas |
 | **Filtros** | Con los nombres de tus categorías | Con los nombres de tus categorías |
 
-> ¿Prefieres las listas como eran? Desactiva **Diccionario y plugins › Etiquetas en Annotations Viewer**. Vale para los dos.
+## ¿Prefieres las listas como eran?
+
+@ Menú del plugin › Diccionario y plugins › Etiquetas en Annotations Viewer
+
+Abre **Diccionario y plugins** y desmarca **Etiquetas en Annotations Viewer**. Vale para los dos.
 
 ## ¿No aparecen las etiquetas?
 
-Reinicia KOReader. Si siguen sin aparecer, abre **Ajustes y ayuda › Comprobar Annotations Viewer y Zen** y mira qué está activado.
+~ lista sin etiqueta, desapareció, gris
+
+@ Menú del plugin › Ajustes y ayuda › Comprobar Annotations Viewer y Zen
+
+1. Reinicia KOReader. Casi siempre se arregla.
+2. Abre **Preset de este libro**. En **Legacy**, los destacados aparecen sin categoría ni etiqueta.
+3. ¿Siguen sin aparecer? Abre **Ajustes y ayuda** y toca **Comprobar Annotations Viewer y Zen**. La pantalla dice qué está activado y qué falta.
+
+> ¿Vas a pedir ayuda? Una foto de esa pantalla responde casi todo.

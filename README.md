@@ -1,10 +1,10 @@
 # Criador de presets e de figurinhas do KOnnotation Suite
 
 Página para criar e editar presets e pacotes de figurinhas do **KOnnotation Suite**, um plugin para o
-leitor de e-books KOReader. As duas partes ficam em abas no topo: **Presets** e **Figurinhas**.
+leitor de e-books KOReader. As duas partes ficam no menu do topo: **Criar um preset** e **Criar figurinhas**.
 Funciona só no navegador: não tem servidor e não envia nada para a internet.
 
-Endereço: **https://dd-bug.github.io/**
+Endereço: **https://dd-bug.github.io/#/presets** e **https://dd-bug.github.io/#/figurinhas**. A página inicial do site é `https://dd-bug.github.io/`.
 
 ## O que a página faz
 

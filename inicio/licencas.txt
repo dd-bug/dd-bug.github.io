@@ -1,0 +1,23 @@
+Home page images: licenses / Imagens da página inicial: licenças
+
+colagem.webp, colagem-720.webp
+  Collage by dd-bug, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+  - E-reader photo: "Amazon Kindle 4-6693.jpg", Raimond Spekking, CC BY-SA 4.0,
+    https://commons.wikimedia.org/wiki/File:Amazon_Kindle_4-6693.jpg
+    Changes: cut out, logo removed, different text on the screen.
+  - The Metropolitan Museum of Art, Open Access (CC0):
+    Camille Corot, A Woman Reading (1869–70): https://www.metmuseum.org/art/collection/search/435991
+    Johanna Helena Herolt: https://www.metmuseum.org/art/collection/search/366733
+    Goodwin & Company, George S. Harris & Sons (1890): https://www.metmuseum.org/art/collection/search/400544
+    Goodwin & Company, George S. Harris & Sons (1890): https://www.metmuseum.org/art/collection/search/400543
+    Nicolaas Struyk, A Butterfly: https://www.metmuseum.org/art/collection/search/400115
+    Allen & Ginter, George S. Harris & Sons (1890): https://www.metmuseum.org/art/collection/search/409708
+
+balao-pt.webp, balao-en.webp
+  From the Bubble Talk packs of the sticker library. Mega Doodles Pack, Maria Letta, CC BY-SA 4.0,
+  https://github.com/MariaLetta/mega-doodles-pack. Words in Caveat Brush (OFL 1.1).
+
+reactions-*.webp
+  Unknown author. All rights belong to the artist. If it was you, open an issue to get the credit or to ask for
+  them to be removed: https://github.com/dd-bug/konnotation.koplugin/issues
+  Autoria desconhecida. Os direitos são de quem criou. Se foi você, abra uma issue: dou o crédito ou retiro.

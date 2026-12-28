@@ -14,11 +14,19 @@ The highlights belong to KOReader itself. If you ever remove the plugin, they st
 
 ## Where to start
 
-Each page of this wiki covers one subject, with screens in the language you choose at the top.
+You only need three pages to read your first book:
 
-First time? See how to [install](instalar) and do the [quick setup](primeira-vez).
+1. [Install](instalar): copy the plugin to your device.
+2. [Quick setup](primeira-vez): choose the way you like to mark.
+3. [Highlight a passage](marcar): from the first touch until you are back in the story.
 
-- [Highlight a passage](marcar): from the first touch until you are back in the story.
-- [Presets](presets): choose a way of reading, or make your own.
-- [Preset and sticker maker](https://dd-bug.github.io/): make your own on a computer or phone.
-- [Questions and problems](perguntas): the short answers.
+The rest can wait. Come back whenever you want to change something.
+
+## When you need it
+
+- **Can’t find an option?** See [The menu, item by item](menu), which starts with what you want to do.
+- **Don’t know a word?** [The plugin’s words](nomes) explains each one.
+- **Want to change things without breaking anything?** [Change it freely](seguranca) shows what you can undo and what you can’t.
+- **Something went wrong?** Start with [Questions and problems](perguntas).
+
+> The path to each option comes with the highlighter, the same symbol that opens the plugin menu on your device.

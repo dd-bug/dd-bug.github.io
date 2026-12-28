@@ -4,7 +4,9 @@ KOnnotation Suite funziona da solo. Se usi uno di questi due plugin, si unisce a
 
 ## Ritrova per motivo
 
-Gli elenchi mostrano la categoria, l’etichetta, la maschera e lo sticker di ogni evidenziazione. Vuoi solo le parti divertenti? Cerca l’etichetta.
+~ cercare, trovare un’evidenziazione, filtrare, elenco delle evidenziazioni
+
+Gli elenchi mostrano la categoria, l’etichetta, la maschera e lo sticker di ogni evidenziazione. Vuoi solo le parti divertenti? Cerca l’etichetta, per esempio **ahahah**.
 
 ![L’elenco di ZenOS](zen-lista)
 
@@ -18,7 +20,13 @@ Nella barra che compare quando selezioni, l’icona dell’evidenziatore apre il
 
 ## Il menu in ZenOS
 
-Il plugin ha una linguetta tra le icone di Zen. In Zen mode compare accanto al Launcher, e puoi nasconderla in **Dizionario e plugin › Mostra la linguetta in Zen mode**.
+~ zen mode, launcher, linguetta
+
+@ Menu del plugin › Dizionario e plugin › Mostra la linguetta in Zen mode
+
+Il plugin ha una linguetta tra le icone di Zen. In Zen mode compare accanto al Launcher.
+
+Vuoi nasconderla? Apri **Dizionario e plugin** e togli la spunta a **Mostra la linguetta in Zen mode**. La modifica si vede la prossima volta che apri il menu.
 
 ![Il menu del plugin in ZenOS](zen-menu)
 
@@ -31,8 +39,20 @@ Il plugin ha una linguetta tra le icone di Zen. In Zen mode compare accanto al L
 | **Ricerca** | Trova categorie ed etichette | Trova categorie ed etichette |
 | **Filtri** | Con i nomi delle tue categorie | Con i nomi delle tue categorie |
 
-> Preferisci gli elenchi com’erano? Disattiva **Dizionario e plugin › Etichette in Annotations Viewer**. Vale per tutti e due.
+## Preferisci gli elenchi com’erano?
+
+@ Menu del plugin › Dizionario e plugin › Etichette in Annotations Viewer
+
+Apri **Dizionario e plugin** e togli la spunta a **Etichette in Annotations Viewer**. Vale per tutti e due.
 
 ## Le etichette non compaiono?
 
-Riavvia KOReader. Se il problema continua, apri **Impostazioni e aiuto › Controlla Annotations Viewer e Zen** e guarda che cosa è attivo.
+~ elenco senza etichetta, sparito, grigio
+
+@ Menu del plugin › Impostazioni e aiuto › Controlla Annotations Viewer e Zen
+
+1. Riavvia KOReader. Quasi sempre basta.
+2. Apri **Preset di questo libro**. In **Legacy**, le evidenziazioni compaiono senza categoria né etichetta.
+3. Ancora niente? Apri **Impostazioni e aiuto** e tocca **Controlla Annotations Viewer e Zen**. La schermata dice che cosa è attivo e che cosa manca.
+
+> Vuoi chiedere aiuto? Una foto di quella schermata risponde a quasi tutto.

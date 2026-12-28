@@ -16,11 +16,17 @@ Le immagini degli sticker non viaggiano. Al loro posto, la nota porta una riga b
 | Hai eliminato il libro e BookOrbit l’ha riportato | Gli sticker al loro posto, ogni evidenziazione nel suo colore e il preset di quel libro |
 | Hai aperto il libro su un altro dispositivo | Gli sticker compaiono nel margine, accanto al passaggio. Spostali dove vuoi |
 
+## Prima di rimuovere il plugin
+
+~ disinstallare, cambiare dispositivo, sincronizzare
+
+! Conserva la cartella **koreader/konnotation/**. Contiene la posizione esatta di ogni sticker, che BookOrbit non porta con sé.
+
+Senza il plugin, la riga dello sticker appare come testo nella nota. Lasciala lì: se la cancelli, se ne va anche lo sticker.
+
 ## Buono a sapersi
 
-- Senza il plugin, la riga dello sticker appare come testo nella nota. Lasciala lì: se la cancelli, se ne va anche lo sticker.
-- La posizione esatta degli sticker è nella cartella **koreader/konnotation/**. Conservala se rimuovi il plugin.
-- Gli sticker dei tuoi pacchetti hanno bisogno del pacchetto sull’altro dispositivo.
+- Gli sticker dei tuoi pacchetti hanno bisogno del pacchetto sull’altro dispositivo, con lo stesso nome. Copia anche la sua cartella.
 - BookOrbit non conosce il marrone e restituisce il giallo. Il plugin lo fa tornare marrone. Per cambiare davvero un marrone in giallo, fallo sul dispositivo e non sul sito.
 
 > Provato con il codice del plugin di BookOrbit, non ancora con un server vero. Hai trovato qualcosa di diverso? [Raccontalo qui](https://github.com/dd-bug/konnotation.koplugin/issues) (in inglese o portoghese).

@@ -29,7 +29,7 @@ export function norm(s) {
 // Nome de arquivo ou pasta como aparece na tela: hífen e sublinhado viram espaço.
 export const pretty = (s) => s.replace(/[-_]+/g, ' ').trim();
 
-// O nome serve para a linha da nota ([figurinha: pacote/nome])?
+// O nome serve para a linha da nota ([sticker: pacote/nome])?
 export const validName = (s) => typeof s === 'string' && s !== '' && !/[[\]/\\\n\r]/.test(s)
   && s !== '.' && s !== '..' && norm(s) !== '';
 

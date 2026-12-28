@@ -35,7 +35,7 @@ function seeAll(p) {
     download(p)), { wide: true });
 }
 
-const card = (p) => h('article.card.rpack', null,
+const card = (p) => h('article.card.rpack', { id: `pacote-${p.id}` },
   p.cover ? h('img.rcover', { src: DIR + p.cover, alt: '', loading: 'lazy' })
     : h('div.rthumbs', null, p.stickers.slice(0, ON_CARD).map((s) => h('div.sthumb', null, thumb(p, s)))),
   h('h3', null, textOf(p.name)),
@@ -76,6 +76,7 @@ export function renderLibrary(root, stickersHref) {
       fill(cards, list.filter((p) => tag === null || tagsOf(p).includes(tag)).map(card));
     };
     draw();
+    setTimeout(() => document.getElementById(`pacote-${location.hash.split('/')[2]}`)?.scrollIntoView({ block: 'center' })); // veio da busca
     fill(body, tags.length > 1 ? chips : null, cards,
       h('section.rhow', null,
         h('h2', null, st('installTitle')),
