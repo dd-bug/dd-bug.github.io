@@ -2,7 +2,7 @@
 .lupa { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 34px; padding: 0 13px; border: 1.5px solid var(--ink); border-radius: 99px; background: var(--surface); font-size: 15px; white-space: nowrap; }
 .lupa .ic { width: 17px; height: 17px; flex: none; }
 @media (max-width: 620px) { .lupa { width: 34px; padding: 0; } .lupa span { display: none; } }
-@media (min-width: 1181px) and (max-width: 1420px) { body:not([data-view="home"]) .lupa { width: 38px; padding: 0; } body:not([data-view="home"]) .lupa span { display: none; } }
+@media (min-width: 1181px) and (max-width: 1420px) { .lupa { width: 38px; padding: 0; } .lupa span { display: none; } }
 @media (pointer: coarse) { .lupa { min-height: 44px; } }
 @media (max-width: 620px) and (pointer: coarse) { .lupa { width: 40px; } }
 

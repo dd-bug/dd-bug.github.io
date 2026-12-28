@@ -8,6 +8,9 @@
 [data-view="home"] .assinatura { display: none; }
 [data-view="home"] .top { background: none; border: 0; max-width: 1200px; margin: 0 auto; padding: 20px 48px; position: relative; z-index: 5; }
 [data-view="home"] .top .themebtn { background: var(--surface); }
+/* o topo do início para em 1200 px: o menu vai sem os símbolos e a busca só com a lupa, em qualquer tela larga */
+[data-view="home"] .modes a .icw { display: none; }
+@media (min-width: 1181px) { [data-view="home"] .modes a { padding-left: 9px; padding-right: 9px; } body[data-view="home"] .lupa { width: 38px; padding: 0; } body[data-view="home"] .lupa span { display: none; } }
 
 .inicio { --u: min(1px, 100vw / 1200); --titulo: 'Bricolage KN', var(--font); max-width: 1200px; margin: 0 auto; }
 .inicio h1, .inicio h2, .inicio .fim { font-family: var(--titulo); font-weight: 800; letter-spacing: -.035em; }

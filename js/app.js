@@ -50,8 +50,7 @@ function renderHeader() {
   fill(header,
     h('a.brand', { href: ROUTES.home }, brandMark(), h('b', null, 'KOnnotation Suite')),
     // Os lugares do site: presets, figurinhas, a biblioteca de figurinhas e a wiki. O mesmo menu está em wiki/js/wiki.js.
-    // No início ele não aparece: os quatro cartões fazem o mesmo.
-    inHome() ? null : h('nav.modes', { 'aria-label': t('modesLabel') },
+    h('nav.modes', { 'aria-label': t('modesLabel') },
       h(`a${inPresets() ? '.on' : ''}`, { href: ROUTES.start, 'data-lugar': 'presets', 'aria-current': inPresets() ? 'page' : null }, icon('swatch'), h('span', null, names.presets)),
       h(`a${inStickers() ? '.on' : ''}`, { href: ROUTES.stickers, 'data-lugar': 'figurinhas', 'aria-current': inStickers() ? 'page' : null }, icon('sticker'), h('span', null, names.figurinhas)),
       hasPacks || inLibrary() ? h(`a${inLibrary() ? '.on' : ''}`, { href: ROUTES.library, 'data-lugar': 'biblioteca', 'aria-current': inLibrary() ? 'page' : null }, icon('books'), h('span', null, names.biblioteca)) : null,
