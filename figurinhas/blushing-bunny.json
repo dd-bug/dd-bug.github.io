@@ -1,0 +1,36 @@
+{
+ "description": {
+  "pt": "Um coelhinho redondo de bochechas coradas, com um jeitinho para cada página.",
+  "en": "A round little bunny with rosy cheeks and a mood for every page.",
+  "es": "Un conejito redondo de mejillas sonrosadas, con un gesto para cada página.",
+  "fr": "Un petit lapin tout rond aux joues roses, avec une humeur pour chaque page.",
+  "it": "Un coniglietto tondo dalle guance rosate, con un umore per ogni pagina."
+ },
+ "tags": {
+  "pt": [
+   "animais",
+   "emoções",
+   "colorido"
+  ],
+  "en": [
+   "animals",
+   "feelings",
+   "color"
+  ],
+  "es": [
+   "animales",
+   "emociones",
+   "a color"
+  ],
+  "fr": [
+   "animaux",
+   "émotions",
+   "en couleur"
+  ],
+  "it": [
+   "animali",
+   "emozioni",
+   "a colori"
+  ]
+ }
+}

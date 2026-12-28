@@ -440,6 +440,521 @@
   }
  },
  {
+  "id": "big-eyes",
+  "name": "Big Eyes",
+  "author": "Lisa Wischofsky",
+  "license": "CC BY 4.0 (from \"Adventurer\"; adapted: new combinations, thicker lines, white outline). Tear: Phosphor Icons, MIT",
+  "link": "https://www.figma.com/community/file/1184595184137881796",
+  "bytes": 716595,
+  "sha256": "ec609b8f6978d88c4c7a9ec228b34d99ed8773b1f19d16b844b428591a685f2a",
+  "stickers": [
+   {
+    "img": "in-love.webp",
+    "name": {
+     "es": "con ojos de amor",
+     "fr": "sous le charme",
+     "it": "con gli occhi a cuore",
+     "en": "in love",
+     "pt": "apaixonado"
+    }
+   },
+   {
+    "img": "laughing.webp",
+    "name": {
+     "es": "riendo",
+     "fr": "rit",
+     "it": "ride",
+     "en": "laughing",
+     "pt": "rindo"
+    }
+   },
+   {
+    "img": "happy.webp",
+    "name": {
+     "es": "feliz",
+     "fr": "heureux",
+     "it": "felice",
+     "en": "happy",
+     "pt": "feliz"
+    }
+   },
+   {
+    "img": "proud.webp",
+    "name": {
+     "es": "orgulloso",
+     "fr": "fier",
+     "it": "orgoglioso",
+     "en": "proud",
+     "pt": "orgulhoso"
+    }
+   },
+   {
+    "img": "amazed.webp",
+    "name": {
+     "es": "maravillado",
+     "fr": "émerveillé",
+     "it": "meravigliato",
+     "en": "amazed",
+     "pt": "maravilhado"
+    }
+   },
+   {
+    "img": "blowing-a-kiss.webp",
+    "name": {
+     "es": "mandando un beso",
+     "fr": "envoie un baiser",
+     "it": "manda un bacio",
+     "en": "blowing a kiss",
+     "pt": "mandando um beijo"
+    }
+   },
+   {
+    "img": "winking.webp",
+    "name": {
+     "es": "guiñando un ojo",
+     "fr": "clin d’œil",
+     "it": "fa l’occhiolino",
+     "en": "winking",
+     "pt": "piscadinha"
+    }
+   },
+   {
+    "img": "smug.webp",
+    "name": {
+     "es": "engreído",
+     "fr": "suffisant",
+     "it": "compiaciuto",
+     "en": "smug",
+     "pt": "convencido"
+    }
+   },
+   {
+    "img": "content.webp",
+    "name": {
+     "es": "contento",
+     "fr": "content",
+     "it": "contento",
+     "en": "content",
+     "pt": "contente"
+    }
+   },
+   {
+    "img": "pleading.webp",
+    "name": {
+     "es": "ojos suplicantes",
+     "fr": "yeux suppliants",
+     "it": "occhi supplicanti",
+     "en": "pleading",
+     "pt": "implorando"
+    }
+   },
+   {
+    "img": "embarrassed.webp",
+    "name": {
+     "es": "avergonzado",
+     "fr": "gêné",
+     "it": "imbarazzato",
+     "en": "embarrassed",
+     "pt": "sem graça"
+    }
+   },
+   {
+    "img": "silly.webp",
+    "name": {
+     "es": "haciendo el tonto",
+     "fr": "fait le clown",
+     "it": "fa lo sciocco",
+     "en": "silly",
+     "pt": "bobinho"
+    }
+   },
+   {
+    "img": "surprised.webp",
+    "name": {
+     "es": "sorprendido",
+     "fr": "surpris",
+     "it": "sorpreso",
+     "en": "surprised",
+     "pt": "surpreso"
+    }
+   },
+   {
+    "img": "shocked.webp",
+    "name": {
+     "es": "impactado",
+     "fr": "choqué",
+     "it": "scioccato",
+     "en": "shocked",
+     "pt": "chocado"
+    }
+   },
+   {
+    "img": "confused.webp",
+    "name": {
+     "es": "confundido",
+     "fr": "perplexe",
+     "it": "confuso",
+     "en": "confused",
+     "pt": "confuso"
+    }
+   },
+   {
+    "img": "suspicious.webp",
+    "name": {
+     "es": "sospechoso",
+     "fr": "soupçonneux",
+     "it": "sospettoso",
+     "en": "suspicious",
+     "pt": "desconfiado"
+    }
+   },
+   {
+    "img": "side-eye.webp",
+    "name": {
+     "es": "mirando de reojo",
+     "fr": "regard en coin",
+     "it": "sguardo di traverso",
+     "en": "side eye",
+     "pt": "olhando de lado"
+    }
+   },
+   {
+    "img": "unimpressed.webp",
+    "name": {
+     "es": "nada impresionado",
+     "fr": "pas impressionné",
+     "it": "per niente colpito",
+     "en": "unimpressed",
+     "pt": "nada impressionado"
+    }
+   },
+   {
+    "img": "annoyed.webp",
+    "name": {
+     "es": "resoplando",
+     "fr": "agacé",
+     "it": "seccato",
+     "en": "annoyed",
+     "pt": "irritado"
+    }
+   },
+   {
+    "img": "grumpy.webp",
+    "name": {
+     "es": "enfurruñado",
+     "fr": "grognon",
+     "it": "imbronciato",
+     "en": "grumpy",
+     "pt": "emburrado"
+    }
+   },
+   {
+    "img": "furious.webp",
+    "name": {
+     "es": "furioso",
+     "fr": "furieux",
+     "it": "furioso",
+     "en": "furious",
+     "pt": "furioso"
+    }
+   },
+   {
+    "img": "worried.webp",
+    "name": {
+     "es": "preocupado",
+     "fr": "inquiet",
+     "it": "preoccupato",
+     "en": "worried",
+     "pt": "preocupado"
+    }
+   },
+   {
+    "img": "nervous.webp",
+    "name": {
+     "es": "nervioso",
+     "fr": "nerveux",
+     "it": "nervoso",
+     "en": "nervous",
+     "pt": "nervoso"
+    }
+   },
+   {
+    "img": "sad.webp",
+    "name": {
+     "es": "triste",
+     "fr": "triste",
+     "it": "triste",
+     "en": "sad",
+     "pt": "triste"
+    }
+   },
+   {
+    "img": "crying.webp",
+    "name": {
+     "es": "llorando",
+     "fr": "pleure",
+     "it": "piange",
+     "en": "crying",
+     "pt": "chorando"
+    }
+   },
+   {
+    "img": "sleepy.webp",
+    "name": {
+     "es": "con sueño",
+     "fr": "a sommeil",
+     "it": "assonnato",
+     "en": "sleepy",
+     "pt": "com sono"
+    }
+   },
+   {
+    "img": "sleeping.webp",
+    "name": {
+     "es": "durmiendo",
+     "fr": "dort",
+     "it": "dorme",
+     "en": "sleeping",
+     "pt": "dormindo"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Só olhos, sobrancelha e boca: rostinhos de desenho que dizem tudo na margem.",
+   "en": "Just eyes, brows and a mouth: little cartoon faces that say it all in the margin.",
+   "es": "Solo ojos, cejas y boca: caritas de dibujos animados que lo dicen todo en el margen.",
+   "fr": "Juste des yeux, des sourcils et une bouche : de petits visages de dessin animé qui disent tout dans la marge.",
+   "it": "Solo occhi, sopracciglia e bocca: faccine da cartone animato che dicono tutto a margine."
+  },
+  "tags": {
+   "pt": [
+    "emoções",
+    "colorido"
+   ],
+   "en": [
+    "feelings",
+    "color"
+   ],
+   "es": [
+    "emociones",
+    "a color"
+   ],
+   "fr": [
+    "émotions",
+    "en couleur"
+   ],
+   "it": [
+    "emozioni",
+    "a colori"
+   ]
+  }
+ },
+ {
+  "id": "blushing-bunny",
+  "name": "Blushing Bunny",
+  "author": "Volpeon",
+  "license": "Apache-2.0 (from \"BunHD\"; adapted: enlarged, white outline, new names)",
+  "link": "https://volpeon.ink/emojis/bunhd",
+  "bytes": 865670,
+  "sha256": "34efb10f7d6ae6d3fd8f5a8b99e2454399630a4764cfa99152df0c16d367f611",
+  "stickers": [
+   {
+    "img": "happy.webp",
+    "name": {
+     "es": "feliz",
+     "fr": "heureux",
+     "it": "felice",
+     "en": "happy",
+     "pt": "feliz"
+    }
+   },
+   {
+    "img": "melting-with-joy.webp",
+    "name": {
+     "es": "derretido de alegría",
+     "fr": "fond de joie",
+     "it": "si scioglie di gioia",
+     "en": "melting with joy",
+     "pt": "derretendo de alegria"
+    }
+   },
+   {
+    "img": "in-love.webp",
+    "name": {
+     "es": "con ojos de amor",
+     "fr": "sous le charme",
+     "it": "con gli occhi a cuore",
+     "en": "in love",
+     "pt": "apaixonado"
+    }
+   },
+   {
+    "img": "amazed.webp",
+    "name": {
+     "es": "maravillado",
+     "fr": "émerveillé",
+     "it": "meravigliato",
+     "en": "amazed",
+     "pt": "maravilhado"
+    }
+   },
+   {
+    "img": "cheerful.webp",
+    "name": {
+     "es": "alegre",
+     "fr": "joyeux",
+     "it": "allegro",
+     "en": "cheerful",
+     "pt": "alegre"
+    }
+   },
+   {
+    "img": "silly.webp",
+    "name": {
+     "es": "haciendo el tonto",
+     "fr": "fait le clown",
+     "it": "fa lo sciocco",
+     "en": "silly",
+     "pt": "bobinho"
+    }
+   },
+   {
+    "img": "calm.webp",
+    "name": {
+     "es": "tranquilo",
+     "fr": "calme",
+     "it": "calmo",
+     "en": "calm",
+     "pt": "calmo"
+    }
+   },
+   {
+    "img": "resting.webp",
+    "name": {
+     "es": "descansando",
+     "fr": "se repose",
+     "it": "riposa",
+     "en": "resting",
+     "pt": "descansando"
+    }
+   },
+   {
+    "img": "smug.webp",
+    "name": {
+     "es": "engreído",
+     "fr": "suffisant",
+     "it": "compiaciuto",
+     "en": "smug",
+     "pt": "convencido"
+    }
+   },
+   {
+    "img": "thinking.webp",
+    "name": {
+     "es": "pensando",
+     "fr": "réfléchit",
+     "it": "pensa",
+     "en": "thinking",
+     "pt": "pensando"
+    }
+   },
+   {
+    "img": "suspicious.webp",
+    "name": {
+     "es": "sospechoso",
+     "fr": "soupçonneux",
+     "it": "sospettoso",
+     "en": "suspicious",
+     "pt": "desconfiado"
+    }
+   },
+   {
+    "img": "curious.webp",
+    "name": {
+     "es": "curioso",
+     "fr": "curieux",
+     "it": "curioso",
+     "en": "curious",
+     "pt": "curioso"
+    }
+   },
+   {
+    "img": "sad.webp",
+    "name": {
+     "es": "triste",
+     "fr": "triste",
+     "it": "triste",
+     "en": "sad",
+     "pt": "triste"
+    }
+   },
+   {
+    "img": "crying.webp",
+    "name": {
+     "es": "llorando",
+     "fr": "pleure",
+     "it": "piange",
+     "en": "crying",
+     "pt": "chorando"
+    }
+   },
+   {
+    "img": "grumpy.webp",
+    "name": {
+     "es": "enfurruñado",
+     "fr": "grognon",
+     "it": "imbronciato",
+     "en": "grumpy",
+     "pt": "emburrado"
+    }
+   },
+   {
+    "img": "annoyed.webp",
+    "name": {
+     "es": "resoplando",
+     "fr": "agacé",
+     "it": "seccato",
+     "en": "annoyed",
+     "pt": "irritado"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Um coelhinho redondo de bochechas coradas, com um jeitinho para cada página.",
+   "en": "A round little bunny with rosy cheeks and a mood for every page.",
+   "es": "Un conejito redondo de mejillas sonrosadas, con un gesto para cada página.",
+   "fr": "Un petit lapin tout rond aux joues roses, avec une humeur pour chaque page.",
+   "it": "Un coniglietto tondo dalle guance rosate, con un umore per ogni pagina."
+  },
+  "tags": {
+   "pt": [
+    "animais",
+    "emoções",
+    "colorido"
+   ],
+   "en": [
+    "animals",
+    "feelings",
+    "color"
+   ],
+   "es": [
+    "animales",
+    "emociones",
+    "a color"
+   ],
+   "fr": [
+    "animaux",
+    "émotions",
+    "en couleur"
+   ],
+   "it": [
+    "animali",
+    "emozioni",
+    "a colori"
+   ]
+  }
+ },
+ {
   "id": "bookworm-life",
   "name": "Bookworm Life",
   "author": "Microsoft, Game-icons.net, Maria Letta",
@@ -4896,6 +5411,316 @@
     "scarabocchi",
     "emozioni",
     "bianco e nero"
+   ]
+  }
+ },
+ {
+  "id": "pink-ponytail",
+  "name": "Pink Ponytail",
+  "author": "Lisa Wischofsky",
+  "license": "CC BY 4.0 (from \"Adventurer\"; adapted: new combinations, thicker lines, white outline). Tear: Phosphor Icons, MIT",
+  "link": "https://www.figma.com/community/file/1184595184137881796",
+  "bytes": 2323196,
+  "sha256": "669840116c2da65ff25b953975d368289b8b19db3fedf8a88c9467e7a09a068f",
+  "stickers": [
+   {
+    "img": "in-love.webp",
+    "name": {
+     "es": "con ojos de amor",
+     "fr": "sous le charme",
+     "it": "con gli occhi a cuore",
+     "en": "in love",
+     "pt": "apaixonada"
+    }
+   },
+   {
+    "img": "laughing.webp",
+    "name": {
+     "es": "riendo",
+     "fr": "rit",
+     "it": "ride",
+     "en": "laughing",
+     "pt": "rindo"
+    }
+   },
+   {
+    "img": "happy.webp",
+    "name": {
+     "es": "feliz",
+     "fr": "heureux",
+     "it": "felice",
+     "en": "happy",
+     "pt": "feliz"
+    }
+   },
+   {
+    "img": "proud.webp",
+    "name": {
+     "es": "orgulloso",
+     "fr": "fier",
+     "it": "orgoglioso",
+     "en": "proud",
+     "pt": "orgulhosa"
+    }
+   },
+   {
+    "img": "amazed.webp",
+    "name": {
+     "es": "maravillado",
+     "fr": "émerveillé",
+     "it": "meravigliato",
+     "en": "amazed",
+     "pt": "maravilhada"
+    }
+   },
+   {
+    "img": "blowing-a-kiss.webp",
+    "name": {
+     "es": "mandando un beso",
+     "fr": "envoie un baiser",
+     "it": "manda un bacio",
+     "en": "blowing a kiss",
+     "pt": "mandando um beijo"
+    }
+   },
+   {
+    "img": "winking.webp",
+    "name": {
+     "es": "guiñando un ojo",
+     "fr": "clin d’œil",
+     "it": "fa l’occhiolino",
+     "en": "winking",
+     "pt": "piscadinha"
+    }
+   },
+   {
+    "img": "smug.webp",
+    "name": {
+     "es": "engreído",
+     "fr": "suffisant",
+     "it": "compiaciuto",
+     "en": "smug",
+     "pt": "convencida"
+    }
+   },
+   {
+    "img": "content.webp",
+    "name": {
+     "es": "contento",
+     "fr": "content",
+     "it": "contento",
+     "en": "content",
+     "pt": "contente"
+    }
+   },
+   {
+    "img": "pleading.webp",
+    "name": {
+     "es": "ojos suplicantes",
+     "fr": "yeux suppliants",
+     "it": "occhi supplicanti",
+     "en": "pleading",
+     "pt": "implorando"
+    }
+   },
+   {
+    "img": "embarrassed.webp",
+    "name": {
+     "es": "avergonzado",
+     "fr": "gêné",
+     "it": "imbarazzato",
+     "en": "embarrassed",
+     "pt": "sem graça"
+    }
+   },
+   {
+    "img": "silly.webp",
+    "name": {
+     "es": "haciendo el tonto",
+     "fr": "fait le clown",
+     "it": "fa lo sciocco",
+     "en": "silly",
+     "pt": "bobinha"
+    }
+   },
+   {
+    "img": "surprised.webp",
+    "name": {
+     "es": "sorprendido",
+     "fr": "surpris",
+     "it": "sorpreso",
+     "en": "surprised",
+     "pt": "surpresa"
+    }
+   },
+   {
+    "img": "shocked.webp",
+    "name": {
+     "es": "impactado",
+     "fr": "choqué",
+     "it": "scioccato",
+     "en": "shocked",
+     "pt": "chocada"
+    }
+   },
+   {
+    "img": "confused.webp",
+    "name": {
+     "es": "confundido",
+     "fr": "perplexe",
+     "it": "confuso",
+     "en": "confused",
+     "pt": "confusa"
+    }
+   },
+   {
+    "img": "suspicious.webp",
+    "name": {
+     "es": "sospechoso",
+     "fr": "soupçonneux",
+     "it": "sospettoso",
+     "en": "suspicious",
+     "pt": "desconfiada"
+    }
+   },
+   {
+    "img": "side-eye.webp",
+    "name": {
+     "es": "mirando de reojo",
+     "fr": "regard en coin",
+     "it": "sguardo di traverso",
+     "en": "side eye",
+     "pt": "olhando de lado"
+    }
+   },
+   {
+    "img": "unimpressed.webp",
+    "name": {
+     "es": "nada impresionado",
+     "fr": "pas impressionné",
+     "it": "per niente colpito",
+     "en": "unimpressed",
+     "pt": "nada impressionada"
+    }
+   },
+   {
+    "img": "annoyed.webp",
+    "name": {
+     "es": "resoplando",
+     "fr": "agacé",
+     "it": "seccato",
+     "en": "annoyed",
+     "pt": "irritada"
+    }
+   },
+   {
+    "img": "grumpy.webp",
+    "name": {
+     "es": "enfurruñado",
+     "fr": "grognon",
+     "it": "imbronciato",
+     "en": "grumpy",
+     "pt": "emburrada"
+    }
+   },
+   {
+    "img": "furious.webp",
+    "name": {
+     "es": "furioso",
+     "fr": "furieux",
+     "it": "furioso",
+     "en": "furious",
+     "pt": "furiosa"
+    }
+   },
+   {
+    "img": "worried.webp",
+    "name": {
+     "es": "preocupado",
+     "fr": "inquiet",
+     "it": "preoccupato",
+     "en": "worried",
+     "pt": "preocupada"
+    }
+   },
+   {
+    "img": "nervous.webp",
+    "name": {
+     "es": "nervioso",
+     "fr": "nerveux",
+     "it": "nervoso",
+     "en": "nervous",
+     "pt": "nervosa"
+    }
+   },
+   {
+    "img": "sad.webp",
+    "name": {
+     "es": "triste",
+     "fr": "triste",
+     "it": "triste",
+     "en": "sad",
+     "pt": "triste"
+    }
+   },
+   {
+    "img": "crying.webp",
+    "name": {
+     "es": "llorando",
+     "fr": "pleure",
+     "it": "piange",
+     "en": "crying",
+     "pt": "chorando"
+    }
+   },
+   {
+    "img": "sleepy.webp",
+    "name": {
+     "es": "con sueño",
+     "fr": "a sommeil",
+     "it": "assonnato",
+     "en": "sleepy",
+     "pt": "com sono"
+    }
+   },
+   {
+    "img": "sleeping.webp",
+    "name": {
+     "es": "durmiendo",
+     "fr": "dort",
+     "it": "dorme",
+     "en": "sleeping",
+     "pt": "dormindo"
+    }
+   }
+  ],
+  "description": {
+   "pt": "Uma menina de cabelo rosa que não esconde nada do que o livro faz com ela.",
+   "en": "A girl with pink hair who can’t hide what the book is doing to her.",
+   "es": "Una chica de pelo rosa que no oculta nada de lo que el libro le hace sentir.",
+   "fr": "Une fille aux cheveux roses qui ne cache rien de ce que le livre lui fait ressentir.",
+   "it": "Una ragazza dai capelli rosa che non nasconde nulla di ciò che il libro le fa provare."
+  },
+  "tags": {
+   "pt": [
+    "emoções",
+    "colorido"
+   ],
+   "en": [
+    "feelings",
+    "color"
+   ],
+   "es": [
+    "emociones",
+    "a color"
+   ],
+   "fr": [
+    "émotions",
+    "en couleur"
+   ],
+   "it": [
+    "emozioni",
+    "a colori"
    ]
   }
  },

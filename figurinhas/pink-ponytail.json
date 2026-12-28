@@ -1,0 +1,31 @@
+{
+ "description": {
+  "pt": "Uma menina de cabelo rosa que não esconde nada do que o livro faz com ela.",
+  "en": "A girl with pink hair who can’t hide what the book is doing to her.",
+  "es": "Una chica de pelo rosa que no oculta nada de lo que el libro le hace sentir.",
+  "fr": "Une fille aux cheveux roses qui ne cache rien de ce que le livre lui fait ressentir.",
+  "it": "Una ragazza dai capelli rosa che non nasconde nulla di ciò che il libro le fa provare."
+ },
+ "tags": {
+  "pt": [
+   "emoções",
+   "colorido"
+  ],
+  "en": [
+   "feelings",
+   "color"
+  ],
+  "es": [
+   "emociones",
+   "a color"
+  ],
+  "fr": [
+   "émotions",
+   "en couleur"
+  ],
+  "it": [
+   "emozioni",
+   "a colori"
+  ]
+ }
+}
